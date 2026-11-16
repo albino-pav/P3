@@ -8,14 +8,21 @@ using namespace std;
 
 /// Name space of UPC
 namespace upc {
-  void PitchAnalyzer::autocorrelation(const vector<float> &x, vector<float> &r) const {
+
+  void PitchAnalyzer::autocorrelation(
+      const vector<float> &x, vector<float> &r) const {
 
     for (unsigned int l = 0; l < r.size(); ++l) {
-  		/// \TODO Compute the autocorrelation r[l]
+      r[l] = 0.0F;
+
+      for (unsigned int n = 0; n + l < x.size(); ++n) {
+        r[l] += x[n] * x[n + l];
+      }
     }
 
-    if (r[0] == 0.0F) //to avoid log() and divide zero 
-      r[0] = 1e-10; 
+    // Evitar log(0) y divisiones entre cero.
+    if (!r.empty() && r[0] == 0.0F)
+      r[0] = 1e-10F;
   }
 
   void PitchAnalyzer::set_window(Window win_type) {
@@ -25,72 +32,97 @@ namespace upc {
     window.resize(frameLen);
 
     switch (win_type) {
-    case HAMMING:
-      /// \TODO Implement the Hamming window
+    case HAMMING: {
+      const double pi = acos(-1.0);
+
+      if (frameLen == 1) {
+        window[0] = 1.0F;
+      } else {
+        for (unsigned int n = 0; n < frameLen; ++n) {
+          window[n] = 0.54 - 0.46 *
+              cos(2.0 * pi * n / (frameLen - 1));
+        }
+      }
       break;
+    }
+
     case RECT:
     default:
-      window.assign(frameLen, 1);
+      window.assign(frameLen, 1.0F);
     }
   }
 
   void PitchAnalyzer::set_f0_range(float min_F0, float max_F0) {
-    npitch_min = (unsigned int) samplingFreq/max_F0;
+    npitch_min = (unsigned int) (samplingFreq / max_F0);
+
     if (npitch_min < 2)
-      npitch_min = 2;  // samplingFreq/2
+      npitch_min = 2;
 
-    npitch_max = 1 + (unsigned int) samplingFreq/min_F0;
+    npitch_max = 1 + (unsigned int) (samplingFreq / min_F0);
 
-    //frameLen should include at least 2*T0
-    if (npitch_max > frameLen/2)
-      npitch_max = frameLen/2;
+    // La trama debe incluir al menos dos periodos.
+    if (npitch_max > frameLen / 2)
+      npitch_max = frameLen / 2;
   }
 
-  bool PitchAnalyzer::unvoiced(float pot, float r1norm, float rmaxnorm) const {
-    /// \TODO Implement a rule to decide whether the sound is voiced or not.
-    /// * You can use the standard features (pot, r1norm, rmaxnorm),
-    ///   or compute and use other ones.
-    return true;
+  bool PitchAnalyzer::unvoiced(
+      float pot, float r1norm, float rmaxnorm) const {
+
+    // Umbrales iniciales: ajustar con los audios de la práctica.
+    const float minPot = -40.0F;
+    const float minR1 = 0.30F;
+    const float minRmax = 0.40F;
+
+    // true: trama sorda. false: trama sonora.
+    return pot < minPot ||
+           r1norm < minR1 ||
+           rmaxnorm < minRmax;
   }
 
-  float PitchAnalyzer::compute_pitch(vector<float> & x) const {
-    if (x.size() != frameLen)
+  float PitchAnalyzer::compute_pitch(vector<float> &x) const {
+    if (x.size() != frameLen || window.size() != frameLen)
       return -1.0F;
 
-    //Window input frame
-    for (unsigned int i=0; i<x.size(); ++i)
+    // Comprobar que existe un intervalo de retardos válido.
+    if (npitch_max <= npitch_min || npitch_max < 2)
+      return 0.0F;
+
+    // Aplicar la ventana a la trama.
+    for (unsigned int i = 0; i < x.size(); ++i)
       x[i] *= window[i];
 
     vector<float> r(npitch_max);
 
-    //Compute correlation
+    // Calcular la autocorrelación.
     autocorrelation(x, r);
 
-    vector<float>::const_iterator iR = r.begin(), iRMax = iR;
+    // Buscar el máximo a partir del retardo asociado a la F0 máxima.
+    vector<float>::const_iterator iRMax = r.begin() + npitch_min;
 
-    /// \TODO 
-	/// Find the lag of the maximum value of the autocorrelation away from the origin.<br>
-	/// Choices to set the minimum value of the lag are:
-	///    - The first negative value of the autocorrelation.
-	///    - The lag corresponding to the maximum value of the pitch.
-    ///	   .
-	/// In either case, the lag should not exceed that of the minimum value of the pitch.
+    for (vector<float>::const_iterator iR = iRMax + 1;
+         iR != r.end(); ++iR) {
+      if (*iR > *iRMax)
+        iRMax = iR;
+    }
 
-    unsigned int lag = iRMax - r.begin();
+    unsigned int lag =
+        static_cast<unsigned int>(iRMax - r.begin());
 
-    float pot = 10 * log10(r[0]);
+    float pot = 10.0F * log10(r[0]);
 
-    //You can print these (and other) features, look at them using wavesurfer
-    //Based on that, implement a rule for unvoiced
-    //change to #if 1 and compile
+    // Cambiar a #if 1 para imprimir las características
+    // y ajustar los umbrales de sordo/sonoro.
 #if 0
-    if (r[0] > 0.0F)
-      cout << pot << '\t' << r[1]/r[0] << '\t' << r[lag]/r[0] << endl;
+    cout << pot << '\t'
+         << r[1] / r[0] << '\t'
+         << r[lag] / r[0] << endl;
 #endif
-    
-    if (unvoiced(pot, r[1]/r[0], r[lag]/r[0]))
-      return 0;
-    else
-      return (float) samplingFreq/(float) lag;
+
+    if (unvoiced(pot, r[1] / r[0], r[lag] / r[0]))
+      return 0.0F;
+
+    return static_cast<float>(samplingFreq) /
+           static_cast<float>(lag);
   }
+
 }
