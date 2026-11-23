@@ -1,0 +1,500 @@
+### Compare resultados_pitch/hamming/rl002.f0ref and resultados_pitch/hamming/rl002.f0
+Num. frames:	134 = 83 unvoiced + 51 voiced
+Unvoiced frames as voiced:	1/83 (1.20 %)
+Voiced frames as unvoiced:	13/51 (25.49 %)
+Gross voiced errors (+20.00 %):	1/38 (2.63 %)
+MSE of fine errors:	0.86 %
+
+===>	resultados_pitch/hamming/rl002.f0:	86.99 %
+--------------------------
+
+### Compare resultados_pitch/hamming/rl004.f0ref and resultados_pitch/hamming/rl004.f0
+Num. frames:	107 = 46 unvoiced + 61 voiced
+Unvoiced frames as voiced:	6/46 (13.04 %)
+Voiced frames as unvoiced:	38/61 (62.30 %)
+Gross voiced errors (+20.00 %):	0/23 (0.00 %)
+MSE of fine errors:	1.96 %
+
+===>	resultados_pitch/hamming/rl004.f0:	56.30 %
+--------------------------
+
+### Compare resultados_pitch/hamming/rl006.f0ref and resultados_pitch/hamming/rl006.f0
+Num. frames:	134 = 65 unvoiced + 69 voiced
+Unvoiced frames as voiced:	2/65 (3.08 %)
+Voiced frames as unvoiced:	31/69 (44.93 %)
+Gross voiced errors (+20.00 %):	0/38 (0.00 %)
+MSE of fine errors:	0.98 %
+
+===>	resultados_pitch/hamming/rl006.f0:	73.60 %
+--------------------------
+
+### Compare resultados_pitch/hamming/rl008.f0ref and resultados_pitch/hamming/rl008.f0
+Num. frames:	134 = 87 unvoiced + 47 voiced
+Unvoiced frames as voiced:	5/87 (5.75 %)
+Voiced frames as unvoiced:	12/47 (25.53 %)
+Gross voiced errors (+20.00 %):	0/35 (0.00 %)
+MSE of fine errors:	1.83 %
+
+===>	resultados_pitch/hamming/rl008.f0:	83.82 %
+--------------------------
+
+### Compare resultados_pitch/hamming/rl010.f0ref and resultados_pitch/hamming/rl010.f0
+Num. frames:	167 = 66 unvoiced + 101 voiced
+Unvoiced frames as voiced:	2/66 (3.03 %)
+Voiced frames as unvoiced:	44/101 (43.56 %)
+Gross voiced errors (+20.00 %):	2/57 (3.51 %)
+MSE of fine errors:	1.60 %
+
+===>	resultados_pitch/hamming/rl010.f0:	70.63 %
+--------------------------
+
+### Compare resultados_pitch/hamming/rl012.f0ref and resultados_pitch/hamming/rl012.f0
+Num. frames:	114 = 70 unvoiced + 44 voiced
+Unvoiced frames as voiced:	5/70 (7.14 %)
+Voiced frames as unvoiced:	8/44 (18.18 %)
+Gross voiced errors (+20.00 %):	1/36 (2.78 %)
+MSE of fine errors:	1.09 %
+
+===>	resultados_pitch/hamming/rl012.f0:	86.30 %
+--------------------------
+
+### Compare resultados_pitch/hamming/rl014.f0ref and resultados_pitch/hamming/rl014.f0
+Num. frames:	100 = 40 unvoiced + 60 voiced
+Unvoiced frames as voiced:	0/40 (0.00 %)
+Voiced frames as unvoiced:	12/60 (20.00 %)
+Gross voiced errors (+20.00 %):	2/48 (4.17 %)
+MSE of fine errors:	1.08 %
+
+===>	resultados_pitch/hamming/rl014.f0:	85.99 %
+--------------------------
+
+### Compare resultados_pitch/hamming/rl016.f0ref and resultados_pitch/hamming/rl016.f0
+Num. frames:	140 = 45 unvoiced + 95 voiced
+Unvoiced frames as voiced:	2/45 (4.44 %)
+Voiced frames as unvoiced:	33/95 (34.74 %)
+Gross voiced errors (+20.00 %):	2/62 (3.23 %)
+MSE of fine errors:	3.19 %
+
+===>	resultados_pitch/hamming/rl016.f0:	71.42 %
+--------------------------
+
+### Compare resultados_pitch/hamming/rl018.f0ref and resultados_pitch/hamming/rl018.f0
+Num. frames:	80 = 21 unvoiced + 59 voiced
+Unvoiced frames as voiced:	1/21 (4.76 %)
+Voiced frames as unvoiced:	9/59 (15.25 %)
+Gross voiced errors (+20.00 %):	0/50 (0.00 %)
+MSE of fine errors:	1.24 %
+
+===>	resultados_pitch/hamming/rl018.f0:	84.23 %
+--------------------------
+
+### Compare resultados_pitch/hamming/rl020.f0ref and resultados_pitch/hamming/rl020.f0
+Num. frames:	80 = 55 unvoiced + 25 voiced
+Unvoiced frames as voiced:	4/55 (7.27 %)
+Voiced frames as unvoiced:	9/25 (36.00 %)
+Gross voiced errors (+20.00 %):	0/16 (0.00 %)
+MSE of fine errors:	2.19 %
+
+===>	resultados_pitch/hamming/rl020.f0:	77.68 %
+--------------------------
+
+### Compare resultados_pitch/hamming/rl022.f0ref and resultados_pitch/hamming/rl022.f0
+Num. frames:	200 = 148 unvoiced + 52 voiced
+Unvoiced frames as voiced:	7/148 (4.73 %)
+Voiced frames as unvoiced:	17/52 (32.69 %)
+Gross voiced errors (+20.00 %):	3/35 (8.57 %)
+MSE of fine errors:	1.57 %
+
+===>	resultados_pitch/hamming/rl022.f0:	80.22 %
+--------------------------
+
+### Compare resultados_pitch/hamming/rl024.f0ref and resultados_pitch/hamming/rl024.f0
+Num. frames:	200 = 144 unvoiced + 56 voiced
+Unvoiced frames as voiced:	4/144 (2.78 %)
+Voiced frames as unvoiced:	20/56 (35.71 %)
+Gross voiced errors (+20.00 %):	0/36 (0.00 %)
+MSE of fine errors:	1.04 %
+
+===>	resultados_pitch/hamming/rl024.f0:	82.25 %
+--------------------------
+
+### Compare resultados_pitch/hamming/rl026.f0ref and resultados_pitch/hamming/rl026.f0
+Num. frames:	200 = 128 unvoiced + 72 voiced
+Unvoiced frames as voiced:	6/128 (4.69 %)
+Voiced frames as unvoiced:	24/72 (33.33 %)
+Gross voiced errors (+20.00 %):	0/48 (0.00 %)
+MSE of fine errors:	1.95 %
+
+===>	resultados_pitch/hamming/rl026.f0:	80.77 %
+--------------------------
+
+### Compare resultados_pitch/hamming/rl028.f0ref and resultados_pitch/hamming/rl028.f0
+Num. frames:	334 = 210 unvoiced + 124 voiced
+Unvoiced frames as voiced:	6/210 (2.86 %)
+Voiced frames as unvoiced:	29/124 (23.39 %)
+Gross voiced errors (+20.00 %):	0/95 (0.00 %)
+MSE of fine errors:	1.56 %
+
+===>	resultados_pitch/hamming/rl028.f0:	86.81 %
+--------------------------
+
+### Compare resultados_pitch/hamming/rl030.f0ref and resultados_pitch/hamming/rl030.f0
+Num. frames:	267 = 161 unvoiced + 106 voiced
+Unvoiced frames as voiced:	6/161 (3.73 %)
+Voiced frames as unvoiced:	27/106 (25.47 %)
+Gross voiced errors (+20.00 %):	2/79 (2.53 %)
+MSE of fine errors:	1.18 %
+
+===>	resultados_pitch/hamming/rl030.f0:	85.00 %
+--------------------------
+
+### Compare resultados_pitch/hamming/rl032.f0ref and resultados_pitch/hamming/rl032.f0
+Num. frames:	267 = 196 unvoiced + 71 voiced
+Unvoiced frames as voiced:	13/196 (6.63 %)
+Voiced frames as unvoiced:	24/71 (33.80 %)
+Gross voiced errors (+20.00 %):	3/47 (6.38 %)
+MSE of fine errors:	1.46 %
+
+===>	resultados_pitch/hamming/rl032.f0:	78.57 %
+--------------------------
+
+### Compare resultados_pitch/hamming/rl034.f0ref and resultados_pitch/hamming/rl034.f0
+Num. frames:	267 = 211 unvoiced + 56 voiced
+Unvoiced frames as voiced:	7/211 (3.32 %)
+Voiced frames as unvoiced:	19/56 (33.93 %)
+Gross voiced errors (+20.00 %):	0/37 (0.00 %)
+MSE of fine errors:	2.58 %
+
+===>	resultados_pitch/hamming/rl034.f0:	81.25 %
+--------------------------
+
+### Compare resultados_pitch/hamming/rl036.f0ref and resultados_pitch/hamming/rl036.f0
+Num. frames:	267 = 167 unvoiced + 100 voiced
+Unvoiced frames as voiced:	10/167 (5.99 %)
+Voiced frames as unvoiced:	30/100 (30.00 %)
+Gross voiced errors (+20.00 %):	1/70 (1.43 %)
+MSE of fine errors:	1.24 %
+
+===>	resultados_pitch/hamming/rl036.f0:	81.80 %
+--------------------------
+
+### Compare resultados_pitch/hamming/rl038.f0ref and resultados_pitch/hamming/rl038.f0
+Num. frames:	267 = 211 unvoiced + 56 voiced
+Unvoiced frames as voiced:	2/211 (0.95 %)
+Voiced frames as unvoiced:	18/56 (32.14 %)
+Gross voiced errors (+20.00 %):	1/38 (2.63 %)
+MSE of fine errors:	1.44 %
+
+===>	resultados_pitch/hamming/rl038.f0:	85.27 %
+--------------------------
+
+### Compare resultados_pitch/hamming/rl040.f0ref and resultados_pitch/hamming/rl040.f0
+Num. frames:	267 = 152 unvoiced + 115 voiced
+Unvoiced frames as voiced:	6/152 (3.95 %)
+Voiced frames as unvoiced:	30/115 (26.09 %)
+Gross voiced errors (+20.00 %):	0/85 (0.00 %)
+MSE of fine errors:	1.23 %
+
+===>	resultados_pitch/hamming/rl040.f0:	84.66 %
+--------------------------
+
+### Compare resultados_pitch/hamming/rl042.f0ref and resultados_pitch/hamming/rl042.f0
+Num. frames:	267 = 167 unvoiced + 100 voiced
+Unvoiced frames as voiced:	8/167 (4.79 %)
+Voiced frames as unvoiced:	24/100 (24.00 %)
+Gross voiced errors (+20.00 %):	2/76 (2.63 %)
+MSE of fine errors:	1.62 %
+
+===>	resultados_pitch/hamming/rl042.f0:	84.78 %
+--------------------------
+
+### Compare resultados_pitch/hamming/rl044.f0ref and resultados_pitch/hamming/rl044.f0
+Num. frames:	267 = 131 unvoiced + 136 voiced
+Unvoiced frames as voiced:	4/131 (3.05 %)
+Voiced frames as unvoiced:	35/136 (25.74 %)
+Gross voiced errors (+20.00 %):	2/101 (1.98 %)
+MSE of fine errors:	1.33 %
+
+===>	resultados_pitch/hamming/rl044.f0:	83.72 %
+--------------------------
+
+### Compare resultados_pitch/hamming/rl046.f0ref and resultados_pitch/hamming/rl046.f0
+Num. frames:	267 = 191 unvoiced + 76 voiced
+Unvoiced frames as voiced:	9/191 (4.71 %)
+Voiced frames as unvoiced:	17/76 (22.37 %)
+Gross voiced errors (+20.00 %):	1/59 (1.69 %)
+MSE of fine errors:	1.04 %
+
+===>	resultados_pitch/hamming/rl046.f0:	86.28 %
+--------------------------
+
+### Compare resultados_pitch/hamming/rl048.f0ref and resultados_pitch/hamming/rl048.f0
+Num. frames:	267 = 162 unvoiced + 105 voiced
+Unvoiced frames as voiced:	10/162 (6.17 %)
+Voiced frames as unvoiced:	42/105 (40.00 %)
+Gross voiced errors (+20.00 %):	2/63 (3.17 %)
+MSE of fine errors:	1.38 %
+
+===>	resultados_pitch/hamming/rl048.f0:	76.17 %
+--------------------------
+
+### Compare resultados_pitch/hamming/rl050.f0ref and resultados_pitch/hamming/rl050.f0
+Num. frames:	267 = 143 unvoiced + 124 voiced
+Unvoiced frames as voiced:	5/143 (3.50 %)
+Voiced frames as unvoiced:	13/124 (10.48 %)
+Gross voiced errors (+20.00 %):	2/111 (1.80 %)
+MSE of fine errors:	0.99 %
+
+===>	resultados_pitch/hamming/rl050.f0:	91.89 %
+--------------------------
+
+### Compare resultados_pitch/hamming/sb002.f0ref and resultados_pitch/hamming/sb002.f0
+Num. frames:	200 = 130 unvoiced + 70 voiced
+Unvoiced frames as voiced:	7/130 (5.38 %)
+Voiced frames as unvoiced:	2/70 (2.86 %)
+Gross voiced errors (+20.00 %):	1/68 (1.47 %)
+MSE of fine errors:	2.60 %
+
+===>	resultados_pitch/hamming/sb002.f0:	92.37 %
+--------------------------
+
+### Compare resultados_pitch/hamming/sb004.f0ref and resultados_pitch/hamming/sb004.f0
+Num. frames:	200 = 126 unvoiced + 74 voiced
+Unvoiced frames as voiced:	7/126 (5.56 %)
+Voiced frames as unvoiced:	7/74 (9.46 %)
+Gross voiced errors (+20.00 %):	0/67 (0.00 %)
+MSE of fine errors:	2.85 %
+
+===>	resultados_pitch/hamming/sb004.f0:	89.83 %
+--------------------------
+
+### Compare resultados_pitch/hamming/sb006.f0ref and resultados_pitch/hamming/sb006.f0
+Num. frames:	200 = 121 unvoiced + 79 voiced
+Unvoiced frames as voiced:	5/121 (4.13 %)
+Voiced frames as unvoiced:	9/79 (11.39 %)
+Gross voiced errors (+20.00 %):	0/70 (0.00 %)
+MSE of fine errors:	1.81 %
+
+===>	resultados_pitch/hamming/sb006.f0:	90.92 %
+--------------------------
+
+### Compare resultados_pitch/hamming/sb008.f0ref and resultados_pitch/hamming/sb008.f0
+Num. frames:	200 = 132 unvoiced + 68 voiced
+Unvoiced frames as voiced:	9/132 (6.82 %)
+Voiced frames as unvoiced:	2/68 (2.94 %)
+Gross voiced errors (+20.00 %):	1/66 (1.52 %)
+MSE of fine errors:	1.60 %
+
+===>	resultados_pitch/hamming/sb008.f0:	92.21 %
+--------------------------
+
+### Compare resultados_pitch/hamming/sb010.f0ref and resultados_pitch/hamming/sb010.f0
+Num. frames:	200 = 116 unvoiced + 84 voiced
+Unvoiced frames as voiced:	8/116 (6.90 %)
+Voiced frames as unvoiced:	5/84 (5.95 %)
+Gross voiced errors (+20.00 %):	1/79 (1.27 %)
+MSE of fine errors:	1.91 %
+
+===>	resultados_pitch/hamming/sb010.f0:	91.32 %
+--------------------------
+
+### Compare resultados_pitch/hamming/sb012.f0ref and resultados_pitch/hamming/sb012.f0
+Num. frames:	200 = 143 unvoiced + 57 voiced
+Unvoiced frames as voiced:	10/143 (6.99 %)
+Voiced frames as unvoiced:	4/57 (7.02 %)
+Gross voiced errors (+20.00 %):	0/53 (0.00 %)
+MSE of fine errors:	1.80 %
+
+===>	resultados_pitch/hamming/sb012.f0:	89.95 %
+--------------------------
+
+### Compare resultados_pitch/hamming/sb014.f0ref and resultados_pitch/hamming/sb014.f0
+Num. frames:	200 = 138 unvoiced + 62 voiced
+Unvoiced frames as voiced:	6/138 (4.35 %)
+Voiced frames as unvoiced:	1/62 (1.61 %)
+Gross voiced errors (+20.00 %):	1/61 (1.64 %)
+MSE of fine errors:	2.16 %
+
+===>	resultados_pitch/hamming/sb014.f0:	93.62 %
+--------------------------
+
+### Compare resultados_pitch/hamming/sb016.f0ref and resultados_pitch/hamming/sb016.f0
+Num. frames:	200 = 124 unvoiced + 76 voiced
+Unvoiced frames as voiced:	10/124 (8.06 %)
+Voiced frames as unvoiced:	4/76 (5.26 %)
+Gross voiced errors (+20.00 %):	1/72 (1.39 %)
+MSE of fine errors:	3.19 %
+
+===>	resultados_pitch/hamming/sb016.f0:	89.45 %
+--------------------------
+
+### Compare resultados_pitch/hamming/sb018.f0ref and resultados_pitch/hamming/sb018.f0
+Num. frames:	200 = 142 unvoiced + 58 voiced
+Unvoiced frames as voiced:	6/142 (4.23 %)
+Voiced frames as unvoiced:	2/58 (3.45 %)
+Gross voiced errors (+20.00 %):	1/56 (1.79 %)
+MSE of fine errors:	2.80 %
+
+===>	resultados_pitch/hamming/sb018.f0:	92.25 %
+--------------------------
+
+### Compare resultados_pitch/hamming/sb020.f0ref and resultados_pitch/hamming/sb020.f0
+Num. frames:	200 = 164 unvoiced + 36 voiced
+Unvoiced frames as voiced:	5/164 (3.05 %)
+Voiced frames as unvoiced:	1/36 (2.78 %)
+Gross voiced errors (+20.00 %):	0/35 (0.00 %)
+MSE of fine errors:	3.63 %
+
+===>	resultados_pitch/hamming/sb020.f0:	91.63 %
+--------------------------
+
+### Compare resultados_pitch/hamming/sb022.f0ref and resultados_pitch/hamming/sb022.f0
+Num. frames:	200 = 132 unvoiced + 68 voiced
+Unvoiced frames as voiced:	5/132 (3.79 %)
+Voiced frames as unvoiced:	4/68 (5.88 %)
+Gross voiced errors (+20.00 %):	2/64 (3.12 %)
+MSE of fine errors:	1.88 %
+
+===>	resultados_pitch/hamming/sb022.f0:	92.63 %
+--------------------------
+
+### Compare resultados_pitch/hamming/sb024.f0ref and resultados_pitch/hamming/sb024.f0
+Num. frames:	200 = 141 unvoiced + 59 voiced
+Unvoiced frames as voiced:	11/141 (7.80 %)
+Voiced frames as unvoiced:	5/59 (8.47 %)
+Gross voiced errors (+20.00 %):	0/54 (0.00 %)
+MSE of fine errors:	2.37 %
+
+===>	resultados_pitch/hamming/sb024.f0:	88.44 %
+--------------------------
+
+### Compare resultados_pitch/hamming/sb026.f0ref and resultados_pitch/hamming/sb026.f0
+Num. frames:	267 = 186 unvoiced + 81 voiced
+Unvoiced frames as voiced:	11/186 (5.91 %)
+Voiced frames as unvoiced:	5/81 (6.17 %)
+Gross voiced errors (+20.00 %):	0/76 (0.00 %)
+MSE of fine errors:	2.48 %
+
+===>	resultados_pitch/hamming/sb026.f0:	90.71 %
+--------------------------
+
+### Compare resultados_pitch/hamming/sb028.f0ref and resultados_pitch/hamming/sb028.f0
+Num. frames:	334 = 204 unvoiced + 130 voiced
+Unvoiced frames as voiced:	12/204 (5.88 %)
+Voiced frames as unvoiced:	9/130 (6.92 %)
+Gross voiced errors (+20.00 %):	0/121 (0.00 %)
+MSE of fine errors:	1.66 %
+
+===>	resultados_pitch/hamming/sb028.f0:	91.85 %
+--------------------------
+
+### Compare resultados_pitch/hamming/sb030.f0ref and resultados_pitch/hamming/sb030.f0
+Num. frames:	267 = 154 unvoiced + 113 voiced
+Unvoiced frames as voiced:	8/154 (5.19 %)
+Voiced frames as unvoiced:	5/113 (4.42 %)
+Gross voiced errors (+20.00 %):	8/108 (7.41 %)
+MSE of fine errors:	2.86 %
+
+===>	resultados_pitch/hamming/sb030.f0:	90.79 %
+--------------------------
+
+### Compare resultados_pitch/hamming/sb032.f0ref and resultados_pitch/hamming/sb032.f0
+Num. frames:	334 = 242 unvoiced + 92 voiced
+Unvoiced frames as voiced:	11/242 (4.55 %)
+Voiced frames as unvoiced:	1/92 (1.09 %)
+Gross voiced errors (+20.00 %):	3/91 (3.30 %)
+MSE of fine errors:	2.11 %
+
+===>	resultados_pitch/hamming/sb032.f0:	93.04 %
+--------------------------
+
+### Compare resultados_pitch/hamming/sb034.f0ref and resultados_pitch/hamming/sb034.f0
+Num. frames:	267 = 190 unvoiced + 77 voiced
+Unvoiced frames as voiced:	8/190 (4.21 %)
+Voiced frames as unvoiced:	4/77 (5.19 %)
+Gross voiced errors (+20.00 %):	1/73 (1.37 %)
+MSE of fine errors:	1.87 %
+
+===>	resultados_pitch/hamming/sb034.f0:	92.58 %
+--------------------------
+
+### Compare resultados_pitch/hamming/sb036.f0ref and resultados_pitch/hamming/sb036.f0
+Num. frames:	334 = 198 unvoiced + 136 voiced
+Unvoiced frames as voiced:	11/198 (5.56 %)
+Voiced frames as unvoiced:	2/136 (1.47 %)
+Gross voiced errors (+20.00 %):	2/134 (1.49 %)
+MSE of fine errors:	2.97 %
+
+===>	resultados_pitch/hamming/sb036.f0:	92.85 %
+--------------------------
+
+### Compare resultados_pitch/hamming/sb038.f0ref and resultados_pitch/hamming/sb038.f0
+Num. frames:	267 = 193 unvoiced + 74 voiced
+Unvoiced frames as voiced:	17/193 (8.81 %)
+Voiced frames as unvoiced:	4/74 (5.41 %)
+Gross voiced errors (+20.00 %):	2/70 (2.86 %)
+MSE of fine errors:	2.39 %
+
+===>	resultados_pitch/hamming/sb038.f0:	87.95 %
+--------------------------
+
+### Compare resultados_pitch/hamming/sb040.f0ref and resultados_pitch/hamming/sb040.f0
+Num. frames:	267 = 152 unvoiced + 115 voiced
+Unvoiced frames as voiced:	12/152 (7.89 %)
+Voiced frames as unvoiced:	2/115 (1.74 %)
+Gross voiced errors (+20.00 %):	1/113 (0.88 %)
+MSE of fine errors:	2.45 %
+
+===>	resultados_pitch/hamming/sb040.f0:	92.20 %
+--------------------------
+
+### Compare resultados_pitch/hamming/sb042.f0ref and resultados_pitch/hamming/sb042.f0
+Num. frames:	267 = 152 unvoiced + 115 voiced
+Unvoiced frames as voiced:	11/152 (7.24 %)
+Voiced frames as unvoiced:	7/115 (6.09 %)
+Gross voiced errors (+20.00 %):	0/108 (0.00 %)
+MSE of fine errors:	3.33 %
+
+===>	resultados_pitch/hamming/sb042.f0:	90.05 %
+--------------------------
+
+### Compare resultados_pitch/hamming/sb044.f0ref and resultados_pitch/hamming/sb044.f0
+Num. frames:	334 = 195 unvoiced + 139 voiced
+Unvoiced frames as voiced:	14/195 (7.18 %)
+Voiced frames as unvoiced:	5/139 (3.60 %)
+Gross voiced errors (+20.00 %):	0/134 (0.00 %)
+MSE of fine errors:	2.70 %
+
+===>	resultados_pitch/hamming/sb044.f0:	91.65 %
+--------------------------
+
+### Compare resultados_pitch/hamming/sb046.f0ref and resultados_pitch/hamming/sb046.f0
+Num. frames:	267 = 184 unvoiced + 83 voiced
+Unvoiced frames as voiced:	17/184 (9.24 %)
+Voiced frames as unvoiced:	5/83 (6.02 %)
+Gross voiced errors (+20.00 %):	1/78 (1.28 %)
+MSE of fine errors:	2.49 %
+
+===>	resultados_pitch/hamming/sb046.f0:	88.20 %
+--------------------------
+
+### Compare resultados_pitch/hamming/sb048.f0ref and resultados_pitch/hamming/sb048.f0
+Num. frames:	267 = 152 unvoiced + 115 voiced
+Unvoiced frames as voiced:	6/152 (3.95 %)
+Voiced frames as unvoiced:	5/115 (4.35 %)
+Gross voiced errors (+20.00 %):	0/110 (0.00 %)
+MSE of fine errors:	2.12 %
+
+===>	resultados_pitch/hamming/sb048.f0:	93.77 %
+--------------------------
+
+### Compare resultados_pitch/hamming/sb050.f0ref and resultados_pitch/hamming/sb050.f0
+Num. frames:	267 = 134 unvoiced + 133 voiced
+Unvoiced frames as voiced:	16/134 (11.94 %)
+Voiced frames as unvoiced:	3/133 (2.26 %)
+Gross voiced errors (+20.00 %):	3/130 (2.31 %)
+MSE of fine errors:	1.60 %
+
+===>	resultados_pitch/hamming/sb050.f0:	90.83 %
+--------------------------
+
