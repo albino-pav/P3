@@ -21,11 +21,12 @@ static const char USAGE[] = R"(
 get_pitch - Pitch Estimator
 
 Usage:
-    get_pitch [options] <input-wav> <output-txt>
+    get_pitch [--rmaxnorm=<umbral>] [--hamming] [--dc] [--median] <input-wav> <output-txt>
     get_pitch (-h | --help)
     get_pitch --version
 
 Options:
+    -m, --rmaxnorm=<umbral> Umbral para la decisión de sordo/sonoro [default: 0.4]
     -h, --help  Show this screen
     --version   Show the version of the project
     --hamming   Use a Hamming window instead of rectangular
@@ -42,8 +43,7 @@ Arguments:
 int main(int argc, const char *argv[]) {
 
   // Leer los argumentos y las opciones.
-  std::map<std::string, docopt::value> args = docopt::docopt(
-      USAGE,
+  std::map<std::string, docopt::value> args = docopt::docopt(USAGE,
       {argv + 1, argv + argc},
       true,
       "2.0"
@@ -51,7 +51,6 @@ int main(int argc, const char *argv[]) {
 
   string input_wav = args["<input-wav>"].asString();
   string output_txt = args["<output-txt>"].asString();
-
   bool use_hamming = args["--hamming"].asBool();
   bool use_dc = args["--dc"].asBool();
   bool use_median = args["--median"].asBool();
@@ -75,13 +74,9 @@ int main(int argc, const char *argv[]) {
   }
 
   // Configurar el analizador.
-  PitchAnalyzer analyzer(
-      n_len,
-      rate,
+  PitchAnalyzer analyzer(n_len, rate,
       use_hamming ? PitchAnalyzer::HAMMING : PitchAnalyzer::RECT,
-      50,
-      500
-  );
+      50, 500);
 
   // Preprocesado: eliminar la componente continua.
   // Una media distinta de cero puede alterar la autocorrelación.

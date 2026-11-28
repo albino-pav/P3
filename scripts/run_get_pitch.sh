@@ -4,12 +4,11 @@
 # distinto de cero, o cero si todos devuelven cero.
 set -o pipefail
 
-# Put here the program (maybe with path)
-GETF0="get_pitch"
+GETF0="get_pitch --rmaxnorm 0.6"
 
 for fwav in pitch_db/train/*.wav; do
     ff0=${fwav/.wav/.f0}
-    echo "$GETF0 $fwav $ff0 ----"
+	echo "$GETF0 $fwav $ff0 ----"
 	$GETF0 $fwav $ff0 > /dev/null || { echo -e "\nError in $GETF0 $fwav $ff0" && exit 1; }
 done
 

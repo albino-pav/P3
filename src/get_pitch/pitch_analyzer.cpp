@@ -71,7 +71,7 @@ namespace upc {
     // Umbrales iniciales: ajustar con los audios de la práctica.
     const float minPot = -40.0F;
     const float minR1 = 0.30F;
-    const float minRmax = 0.40F;
+    const float minRmax = 0.42F;
 
     // true: trama sorda. false: trama sonora.
     return pot < minPot ||
@@ -121,8 +121,23 @@ namespace upc {
     if (unvoiced(pot, r[1] / r[0], r[lag] / r[0]))
       return 0.0F;
 
-    return static_cast<float>(samplingFreq) /
-           static_cast<float>(lag);
+    // Interpolación parabólica alrededor del máximo para estimar un
+    // retardo fraccionario y reducir el error de cuantización del pitch.
+    float retardo_estimado = static_cast<float>(lag);
+    if (lag > 0 && lag + 1 < r.size()) {
+      const float denominador = r[lag - 1] - 2.0F * r[lag] + r[lag + 1];
+      if (fabs(denominador) > 1e-10F) {
+        float desplazamiento =
+            0.5F * (r[lag - 1] - r[lag + 1]) / denominador;
+        if (desplazamiento < -0.5F)
+          desplazamiento = -0.5F;
+        else if (desplazamiento > 0.5F)
+          desplazamiento = 0.5F;
+        retardo_estimado += desplazamiento;
+      }
+    }
+
+    return static_cast<float>(samplingFreq) / retardo_estimado;
   }
 
 }

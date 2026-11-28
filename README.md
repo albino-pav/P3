@@ -97,6 +97,76 @@ Ejercicios de ampliación
   la longitud del filtro.
    
 
+Respuestas y memoria de la práctica
+-----------------------------------
+
+### Ejercicios básicos
+
+#### Autocorrelación y estimación del periodo
+
+El estimador procesa tramas de 30 ms con un desplazamiento de 15 ms. Para cada trama calcula la autocorrelación y busca el máximo secundario dentro del intervalo de retardos correspondiente a 50–500 Hz. Convierte el retardo a frecuencia mediante `F0 = frecuencia_de_muestreo / retardo`.
+
+Se incorporó una interpolación parabólica alrededor del máximo para obtener un retardo fraccionario y reducir la cuantización por retardos enteros. El resultado debe valorarse con `pitch_evaluate`; no se atribuye a esta técnica una mejora aislada porque las últimas ejecuciones no se hicieron como una comparación controlada de un solo cambio.
+
+**Pendiente de ajustar al guion:** el código busca el mayor valor del intervalo de retardos, mientras que el enunciado pide localizar el primer máximo secundario. Hay que resolver esta diferencia y medirla de forma aislada.
+
+La figura muestra una trama sonora de `prueba.wav` de 30 ms y su autocorrelación. En esta trama, el primer máximo secundario está en el retardo 78, equivalente a 256,41 Hz, que coincide con la referencia FDA de la trama. En este ejemplo coinciden el primer máximo y el máximo global del intervalo; no se presupone que ocurra en todas las tramas.
+
+![Señal de 30 ms, periodo y autocorrelación normalizada con el primer máximo secundario marcado](figuras/autocorrelacion_prueba.svg)
+
+#### Decisión sonora/sorda
+
+Una trama se clasifica como sorda si falla cualquiera de los criterios actuales:
+
+| Medida | Umbral actual |
+|---|---:|
+| Potencia `10 log10(r[0])` | -40 dB |
+| Autocorrelación normalizada en lag 1 (`r1norm`) | 0,30 |
+| Máximo secundario normalizado (`rmaxnorm`) | 0,42 |
+
+#### Análisis con WaveSurfer
+
+**Pendiente de evidencia.** Se debe incluir una captura de WaveSurfer con el pitch y, si están disponibles, la señal, potencia `r[0]`, `r1norm` y `rmaxnorm`, usando un desplazamiento de 15 ms. También debe identificarse un segmento sonoro para analizar la decisión de sonoridad.
+
+#### Comparación con WaveSurfer
+
+**Pendiente de evidencia.** Se compararán los contornos de WaveSurfer y `get_pitch` sobre la misma señal y con desplazamiento de 15 ms. El audio de prueba incluido es `prueba.wav`.
+
+#### Optimización y evaluación
+
+El último resumen de `pitch_evaluate` compartido para `pitch_db/train` es:
+
+| Métrica | Resultado |
+|---|---:|
+| Tramas | 11 200: 7 045 sordas y 4 155 sonoras |
+| Sordas clasificadas como sonoras | 465/7 045 (6,60 %) |
+| Sonoras clasificadas como sordas | 418/4 155 (10,06 %) |
+| Errores groseros de F0 (>20 %) | 52/3 737 (1,39 %) |
+| MSE de errores finos | 2,29 % |
+| **TOTAL** | **89,19 %** |
+
+La captura anterior mostraba un TOTAL de 89,01 %. La diferencia observada es de 0,18 puntos porcentuales; no se atribuye a un cambio concreto porque las condiciones entre ejecuciones no están registradas como una comparación controlada. En el último resumen, las sonoras clasificadas como sordas son más frecuentes que las sordas clasificadas como sonoras. Esto orienta el siguiente análisis, pero no demuestra por sí solo qué ajuste será mejor.
+
+El código usa actualmente los umbrales fijos indicados arriba. Aunque `--rmaxnorm` aparece en la ayuda y en el script de ejecución, la versión actual de `get_pitch.cpp` no lee ese argumento. Por tanto, el valor indicado en el comando no cambia el umbral activo de 0,42. Esta discrepancia debe resolverse antes de presentar una optimización de ese parámetro.
+
+### Ejercicios de ampliación
+
+#### Opciones de línea de comandos
+
+El programa muestra opciones mediante `docopt_cpp`. **Pendiente de evidencia y revisión:** incluir una captura del mensaje de ayuda y un ejemplo que termine correctamente; comprobar también que cada parámetro anunciado afecta al cálculo correspondiente.
+
+#### Técnicas adicionales
+
+La interpolación parabólica del máximo de autocorrelación está incorporada. Otras posibilidades para evaluar —sin considerarlas implementadas ni como resultados medidos— se desarrollan en [IDEAS_MEJORA.md](IDEAS_MEJORA.md). Cualquier resultado nuevo se añadirá aquí únicamente después de ejecutar `pitch_evaluate` sobre la misma base de entrenamiento.
+
+### Evidencias pendientes para completar la entrega
+
+1. Captura de WaveSurfer con `prueba.wav`, el pitch, los paneles de potencia/autocorrelación que estén disponibles, eje temporal visible y desplazamiento de 15 ms. Si no caben todos los paneles, sirven varias capturas.
+2. Exportación del contorno F0 de WaveSurfer —o captura legible— para `prueba.wav`, junto con el `prueba.f0` generado por la compilación actual, para preparar la comparación.
+3. Captura de terminal donde se vea `get_pitch --help` y un ejemplo de utilización válido.
+4. Estudio controlado de parámetros con tabla de errores y TOTAL, verificando que los argumentos probados sí afectan al estimador.
+5. `make release` sin errores antes de entregar y comprobar que los ejecutables y scripts instalados corresponden al código final.
+
 Evaluación *ciega* del estimador
 -------------------------------
 
