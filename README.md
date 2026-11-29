@@ -118,6 +118,8 @@ Ejercicios básicos
       característiques són les que calcula el programa (`get_pitch -F fitxer`), i la zona ombrejada són les
       trames sonores de la referència:
 
+      <img src="img/wavesurfer_caracteristiques.png" width="700" align="center">
+
       <img src="img/caracteristiques.png" width="700" align="center">
 
       A la vista de la gràfica:
@@ -201,7 +203,10 @@ Ejercicios de ampliación
     con los argumentos añadidos.
 
     Missatge d'ajuda (`get_pitch --help`):
-
+    <br>
+    <p align="center">
+    <img src="img/get_pitch_help.png" width="700">
+    </p>
     ```
 
     get_pitch - Pitch Estimator 
@@ -238,21 +243,6 @@ Ejercicios de ampliación
                         - If considered unvoiced, f0 must be set to f0 = 0
     ```
 
-    Exemple d'ús amb els arguments afegits:
-
-    ```
-    $ get_pitch --lowpass 350 --clip 0.25 --median 3 --medtol 0.3 prueba.wav prueba.f0
-    $ pitch_evaluate prueba.f0ref
-    ### Compare prueba.f0ref and prueba.f0
-    Num. frames:	200 = 113 unvoiced + 87 voiced
-    Unvoiced frames as voiced:	5/113 (4.42 %)
-    Voiced frames as unvoiced:	2/87 (2.30 %)
-    Gross voiced errors (+20.00 %):	0/85 (0.00 %)
-    MSE of fine errors:	2.30 %
-
-    ===>	prueba.f0:	94.24 %
-    --------------------------
-    ```
 
     Els valors per defecte són els òptims, de manera que `get_pitch fitxer.wav fitxer.f0` (sense opcions)
     ja fa servir la millor configuració, que és la que s'utilitzarà a l'avaluació cega.
