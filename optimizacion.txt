@@ -1,0 +1,54 @@
+Pot=-50 R1=0.6 Rmax=0.35
+===>	TOTAL:	91.30 %
+Pot=-50 R1=0.6 Rmax=0.40
+===>	TOTAL:	91.53 %
+Pot=-50 R1=0.6 Rmax=0.45
+===>	TOTAL:	90.79 %
+Pot=-50 R1=0.7 Rmax=0.35
+===>	TOTAL:	91.33 %
+Pot=-50 R1=0.7 Rmax=0.40
+===>	TOTAL:	91.56 %
+Pot=-50 R1=0.7 Rmax=0.45
+===>	TOTAL:	90.79 %
+Pot=-50 R1=0.8 Rmax=0.35
+===>	TOTAL:	91.27 %
+Pot=-50 R1=0.8 Rmax=0.40
+===>	TOTAL:	91.46 %
+Pot=-50 R1=0.8 Rmax=0.45
+===>	TOTAL:	90.72 %
+Pot=-55 R1=0.6 Rmax=0.35
+===>	TOTAL:	91.37 %
+Pot=-55 R1=0.6 Rmax=0.40
+===>	TOTAL:	91.69 %
+Pot=-55 R1=0.6 Rmax=0.45
+===>	TOTAL:	90.95 %
+Pot=-55 R1=0.7 Rmax=0.35
+===>	TOTAL:	91.40 %
+Pot=-55 R1=0.7 Rmax=0.40
+===>	TOTAL:	91.71 %
+Pot=-55 R1=0.7 Rmax=0.45
+===>	TOTAL:	90.95 %
+Pot=-55 R1=0.8 Rmax=0.35
+===>	TOTAL:	91.38 %
+Pot=-55 R1=0.8 Rmax=0.40
+===>	TOTAL:	91.63 %
+Pot=-55 R1=0.8 Rmax=0.45
+===>	TOTAL:	90.89 %
+Pot=-60 R1=0.6 Rmax=0.35
+===>	TOTAL:	91.37 %
+Pot=-60 R1=0.6 Rmax=0.40
+===>	TOTAL:	91.72 %
+Pot=-60 R1=0.6 Rmax=0.45
+===>	TOTAL:	91.01 %
+Pot=-60 R1=0.7 Rmax=0.35
+===>	TOTAL:	91.40 %
+Pot=-60 R1=0.7 Rmax=0.40
+===>	TOTAL:	91.73 %
+Pot=-60 R1=0.7 Rmax=0.45
+===>	TOTAL:	91.01 %
+Pot=-60 R1=0.8 Rmax=0.35
+===>	TOTAL:	91.38 %
+Pot=-60 R1=0.8 Rmax=0.40
+===>	TOTAL:	91.64 %
+Pot=-60 R1=0.8 Rmax=0.45
+===>	TOTAL:	90.94 %
