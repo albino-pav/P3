@@ -114,11 +114,13 @@ Ejercicios básicos
 	    Recuerde configurar los paneles de datos para que el desplazamiento de ventana sea el adecuado, que
 		en esta práctica es de 15 ms.
 
-      Hem fet la gràfica amb Python en lloc de `wavesurfer`, amb el mateix desplazament de 15 ms. Les
-      característiques són les que calcula el programa (`get_pitch -F fitxer`), i la zona ombrejada són les
-      trames sonores de la referència:
+      Captura de `wavesurfer` amb `prueba.wav`: pitch, potència, rmaxnorm (vermell), r1norm i senyal:
 
       <img src="img/wavesurfer_caracteristiques.png" width="700" align="center">
+
+      També hem fet la gràfica amb Python, amb el mateix desplaçament de 15 ms i afegint-hi la ZCR. Les
+      característiques són les que calcula el programa (`get_pitch -F fitxer`), i la zona ombrejada són les
+      trames sonores de la referència:
 
       <img src="img/caracteristiques.png" width="700" align="center">
 
@@ -202,47 +204,9 @@ Ejercicios de ampliación
   * Inserte un *pantallazo* en el que se vea el mensaje de ayuda del programa y un ejemplo de utilización
     con los argumentos añadidos.
 
-    Missatge d'ajuda (`get_pitch --help`):
-    <br>
-    <p align="center">
-    <img src="img/get_pitch_help.png" width="700">
-    </p>
-    ```
+    Missatge d'ajuda (`get_pitch --help`) i exemple d'ús amb els arguments afegits:
 
-    get_pitch - Pitch Estimator 
-
-    Usage:
-        get_pitch [options] <input-wav> <output-txt>
-        get_pitch (-h | --help)
-        get_pitch --version
-
-    Options:
-        -v, --voiced FLOAT    Llindar de probabilitat de sonoritat del classificador logístic
-                              (0 = fer servir la regla de llindars -m, -1, -p) [default: 0.55]
-        -m, --rmaxnorm FLOAT  Llindar de r[lag]/r[0] per a decisió sord/sonor [default: 0.4]
-        -1, --r1norm FLOAT    Llindar de r[1]/r[0] per a decisió sord/sonor [default: 0.0]
-        -p, --pot FLOAT       Llindar de potència (dB) relatiu a la trama més forta [default: -100]
-        -c, --clip FLOAT      Nivell de center clipping (fracció del màxim de la trama) [default: 0.25]
-        -l, --lowpass FLOAT   Freqüència de tall del filtre passa-baixos en Hz (0 = sense filtre) [default: 350]
-        -w, --median INT      Longitud del filtre de mediana (1 = sense filtre) [default: 3]
-        -t, --medtol FLOAT    El filtre de mediana només canvia el valor si s'allunya de la mediana
-                              més d'aquesta fracció (0 = sempre) [default: 0.3]
-        -f, --framelen FLOAT  Longitud de la trama en ms [default: 30]
-        -o, --offset FLOAT    Desplaçament del centre de la trama en ms [default: 0]
-        -r, --refine FLOAT    Longitud (ms) dels segments per refinar el període amb correlació
-                              normalitzada (0 = sense refinament) [default: 10]
-        -F, --features FILE   Escriu les característiques de cada trama en aquest fitxer
-        -H, --hamming         Finestra de Hamming (per defecte, rectangular)
-        -h, --help  Show this screen
-        --version   Show the version of the project
-
-    Arguments:
-        input-wav   Wave file with the audio signal
-        output-txt  Output file: ASCII file with the result of the estimation:
-                        - One line per frame with the estimated f0
-                        - If considered unvoiced, f0 must be set to f0 = 0
-    ```
-
+    <img src="img/get_pitch_help.png" width="700" align="center">
 
     Els valors per defecte són els òptims, de manera que `get_pitch fitxer.wav fitxer.f0` (sense opcions)
     ja fa servir la millor configuració, que és la que s'utilitzarà a l'avaluació cega.
