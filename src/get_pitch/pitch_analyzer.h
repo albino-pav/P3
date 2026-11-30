@@ -56,6 +56,7 @@ namespace upc {
 				 )
 	{
       frameLen = fLen;
+      this -> rmaxnorm_thereshold = rmaxnorm_thereshold;
       samplingFreq = sFreq;
       set_f0_range(min_F0, max_F0);
       set_window(w);

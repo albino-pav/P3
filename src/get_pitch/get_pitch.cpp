@@ -25,6 +25,7 @@ Usage:
     get_pitch --version
 
 Options:
+    -m --rmaxnorm FLOAT.  llindar per decidir si un frame es veu o no. [default: 0.45]
     -h, --help  Show this screen
     --version   Show the version of the project
 
@@ -46,7 +47,7 @@ int main(int argc, const char *argv[]) {
 
 	std::string input_wav = args["<input-wav>"].asString();
 	std::string output_txt = args["<output-txt>"].asString();
-
+  float rmaxnorm_threshold = stof(args["--rmaxnorm"].asString());
   // Read input sound file
   unsigned int rate;
   vector<float> x;

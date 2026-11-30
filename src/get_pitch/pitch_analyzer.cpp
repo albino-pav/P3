@@ -20,8 +20,8 @@ namespace upc {
       /// \frac{1}{N}\sum_{i=0}^{N}x[1]x^*[1-m]
       /// \f]
       r[l] = 0.0F;
-      for (unsigned int n=0; n < x.size()-1; ++n){
-        r[l] += x[n]*x[n+1];
+      for (unsigned int n=0; n < x.size()-l; ++n){
+        r[l] += x[n]*x[n+l];
       }    
     }
 
@@ -62,7 +62,7 @@ namespace upc {
     /// * You can use the standard features (pot, r1norm, rmaxnorm),
     ///   or compute and use other ones.
     
-    if (rmaxnorm > 0.5) {
+    if (rmaxnorm > this -> rmaxnorm_thereshold) {
       return false;
     }
     return true;
