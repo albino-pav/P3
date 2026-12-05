@@ -1,17 +1,18 @@
 /// @file
 
-#include <iostream>
-#include <fstream>
-#include <vector>
 #include <algorithm>
-#include <string.h>
 #include <errno.h>
+#include <fstream>
+#include <iostream>
+#include <sstream>
+#include <string.h>
+#include <vector>
 
-#include "wavfile_mono.h"
-#include "pitch_analyzer.h"
 #include "docopt.h"
+#include "pitch_analyzer.h"
+#include "wavfile_mono.h"
 
-#define FRAME_LEN   0.030 /* 30 ms. */
+#define FRAME_LEN 0.030   /* 30 ms. */
 #define FRAME_SHIFT 0.015 /* 15 ms. */
 
 using namespace std;
@@ -21,17 +22,17 @@ static const char USAGE[] = R"(
 get_pitch - Pitch Estimator
 
 Usage:
-    get_pitch [--rmaxnorm=<umbral>] [--hamming] [--dc] [--median] <input-wav> <output-txt>
+    get_pitch [options] <input-wav> <output-txt>
     get_pitch (-h | --help)
     get_pitch --version
 
 Options:
-    -m, --rmaxnorm=<umbral> Umbral para la decisión de sordo/sonoro [default: 0.4]
-    -h, --help  Show this screen
-    --version   Show the version of the project
-    --hamming   Use a Hamming window instead of rectangular
-    --dc        Remove the mean of the input signal
-    --median    Apply a median filter to consecutive voiced frames
+    -h, --help              Show this screen
+    --version              Show the version of the project
+    -m, --rmaxnorm=<umbral>  Voicing threshold between 0 and 1 [default: 0.42]
+    --hamming              Use a Hamming window instead of rectangular
+    --dc                   Remove the mean of the input signal
+    --median               Apply a median filter to consecutive voiced frames
 
 Arguments:
     input-wav   Wave file with the audio signal
@@ -41,19 +42,36 @@ Arguments:
 )";
 
 int main(int argc, const char *argv[]) {
-
-  // Leer los argumentos y las opciones.
-  std::map<std::string, docopt::value> args = docopt::docopt(USAGE,
+  // Leer los argumentos.
+  map<string, docopt::value> args = docopt::docopt(
+      USAGE,
       {argv + 1, argv + argc},
       true,
-      "2.0"
-  );
+      "2.0");
 
   string input_wav = args["<input-wav>"].asString();
   string output_txt = args["<output-txt>"].asString();
+
   bool use_hamming = args["--hamming"].asBool();
   bool use_dc = args["--dc"].asBool();
   bool use_median = args["--median"].asBool();
+
+  // Leer y validar el umbral.
+  float rmax_threshold;
+  istringstream threshold_input(args["--rmaxnorm"].asString());
+
+  if (!(threshold_input >> rmax_threshold) ||
+      !(rmax_threshold >= 0.0F && rmax_threshold <= 1.0F)) {
+    cerr << "Error: --rmaxnorm debe ser un numero entre 0 y 1\n";
+    return 1;
+  }
+
+  threshold_input >> ws;
+
+  if (!threshold_input.eof()) {
+    cerr << "Error: valor invalido para --rmaxnorm\n";
+    return 1;
+  }
 
   // Leer el audio.
   unsigned int rate;
@@ -74,12 +92,16 @@ int main(int argc, const char *argv[]) {
   }
 
   // Configurar el analizador.
-  PitchAnalyzer analyzer(n_len, rate,
+  PitchAnalyzer analyzer(
+      n_len,
+      rate,
       use_hamming ? PitchAnalyzer::HAMMING : PitchAnalyzer::RECT,
-      50, 500);
+      50,
+      500);
 
-  // Preprocesado: eliminar la componente continua.
-  // Una media distinta de cero puede alterar la autocorrelación.
+  analyzer.set_rmaxnorm(rmax_threshold);
+
+  // Preprocesado opcional: eliminar la componente continua.
   if (use_dc) {
     double mean = 0.0;
 
@@ -98,23 +120,18 @@ int main(int argc, const char *argv[]) {
   const size_t frame_len = static_cast<size_t>(n_len);
   const size_t frame_shift = static_cast<size_t>(n_shift);
 
-  // Mantener el criterio del programa original: fin de trama < fin del audio.
-  // Usar índices evita construir iteradores fuera del vector.
   for (size_t pos = 0;
        pos < x.size() && x.size() - pos > frame_len;
        pos += frame_shift) {
 
     float f = analyzer(
         x.begin() + pos,
-        x.begin() + pos + frame_len
-    );
+        x.begin() + pos + frame_len);
 
     f0.push_back(f);
   }
 
-  // Postprocesado: mediana de tres tramas.
-  // Solo se aplica si las tres son sonoras para conservar
-  // las decisiones sordo/sonoro y sus transiciones.
+  // Postprocesado opcional: mediana de tres tramas sonoras.
   if (use_median && f0.size() >= 3) {
     vector<float> filtered = f0;
 
@@ -126,8 +143,7 @@ int main(int argc, const char *argv[]) {
         float values[3] = {
             f0[i - 1],
             f0[i],
-            f0[i + 1]
-        };
+            f0[i + 1]};
 
         sort(values, values + 3);
         filtered[i] = values[1];
