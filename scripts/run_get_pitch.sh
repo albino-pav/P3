@@ -1,17 +1,16 @@
 #!/bin/bash
 
-# Establecemos que el código de retorno de un pipeline sea el del último programa con código de retorno
-# distinto de cero, o cero si todos devuelven cero.
-set -o pipefail
+set -euo pipefail
 
-GETF0="get_pitch --rmaxnorm 0.6"
+# Ejecutar desde la raíz de P3.
+# Sin argumentos se utilizan los valores predeterminados del programa.
 
-for fwav in pitch_db/train/*.wav; do
-    ff0=${fwav/.wav/.f0}
-	echo "$GETF0 $fwav $ff0 ----"
-	$GETF0 $fwav $ff0 > /dev/null || { echo -e "\nError in $GETF0 $fwav $ff0" && exit 1; }
+
+for wav in pitch_db/train/*.wav; do
+  salida="${wav%.wav}.f0"
+
+  echo "Procesando: $wav"
+  get_pitch "$@" "$wav" "$salida"
 done
 
 pitch_evaluate pitch_db/train/*.f0ref
-
-exit 0

@@ -10,6 +10,18 @@ using namespace std;
 
 namespace upc {
 
+namespace {
+
+bool option_enabled(const char *name) {
+  const char *value = std::getenv(name);
+
+  return value != nullptr &&
+         value[0] == '1' &&
+         value[1] == '\0';
+}
+
+} // namespace
+
 void PitchAnalyzer::autocorrelation(
     const vector<float> &x,
     vector<float> &r) const {
@@ -17,12 +29,10 @@ void PitchAnalyzer::autocorrelation(
   for (unsigned int l = 0; l < r.size(); ++l) {
     r[l] = 0.0F;
 
-    for (unsigned int n = 0; n + l < x.size(); ++n) {
+    for (unsigned int n = 0; n + l < x.size(); ++n)
       r[l] += x[n] * x[n + l];
-    }
   }
 
-  // Evitar log(0) y divisiones entre cero.
   if (!r.empty() && r[0] == 0.0F)
     r[0] = 1e-10F;
 }
@@ -63,7 +73,6 @@ void PitchAnalyzer::set_f0_range(float min_F0, float max_F0) {
 
   npitch_max = 1 + static_cast<unsigned int>(samplingFreq / min_F0);
 
-  // La trama debe incluir al menos dos periodos.
   if (npitch_max > frameLen / 2)
     npitch_max = frameLen / 2;
 }
@@ -88,38 +97,56 @@ float PitchAnalyzer::compute_pitch(vector<float> &x) const {
   if (npitch_max <= npitch_min || npitch_max < 2)
     return 0.0F;
 
-  // Aplicar la ventana.
   for (unsigned int i = 0; i < x.size(); ++i)
     x[i] *= window[i];
 
   vector<float> r(npitch_max);
   autocorrelation(x, r);
 
-  // Buscar el máximo dentro del intervalo de retardos permitido.
-  vector<float>::const_iterator iRMax = r.begin() + npitch_min;
+  static const bool first_peak =
+      option_enabled("PITCH_FIRST_PEAK");
 
-  for (vector<float>::const_iterator iR = iRMax + 1;
-       iR != r.end(); ++iR) {
-    if (*iR > *iRMax)
-      iRMax = iR;
+  static const bool export_features =
+      option_enabled("PITCH_FEATURES");
+
+  unsigned int lag = npitch_min;
+  bool candidate_found = true;
+
+  if (first_peak) {
+    // Salir del lóbulo central buscando el primer valor no positivo.
+    unsigned int start = 1;
+
+    while (start < r.size() && r[start] > 0.0F)
+      ++start;
+
+    if (start < npitch_min)
+      start = npitch_min;
+
+    candidate_found = false;
+
+    // Primer máximo local positivo dentro del rango.
+    // Se requieren vecinos a ambos lados para reconocer el pico.
+    for (unsigned int l = start; l + 1 < r.size(); ++l) {
+      if (r[l] > 0.0F &&
+          r[l] > r[l - 1] &&
+          r[l] >= r[l + 1]) {
+
+        lag = l;
+        candidate_found = true;
+        break;
+      }
+    }
+  } else {
+    // Método de referencia: mayor valor del intervalo permitido.
+    for (unsigned int l = npitch_min + 1; l < r.size(); ++l) {
+      if (r[l] > r[lag])
+        lag = l;
+    }
   }
-
-  unsigned int lag =
-      static_cast<unsigned int>(iRMax - r.begin());
 
   float pot = 10.0F * log10(r[0]);
   float r1norm = r[1] / r[0];
-  float rmaxnorm = r[lag] / r[0];
-
-  // Exportación opcional, una fila por trama analizada.
-  // Columnas: r[0], potencia en dB, r1norm, rmaxnorm.
-  // Activar ejecutando el programa con PITCH_FEATURES=1.
-  static const bool export_features = []() {
-    const char *value = std::getenv("PITCH_FEATURES");
-    return value != nullptr &&
-           value[0] == '1' &&
-           value[1] == '\0';
-  }();
+  float rmaxnorm = candidate_found ? r[lag] / r[0] : 0.0F;
 
   if (export_features) {
     cout << r[0] << '\t'
@@ -128,10 +155,10 @@ float PitchAnalyzer::compute_pitch(vector<float> &x) const {
          << rmaxnorm << '\n';
   }
 
-  if (unvoiced(pot, r1norm, rmaxnorm))
+  if (!candidate_found || unvoiced(pot, r1norm, rmaxnorm))
     return 0.0F;
 
-  // Interpolación parabólica para obtener un retardo fraccionario.
+  // Interpolación parabólica, igual para los dos métodos.
   float retardo_estimado = static_cast<float>(lag);
 
   if (lag > 0 && lag + 1 < r.size()) {
