@@ -12,6 +12,11 @@ namespace upc {
 
     for (unsigned int l = 0; l < r.size(); ++l) {
   		/// \TODO Compute the autocorrelation r[l]
+      /// \DONE Autocorrelació calculada
+      r[l] = 0.0F;
+      for (unsigned int n = 0; n < x.size()-l; ++n){
+        r[l] += x[n]*x[n+l];
+      }    
     }
 
     if (r[0] == 0.0F) //to avoid log() and divide zero 
@@ -27,7 +32,19 @@ namespace upc {
     switch (win_type) {
     case HAMMING:
       /// \TODO Implement the Hamming window
-      break;
+          /// \DONE Ventana de Hamming.
+
+    if (frameLen == 1) {
+        window[0] = 1.0F;
+    } else {
+        for (unsigned int n = 0; n < frameLen; ++n) {
+            window[n] = 0.54F - 0.46F *
+                cos(2.0 * 3.141592653589793 * n / (frameLen - 1));
+        }
+    }
+    break;
+
+
     case RECT:
     default:
       window.assign(frameLen, 1);
@@ -50,6 +67,10 @@ namespace upc {
     /// \TODO Implement a rule to decide whether the sound is voiced or not.
     /// * You can use the standard features (pot, r1norm, rmaxnorm),
     ///   or compute and use other ones.
+    /// \DONE Decisión sonoro/sordo mediante rmaxnorm, pot y r1norm.
+    if (rmaxnorm> this->rmaxnorm_threshold && pot > this->pot_threshold && r1norm > 0.55F){
+      return false;
+    }
     return true;
   }
 
@@ -76,9 +97,12 @@ namespace upc {
     ///	   .
 	/// In either case, the lag should not exceed that of the minimum value of the pitch.
 
-    unsigned int lag = iRMax - r.begin();
+  /// \DONE Búsqueda del máximo dentro del intervalo de pitch.
 
-    float pot = 10 * log10(r[0]);
+    iRMax = max_element(iR+npitch_min, iR+npitch_max);
+    unsigned int lag = iRMax - r.begin();    
+
+    float pot = 10 * log10(r[0]); 
 
     //You can print these (and other) features, look at them using wavesurfer
     //Based on that, implement a rule for unvoiced

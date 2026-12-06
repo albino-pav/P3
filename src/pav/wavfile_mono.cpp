@@ -12,7 +12,7 @@ int readwav_mono(const string &filename, unsigned int &sampling_freq, vector<flo
   Return: 0 => OK; < 0 => Error
   **/
   SNDFILE *sndfile_in;
-  SF_INFO sf_info;
+  SF_INFO sf_info = {};
   x.clear();
   sampling_freq = 0;
 

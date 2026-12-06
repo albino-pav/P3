@@ -1,0 +1,80 @@
+===== Clipping ratio = 0.0 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	250/7045 (3.55 %)
+Voiced frames as unvoiced:	378/4155 (9.10 %)
+Gross voiced errors (+20.00 %):	49/3777 (1.30 %)
+MSE of fine errors:	2.64 %
+
+===>	TOTAL:	91.22 %
+--------------------------
+
+===== Clipping ratio = 0.1 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	248/7045 (3.52 %)
+Voiced frames as unvoiced:	386/4155 (9.29 %)
+Gross voiced errors (+20.00 %):	48/3769 (1.27 %)
+MSE of fine errors:	2.64 %
+
+===>	TOTAL:	91.17 %
+--------------------------
+
+===== Clipping ratio = 0.2 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	239/7045 (3.39 %)
+Voiced frames as unvoiced:	417/4155 (10.04 %)
+Gross voiced errors (+20.00 %):	42/3738 (1.12 %)
+MSE of fine errors:	2.63 %
+
+===>	TOTAL:	90.99 %
+--------------------------
+
+===== Clipping ratio = 0.3 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	220/7045 (3.12 %)
+Voiced frames as unvoiced:	446/4155 (10.73 %)
+Gross voiced errors (+20.00 %):	37/3709 (1.00 %)
+MSE of fine errors:	2.64 %
+
+===>	TOTAL:	90.88 %
+--------------------------
+
+===== Clipping ratio = 0.4 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	196/7045 (2.78 %)
+Voiced frames as unvoiced:	480/4155 (11.55 %)
+Gross voiced errors (+20.00 %):	36/3675 (0.98 %)
+MSE of fine errors:	2.64 %
+
+===>	TOTAL:	90.78 %
+--------------------------
+
+===== Clipping ratio = 0.5 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	187/7045 (2.65 %)
+Voiced frames as unvoiced:	522/4155 (12.56 %)
+Gross voiced errors (+20.00 %):	38/3633 (1.05 %)
+MSE of fine errors:	2.69 %
+
+===>	TOTAL:	90.39 %
+--------------------------
+
+===== Clipping ratio = 0.6 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	178/7045 (2.53 %)
+Voiced frames as unvoiced:	594/4155 (14.30 %)
+Gross voiced errors (+20.00 %):	45/3561 (1.26 %)
+MSE of fine errors:	2.69 %
+
+===>	TOTAL:	89.71 %
+--------------------------
+
+===== Clipping ratio = 0.7 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	162/7045 (2.30 %)
+Voiced frames as unvoiced:	726/4155 (17.47 %)
+Gross voiced errors (+20.00 %):	71/3429 (2.07 %)
+MSE of fine errors:	2.72 %
+
+===>	TOTAL:	88.35 %
+--------------------------
+

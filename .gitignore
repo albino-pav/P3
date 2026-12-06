@@ -5,3 +5,17 @@ __MAC*
 *DS_Store
 *Zone.Identifier
 *bak
+# Archivos generados por el estimador
+/pitch_db/train/*.f0
+/prueba.f0
+/prueba.params
+
+# Archivos temporales
+__pycache__/
+*.pyc
+
+# Archivos de edición de las figuras
+/figures/*.vsdx
+
+# Figura base sin anotaciones
+/autocorrelation.png

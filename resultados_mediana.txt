@@ -1,0 +1,60 @@
+===== Longitud mediana = 1 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	281/7045 (3.99 %)
+Voiced frames as unvoiced:	422/4155 (10.16 %)
+Gross voiced errors (+20.00 %):	53/3733 (1.42 %)
+MSE of fine errors:	2.34 %
+
+===>	TOTAL:	90.77 %
+--------------------------
+
+===== Longitud mediana = 3 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	250/7045 (3.55 %)
+Voiced frames as unvoiced:	378/4155 (9.10 %)
+Gross voiced errors (+20.00 %):	49/3777 (1.30 %)
+MSE of fine errors:	2.64 %
+
+===>	TOTAL:	91.22 %
+--------------------------
+
+===== Longitud mediana = 5 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	249/7045 (3.53 %)
+Voiced frames as unvoiced:	400/4155 (9.63 %)
+Gross voiced errors (+20.00 %):	54/3755 (1.44 %)
+MSE of fine errors:	2.89 %
+
+===>	TOTAL:	90.76 %
+--------------------------
+
+===== Longitud mediana = 7 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	278/7045 (3.95 %)
+Voiced frames as unvoiced:	472/4155 (11.36 %)
+Gross voiced errors (+20.00 %):	51/3683 (1.38 %)
+MSE of fine errors:	3.40 %
+
+===>	TOTAL:	89.33 %
+--------------------------
+
+===== Longitud mediana = 9 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	311/7045 (4.41 %)
+Voiced frames as unvoiced:	526/4155 (12.66 %)
+Gross voiced errors (+20.00 %):	55/3629 (1.52 %)
+MSE of fine errors:	4.01 %
+
+===>	TOTAL:	87.92 %
+--------------------------
+
+===== Longitud mediana = 11 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	376/7045 (5.34 %)
+Voiced frames as unvoiced:	653/4155 (15.72 %)
+Gross voiced errors (+20.00 %):	60/3502 (1.71 %)
+MSE of fine errors:	4.47 %
+
+===>	TOTAL:	85.65 %
+--------------------------
+

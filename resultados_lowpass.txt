@@ -1,0 +1,100 @@
+===== Cutoff = 0 Hz =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	250/7045 (3.55 %)
+Voiced frames as unvoiced:	378/4155 (9.10 %)
+Gross voiced errors (+20.00 %):	49/3777 (1.30 %)
+MSE of fine errors:	2.64 %
+
+===>	TOTAL:	91.22 %
+--------------------------
+
+===== Cutoff = 500 Hz =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	370/7045 (5.25 %)
+Voiced frames as unvoiced:	216/4155 (5.20 %)
+Gross voiced errors (+20.00 %):	62/3939 (1.57 %)
+MSE of fine errors:	2.81 %
+
+===>	TOTAL:	91.48 %
+--------------------------
+
+===== Cutoff = 750 Hz =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	366/7045 (5.20 %)
+Voiced frames as unvoiced:	232/4155 (5.58 %)
+Gross voiced errors (+20.00 %):	70/3923 (1.78 %)
+MSE of fine errors:	2.77 %
+
+===>	TOTAL:	91.36 %
+--------------------------
+
+===== Cutoff = 1000 Hz =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	347/7045 (4.93 %)
+Voiced frames as unvoiced:	259/4155 (6.23 %)
+Gross voiced errors (+20.00 %):	65/3896 (1.67 %)
+MSE of fine errors:	2.71 %
+
+===>	TOTAL:	91.35 %
+--------------------------
+
+===== Cutoff = 1250 Hz =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	327/7045 (4.64 %)
+Voiced frames as unvoiced:	261/4155 (6.28 %)
+Gross voiced errors (+20.00 %):	63/3894 (1.62 %)
+MSE of fine errors:	2.74 %
+
+===>	TOTAL:	91.50 %
+--------------------------
+
+===== Cutoff = 1500 Hz =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	324/7045 (4.60 %)
+Voiced frames as unvoiced:	280/4155 (6.74 %)
+Gross voiced errors (+20.00 %):	59/3875 (1.52 %)
+MSE of fine errors:	2.73 %
+
+===>	TOTAL:	91.37 %
+--------------------------
+
+===== Cutoff = 2000 Hz =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	318/7045 (4.51 %)
+Voiced frames as unvoiced:	294/4155 (7.08 %)
+Gross voiced errors (+20.00 %):	59/3861 (1.53 %)
+MSE of fine errors:	2.73 %
+
+===>	TOTAL:	91.29 %
+--------------------------
+
+===== Cutoff = 2500 Hz =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	301/7045 (4.27 %)
+Voiced frames as unvoiced:	306/4155 (7.36 %)
+Gross voiced errors (+20.00 %):	59/3849 (1.53 %)
+MSE of fine errors:	2.70 %
+
+===>	TOTAL:	91.35 %
+--------------------------
+
+===== Cutoff = 3000 Hz =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	295/7045 (4.19 %)
+Voiced frames as unvoiced:	311/4155 (7.48 %)
+Gross voiced errors (+20.00 %):	57/3844 (1.48 %)
+MSE of fine errors:	2.71 %
+
+===>	TOTAL:	91.36 %
+--------------------------
+
+===== Cutoff = 4000 Hz =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	279/7045 (3.96 %)
+Voiced frames as unvoiced:	330/4155 (7.94 %)
+Gross voiced errors (+20.00 %):	52/3825 (1.36 %)
+MSE of fine errors:	2.69 %
+
+===>	TOTAL:	91.36 %
+--------------------------
+

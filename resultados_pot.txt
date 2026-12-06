@@ -1,0 +1,480 @@
+===== pot = -40 | rmaxnorm = 0.35 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	743/7045 (10.55 %)
+Voiced frames as unvoiced:	253/4155 (6.09 %)
+Gross voiced errors (+20.00 %):	84/3902 (2.15 %)
+MSE of fine errors:	2.60 %
+
+===>	TOTAL:	87.90 %
+--------------------------
+
+===== pot = -40 | rmaxnorm = 0.40 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	528/7045 (7.49 %)
+Voiced frames as unvoiced:	368/4155 (8.86 %)
+Gross voiced errors (+20.00 %):	58/3787 (1.53 %)
+MSE of fine errors:	2.44 %
+
+===>	TOTAL:	88.95 %
+--------------------------
+
+===== pot = -40 | rmaxnorm = 0.41 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	500/7045 (7.10 %)
+Voiced frames as unvoiced:	390/4155 (9.39 %)
+Gross voiced errors (+20.00 %):	55/3765 (1.46 %)
+MSE of fine errors:	2.37 %
+
+===>	TOTAL:	89.07 %
+--------------------------
+
+===== pot = -40 | rmaxnorm = 0.42 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	469/7045 (6.66 %)
+Voiced frames as unvoiced:	417/4155 (10.04 %)
+Gross voiced errors (+20.00 %):	52/3738 (1.39 %)
+MSE of fine errors:	2.32 %
+
+===>	TOTAL:	89.15 %
+--------------------------
+
+===== pot = -40 | rmaxnorm = 0.43 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	439/7045 (6.23 %)
+Voiced frames as unvoiced:	448/4155 (10.78 %)
+Gross voiced errors (+20.00 %):	49/3707 (1.32 %)
+MSE of fine errors:	2.29 %
+
+===>	TOTAL:	89.14 %
+--------------------------
+
+===== pot = -40 | rmaxnorm = 0.44 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	418/7045 (5.93 %)
+Voiced frames as unvoiced:	481/4155 (11.58 %)
+Gross voiced errors (+20.00 %):	43/3674 (1.17 %)
+MSE of fine errors:	2.28 %
+
+===>	TOTAL:	89.05 %
+--------------------------
+
+===== pot = -40 | rmaxnorm = 0.45 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	401/7045 (5.69 %)
+Voiced frames as unvoiced:	513/4155 (12.35 %)
+Gross voiced errors (+20.00 %):	40/3642 (1.10 %)
+MSE of fine errors:	2.22 %
+
+===>	TOTAL:	88.95 %
+--------------------------
+
+===== pot = -40 | rmaxnorm = 0.47 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	350/7045 (4.97 %)
+Voiced frames as unvoiced:	584/4155 (14.06 %)
+Gross voiced errors (+20.00 %):	34/3571 (0.95 %)
+MSE of fine errors:	2.14 %
+
+===>	TOTAL:	88.80 %
+--------------------------
+
+===== pot = -35 | rmaxnorm = 0.35 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	627/7045 (8.90 %)
+Voiced frames as unvoiced:	253/4155 (6.09 %)
+Gross voiced errors (+20.00 %):	84/3902 (2.15 %)
+MSE of fine errors:	2.60 %
+
+===>	TOTAL:	88.92 %
+--------------------------
+
+===== pot = -35 | rmaxnorm = 0.40 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	434/7045 (6.16 %)
+Voiced frames as unvoiced:	368/4155 (8.86 %)
+Gross voiced errors (+20.00 %):	58/3787 (1.53 %)
+MSE of fine errors:	2.44 %
+
+===>	TOTAL:	89.79 %
+--------------------------
+
+===== pot = -35 | rmaxnorm = 0.41 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	409/7045 (5.81 %)
+Voiced frames as unvoiced:	390/4155 (9.39 %)
+Gross voiced errors (+20.00 %):	55/3765 (1.46 %)
+MSE of fine errors:	2.37 %
+
+===>	TOTAL:	89.89 %
+--------------------------
+
+===== pot = -35 | rmaxnorm = 0.42 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	381/7045 (5.41 %)
+Voiced frames as unvoiced:	417/4155 (10.04 %)
+Gross voiced errors (+20.00 %):	52/3738 (1.39 %)
+MSE of fine errors:	2.32 %
+
+===>	TOTAL:	89.94 %
+--------------------------
+
+===== pot = -35 | rmaxnorm = 0.43 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	355/7045 (5.04 %)
+Voiced frames as unvoiced:	448/4155 (10.78 %)
+Gross voiced errors (+20.00 %):	49/3707 (1.32 %)
+MSE of fine errors:	2.29 %
+
+===>	TOTAL:	89.90 %
+--------------------------
+
+===== pot = -35 | rmaxnorm = 0.44 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	336/7045 (4.77 %)
+Voiced frames as unvoiced:	481/4155 (11.58 %)
+Gross voiced errors (+20.00 %):	43/3674 (1.17 %)
+MSE of fine errors:	2.28 %
+
+===>	TOTAL:	89.79 %
+--------------------------
+
+===== pot = -35 | rmaxnorm = 0.45 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	322/7045 (4.57 %)
+Voiced frames as unvoiced:	513/4155 (12.35 %)
+Gross voiced errors (+20.00 %):	40/3642 (1.10 %)
+MSE of fine errors:	2.22 %
+
+===>	TOTAL:	89.67 %
+--------------------------
+
+===== pot = -35 | rmaxnorm = 0.47 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	277/7045 (3.93 %)
+Voiced frames as unvoiced:	584/4155 (14.06 %)
+Gross voiced errors (+20.00 %):	34/3571 (0.95 %)
+MSE of fine errors:	2.14 %
+
+===>	TOTAL:	89.46 %
+--------------------------
+
+===== pot = -30 | rmaxnorm = 0.35 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	586/7045 (8.32 %)
+Voiced frames as unvoiced:	253/4155 (6.09 %)
+Gross voiced errors (+20.00 %):	84/3902 (2.15 %)
+MSE of fine errors:	2.60 %
+
+===>	TOTAL:	89.29 %
+--------------------------
+
+===== pot = -30 | rmaxnorm = 0.40 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	407/7045 (5.78 %)
+Voiced frames as unvoiced:	368/4155 (8.86 %)
+Gross voiced errors (+20.00 %):	58/3787 (1.53 %)
+MSE of fine errors:	2.44 %
+
+===>	TOTAL:	90.04 %
+--------------------------
+
+===== pot = -30 | rmaxnorm = 0.41 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	385/7045 (5.46 %)
+Voiced frames as unvoiced:	390/4155 (9.39 %)
+Gross voiced errors (+20.00 %):	55/3765 (1.46 %)
+MSE of fine errors:	2.37 %
+
+===>	TOTAL:	90.10 %
+--------------------------
+
+===== pot = -30 | rmaxnorm = 0.42 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	360/7045 (5.11 %)
+Voiced frames as unvoiced:	417/4155 (10.04 %)
+Gross voiced errors (+20.00 %):	52/3738 (1.39 %)
+MSE of fine errors:	2.32 %
+
+===>	TOTAL:	90.13 %
+--------------------------
+
+===== pot = -30 | rmaxnorm = 0.43 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	335/7045 (4.76 %)
+Voiced frames as unvoiced:	448/4155 (10.78 %)
+Gross voiced errors (+20.00 %):	49/3707 (1.32 %)
+MSE of fine errors:	2.29 %
+
+===>	TOTAL:	90.08 %
+--------------------------
+
+===== pot = -30 | rmaxnorm = 0.44 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	316/7045 (4.49 %)
+Voiced frames as unvoiced:	481/4155 (11.58 %)
+Gross voiced errors (+20.00 %):	43/3674 (1.17 %)
+MSE of fine errors:	2.28 %
+
+===>	TOTAL:	89.98 %
+--------------------------
+
+===== pot = -30 | rmaxnorm = 0.45 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	304/7045 (4.32 %)
+Voiced frames as unvoiced:	513/4155 (12.35 %)
+Gross voiced errors (+20.00 %):	40/3642 (1.10 %)
+MSE of fine errors:	2.22 %
+
+===>	TOTAL:	89.83 %
+--------------------------
+
+===== pot = -30 | rmaxnorm = 0.47 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	261/7045 (3.70 %)
+Voiced frames as unvoiced:	584/4155 (14.06 %)
+Gross voiced errors (+20.00 %):	34/3571 (0.95 %)
+MSE of fine errors:	2.14 %
+
+===>	TOTAL:	89.61 %
+--------------------------
+
+===== pot = -25 | rmaxnorm = 0.35 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	539/7045 (7.65 %)
+Voiced frames as unvoiced:	254/4155 (6.11 %)
+Gross voiced errors (+20.00 %):	84/3901 (2.15 %)
+MSE of fine errors:	2.60 %
+
+===>	TOTAL:	89.69 %
+--------------------------
+
+===== pot = -25 | rmaxnorm = 0.40 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	374/7045 (5.31 %)
+Voiced frames as unvoiced:	369/4155 (8.88 %)
+Gross voiced errors (+20.00 %):	58/3786 (1.53 %)
+MSE of fine errors:	2.44 %
+
+===>	TOTAL:	90.33 %
+--------------------------
+
+===== pot = -25 | rmaxnorm = 0.41 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	353/7045 (5.01 %)
+Voiced frames as unvoiced:	391/4155 (9.41 %)
+Gross voiced errors (+20.00 %):	55/3764 (1.46 %)
+MSE of fine errors:	2.37 %
+
+===>	TOTAL:	90.38 %
+--------------------------
+
+===== pot = -25 | rmaxnorm = 0.42 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	333/7045 (4.73 %)
+Voiced frames as unvoiced:	417/4155 (10.04 %)
+Gross voiced errors (+20.00 %):	52/3738 (1.39 %)
+MSE of fine errors:	2.32 %
+
+===>	TOTAL:	90.37 %
+--------------------------
+
+===== pot = -25 | rmaxnorm = 0.43 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	312/7045 (4.43 %)
+Voiced frames as unvoiced:	448/4155 (10.78 %)
+Gross voiced errors (+20.00 %):	49/3707 (1.32 %)
+MSE of fine errors:	2.29 %
+
+===>	TOTAL:	90.29 %
+--------------------------
+
+===== pot = -25 | rmaxnorm = 0.44 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	293/7045 (4.16 %)
+Voiced frames as unvoiced:	481/4155 (11.58 %)
+Gross voiced errors (+20.00 %):	43/3674 (1.17 %)
+MSE of fine errors:	2.28 %
+
+===>	TOTAL:	90.18 %
+--------------------------
+
+===== pot = -25 | rmaxnorm = 0.45 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	282/7045 (4.00 %)
+Voiced frames as unvoiced:	513/4155 (12.35 %)
+Gross voiced errors (+20.00 %):	40/3642 (1.10 %)
+MSE of fine errors:	2.22 %
+
+===>	TOTAL:	90.03 %
+--------------------------
+
+===== pot = -25 | rmaxnorm = 0.47 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	241/7045 (3.42 %)
+Voiced frames as unvoiced:	584/4155 (14.06 %)
+Gross voiced errors (+20.00 %):	34/3571 (0.95 %)
+MSE of fine errors:	2.14 %
+
+===>	TOTAL:	89.79 %
+--------------------------
+
+===== pot = -20 | rmaxnorm = 0.35 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	483/7045 (6.86 %)
+Voiced frames as unvoiced:	263/4155 (6.33 %)
+Gross voiced errors (+20.00 %):	83/3892 (2.13 %)
+MSE of fine errors:	2.59 %
+
+===>	TOTAL:	90.12 %
+--------------------------
+
+===== pot = -20 | rmaxnorm = 0.40 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	338/7045 (4.80 %)
+Voiced frames as unvoiced:	378/4155 (9.10 %)
+Gross voiced errors (+20.00 %):	57/3777 (1.51 %)
+MSE of fine errors:	2.44 %
+
+===>	TOTAL:	90.57 %
+--------------------------
+
+===== pot = -20 | rmaxnorm = 0.41 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	321/7045 (4.56 %)
+Voiced frames as unvoiced:	400/4155 (9.63 %)
+Gross voiced errors (+20.00 %):	54/3755 (1.44 %)
+MSE of fine errors:	2.36 %
+
+===>	TOTAL:	90.59 %
+--------------------------
+
+===== pot = -20 | rmaxnorm = 0.42 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	302/7045 (4.29 %)
+Voiced frames as unvoiced:	426/4155 (10.25 %)
+Gross voiced errors (+20.00 %):	51/3729 (1.37 %)
+MSE of fine errors:	2.31 %
+
+===>	TOTAL:	90.57 %
+--------------------------
+
+===== pot = -20 | rmaxnorm = 0.43 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	284/7045 (4.03 %)
+Voiced frames as unvoiced:	457/4155 (11.00 %)
+Gross voiced errors (+20.00 %):	48/3698 (1.30 %)
+MSE of fine errors:	2.29 %
+
+===>	TOTAL:	90.46 %
+--------------------------
+
+===== pot = -20 | rmaxnorm = 0.44 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	266/7045 (3.78 %)
+Voiced frames as unvoiced:	490/4155 (11.79 %)
+Gross voiced errors (+20.00 %):	42/3665 (1.15 %)
+MSE of fine errors:	2.27 %
+
+===>	TOTAL:	90.35 %
+--------------------------
+
+===== pot = -20 | rmaxnorm = 0.45 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	255/7045 (3.62 %)
+Voiced frames as unvoiced:	522/4155 (12.56 %)
+Gross voiced errors (+20.00 %):	39/3633 (1.07 %)
+MSE of fine errors:	2.22 %
+
+===>	TOTAL:	90.19 %
+--------------------------
+
+===== pot = -20 | rmaxnorm = 0.47 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	221/7045 (3.14 %)
+Voiced frames as unvoiced:	593/4155 (14.27 %)
+Gross voiced errors (+20.00 %):	33/3562 (0.93 %)
+MSE of fine errors:	2.14 %
+
+===>	TOTAL:	89.89 %
+--------------------------
+
+===== pot = -15 | rmaxnorm = 0.35 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	416/7045 (5.90 %)
+Voiced frames as unvoiced:	321/4155 (7.73 %)
+Gross voiced errors (+20.00 %):	81/3834 (2.11 %)
+MSE of fine errors:	2.53 %
+
+===>	TOTAL:	90.22 %
+--------------------------
+
+===== pot = -15 | rmaxnorm = 0.40 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	288/7045 (4.09 %)
+Voiced frames as unvoiced:	434/4155 (10.45 %)
+Gross voiced errors (+20.00 %):	55/3721 (1.48 %)
+MSE of fine errors:	2.38 %
+
+===>	TOTAL:	90.53 %
+--------------------------
+
+===== pot = -15 | rmaxnorm = 0.41 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	277/7045 (3.93 %)
+Voiced frames as unvoiced:	454/4155 (10.93 %)
+Gross voiced errors (+20.00 %):	53/3701 (1.43 %)
+MSE of fine errors:	2.31 %
+
+===>	TOTAL:	90.52 %
+--------------------------
+
+===== pot = -15 | rmaxnorm = 0.42 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	264/7045 (3.75 %)
+Voiced frames as unvoiced:	480/4155 (11.55 %)
+Gross voiced errors (+20.00 %):	50/3675 (1.36 %)
+MSE of fine errors:	2.25 %
+
+===>	TOTAL:	90.44 %
+--------------------------
+
+===== pot = -15 | rmaxnorm = 0.43 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	248/7045 (3.52 %)
+Voiced frames as unvoiced:	511/4155 (12.30 %)
+Gross voiced errors (+20.00 %):	47/3644 (1.29 %)
+MSE of fine errors:	2.23 %
+
+===>	TOTAL:	90.32 %
+--------------------------
+
+===== pot = -15 | rmaxnorm = 0.44 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	233/7045 (3.31 %)
+Voiced frames as unvoiced:	542/4155 (13.04 %)
+Gross voiced errors (+20.00 %):	41/3613 (1.13 %)
+MSE of fine errors:	2.22 %
+
+===>	TOTAL:	90.19 %
+--------------------------
+
+===== pot = -15 | rmaxnorm = 0.45 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	223/7045 (3.17 %)
+Voiced frames as unvoiced:	574/4155 (13.81 %)
+Gross voiced errors (+20.00 %):	38/3581 (1.06 %)
+MSE of fine errors:	2.16 %
+
+===>	TOTAL:	90.02 %
+--------------------------
+
+===== pot = -15 | rmaxnorm = 0.47 =====
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	195/7045 (2.77 %)
+Voiced frames as unvoiced:	645/4155 (15.52 %)
+Gross voiced errors (+20.00 %):	32/3510 (0.91 %)
+MSE of fine errors:	2.08 %
+
+===>	TOTAL:	89.66 %
+--------------------------
+
