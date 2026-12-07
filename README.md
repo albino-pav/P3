@@ -300,6 +300,55 @@ Ejercicios de ampliación
   la longitud del filtro.
    
 
+## Optimizació adicional de l'estimador — 07/12/2026
+
+> **Versió anterior conservada a l'historial:** el 90,80 % documentat més amunt correspon a la configuració de partida (`RECT`, rang 50–500 Hz, llindar d'autocorrelació `0.49`, llindar de potència `−34 dB`). Aquesta secció registra una **nova configuració**; no s'han d'atribuir els resultats antics al codi nou.
+
+### Motivació i canvis
+
+S'ha fet una cerca iterativa de configuracions sobre els 50 enregistraments d'entrenament (11.200 trames), compilant el programa C++ i executant el `pitch_evaluate` original després de cada variant. La puntuació real depèn també de la ponderació dels errors grossos i de l'error fi, de manera que no és suficient minimitzar un únic indicador.
+
+S'han provat canvis en la finestra (RECT/Hamming), autocorrelació normalitzada, elecció del primer pic local, límits de freqüència, llindars de decisió sonor/sord, marge del criteri secundari, correcció d'octava i tractament de l'energia. La finestra de Hamming, la normalització de l'autocorrelació i el primer pic local no han millorat el resultat de partida quan s'han provat individualment.
+
+La configuració proposada manté l'algorisme original i modifica només tres valors:
+
+1. Rang de cerca del pitch: **50–350 Hz**, anteriorment 50–500 Hz. Redueix candidats harmònics incorrectes i errors grossos en els audios coneguts, però **pot perjudicar veus amb F0 real superior a 350 Hz**.
+2. Llindar d'autocorrelació principal `--rmaxnorm`: **0.46** per defecte, anteriorment `0.49`. Recupera trames sonores amb periodicitat més feble, amb el compromís d'acceptar algun soroll addicional.
+3. Llindar mínim de potència: **−19 dB**, anteriorment `−34 dB`. Redueix falses deteccions sonores de baixa energia. El valor és dependent de l'escala del senyal i no garanteix el mateix rendiment en enregistraments de nivells diferents.
+
+### Resultats del mateix avaluador
+
+| Configuració | Sordes → sonores | Sonores → sordes | Errors grossos F0 | Error fi RMS | **TOTAL** |
+|---|---:|---:|---:|---:|---:|
+| Original | 4,09 % | 9,29 % | 1,83 % | 2,54 % | **90,80 %** |
+| Rang 50–350 Hz; llindar 0.46; potència −27 dB | 4,26 % | 7,89 % | 1,25 % | 2,68 % | **91,22 %** |
+| Rang 50–350 Hz; llindar 0.46; potència −18 dB | 3,48 % | 8,57 % | 1,24 % | 2,61 % | **91,52 %** |
+| **Seleccionada:** rang 50–350 Hz; llindar 0.46; potència −19 dB | **vegeu informe de validació** | | | | **91,53 %** |
+
+La configuració seleccionada ha incrementat el score en **0,73 punts percentuals** respecte de la versió original al conjunt de 50 arxius coneguts. La millora és modesta i no s'ha de confondre amb una garantia sobre el test cec.
+
+### Revisió de robustesa de volum (important per al test cec)
+
+La configuració amb `pot < −19 dB` sense normalització obtenia un 91,53 % sobre els audios coneguts, però era sensible al nivell d'enregistrament. Per avaluar-ho s'han reescalat els mateixos WAV originals, sense modificar-ne les etiquetes de referència (`.f0ref`). El resultat és un **test de robustesa a l'amplitud**, no una validació en enregistraments independents:
+
+| Amplitud dels WAV | Estimador de partida | Optimitzat sense normalització | **Proposta robusta (RMS = 0,027)** |
+|---|---:|---:|---:|
+| 100 % | 90,80 % | 91,53 % | **91,49 %** |
+| 50 % | 90,99 % | 91,15 % | **91,49 %** |
+| 25 % | 91,03 % | 85,36 % | **91,49 %** |
+
+**Decisió de disseny:** incorporar una normalització del RMS global de cada fitxer a `0.027`, després d'eliminar el valor DC i abans de segmentar la senyal. S'evita amplificar fitxers pràcticament silenciosos (`RMS < 0.0001`) i es limita el factor de guany a 20 per motius de seguretat numèrica. La normalització no modifica la periodicitat acústica; les condicions energètiques per trama queden referides a un nivell normalitzat.
+
+En aquesta etapa es va seleccionar la **versió robusta amb normalització RMS (91,49 %)** com a base per continuar els experiments. La diferència de 0,04 punts respecte al millor valor aparent no normalitzat es compensava amb una robustesa molt millor davant canvis de volum. **Aquesta no és la versió definitiva del lliurament:** més endavant es va eliminar el filtre final de mediana i es va arribar al **91,62 %**, que és la configuració final recomanada i inclosa en aquest repositori (vegeu les seccions «Segona ronda» i «Experiment final»). Encara poden existir diferències en el test ocult (timbre, veu molt aguda, soroll de fons o condicions d'enregistrament) que no hem pogut verificar.
+
+### Validesa dels resultats
+
+Els paràmetres s'han escollit explorant el conjunt `train`, de manera que **les puntuacions sobre aquest conjunt són optimistes** i no constitueixen una validació externa independent. Les comparacions per gravació, per grups `rl/sb` o per subconjunts interns serveixen com a comprovacions de robustesa, però no eliminen el biaix derivat d'haver seleccionat les variants sobre els mateixos fitxers. La prova definitiva és l'avaluació cega de l'assignatura.
+
+En aquesta etapa es mantenien les trames de 30 ms, el desplaçament de 15 ms, l'eliminació de DC i el postprocessament anterior; es modificaven el rang de cerca, els llindars i la normalització RMS. Posteriorment, la versió definitiva va eliminar també el filtre de mediana, tal com es documenta més avall. S'ha de comprovar `make release` a l'entorn de desenvolupament/entrega abans del `pull request`.
+
+---
+
 Evaluación *ciega* del estimador
 -------------------------------
 
@@ -309,3 +358,45 @@ para compilar los programas correctamente ejecutando `make release`.
 Con los ejecutables construidos de esta manera, los profesores de la asignatura procederán a evaluar el
 estimador con la parte de test de la base de datos (desconocida para los alumnos). Una parte importante de
 la nota de la práctica recaerá en el resultado de esta evaluación.
+
+## Experiment addicional: suprimir la mediana (versió 2)
+
+Després d'obtenir un 91,49 % amb normalització RMS, hem comparat canvis senzills i compatibles amb la teoria de l'assignatura: límits de cerca de F0, umbrals, finestres, normalització de l'autocorrelació, selecció de màxims locals i postprocessament. Diverses alternatives no van superar el sistema de referència de manera consistent.
+
+La modificació incorporada en aquesta versió és **prescindir del filtre final de mediana (3/5 trames)**, però conservar el tractament dels pics aïllats, l'emplenament de microtalls i la correcció dels salts d'octava. La mediana podia substituir valors correctes del pitch per una freqüència veïna i incrementar l'error fi.
+
+| Mètrica | Base robusta | Sense mediana (v2) |
+|---|---:|---:|
+| Score total (50 WAV) | **91,49 %** | **91,62 %** |
+| Sordes classificades com a sonores | 253 / 7045 (3,59 %) | 253 / 7045 (3,59 %) |
+| Sonores classificades com a sordes | 351 / 4155 (8,45 %) | 351 / 4155 (8,45 %) |
+| Errors grossos de pitch | 47 / 3804 (1,24 %) | 48 / 3804 (1,26 %) |
+| Error fi RMS | 2,62 % | 2,47 % |
+| Score `rl` | 90,39 % | 90,58 % |
+| Score `sb` | 92,38 % | 92,45 % |
+
+S'ha fet una comprovació amb fitxers separats en un grup d'ajust i un altre de comprovació, mantenint-hi enregistraments dels dos grups de veu. La puntuació aproximada passa de 91,47 % a 91,61 % en ajust i de 91,47 % a 91,55 % en comprovació. **Això no és una validació independent de debò:** la selecció inicial dels paràmetres ja s'havia realitzat explorant el conjunt de 50 fitxers. S'ha de considerar una comprovació interna, no una estimació fiable del rendiment en el test ocult.
+
+La puntuació de la v2 es manté en 91,62 % quan la mateixa base d'àudio es reescala al 25 %, 50 % i 150 % de l'amplitud original, gràcies a la normalització RMS prèvia. Aquest assaig no verifica generalització davant altres parlants, soroll o enregistraments.
+
+**Decisió:** s'incorpora la versió sense mediana per la reducció de l'error fi i la petita millora consistent en `rl` i `sb`. Com que la diferència total és de només 0,13 punts percentuals, és recomanable conservar també la base robusta per poder tornar-hi si el rendiment amb dades independents empitjora.
+
+
+## Experiment final: continuïtat sonor/sord (versió de lliurament)
+
+S'ha dut a terme una darrera ronda de **41 variants** de postprocessament, sense introduir mètodes fora del contingut de processament de veu treballat a classe. Les proves han estudiat l'ompliment de buits de dues trames, l'eliminació de segments sonors curts, l'extensió de fronteres sonores, la correcció local de salts d'octava i el suavitzat selectiu del pitch.
+
+| Variant | Score als 50 WAV coneguts |
+|---|---:|
+| **V2, sense mediana (seleccionada)** | **91,62 %** |
+| Omplir dos fotogrames sords entre trames sonores semblants | 91,67 % |
+| Eliminar parelles sonores aïllades | 91,31 % |
+| Estendre l'inici de segments sonors | 89,49–89,81 % |
+| Estendre el final de segments sonors | 90,26–90,52 % |
+| Suavitzat selectiu del pitch | 91,60–91,61 % |
+
+Tot i que l'ompliment de buits de dues trames arriba al 91,67 %, en el subconjunt intern de comprovació baixa del **91,55 % (V2)** al **91,34 % (variant)**; per tant, s'ha descartat. Aquest subconjunt **no és un test independent**: els fitxers provenen del mateix conjunt utilitzat per optimitzar versions prèvies. La prova només ens ajuda a detectar regles massa adaptades a certes gravacions, no permet predir el rendiment de la prova cega.
+
+**Decisió final:** es manté el codi funcional de la V2, amb normalització RMS global, cerca de F0 entre 50 i 350 Hz, llindar 0,46, tractament de pics i buits d'una trama i correcció de salts d'octava, **sense filtre de mediana**. Aquesta combinació és simple, reproduïble i ha estat més estable que les regles addicionals provades. No es pot garantir la puntuació sobre enregistraments desconeguts; en particular, cal tenir present la limitació de F0 màxima de 350 Hz per a veus molt agudes.
+
+La versió final no requereix canvis addicionals d'algorisme. Abans del lliurament cal verificar `make release` a la màquina configurada per a la pràctica, comprovar l'executable amb un WAV de prova i assegurar que el repositori conté només els fitxers necessaris.
