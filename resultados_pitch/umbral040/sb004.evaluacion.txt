@@ -1,0 +1,10 @@
+### Compare resultados_pitch/umbral040/sb004.f0ref and resultados_pitch/umbral040/sb004.f0
+Num. frames:	200 = 126 unvoiced + 74 voiced
+Unvoiced frames as voiced:	10/126 (7.94 %)
+Voiced frames as unvoiced:	7/74 (9.46 %)
+Gross voiced errors (+20.00 %):	0/67 (0.00 %)
+MSE of fine errors:	3.22 %
+
+===>	resultados_pitch/umbral040/sb004.f0:	88.01 %
+--------------------------
+

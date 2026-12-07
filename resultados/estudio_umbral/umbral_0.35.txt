@@ -1,0 +1,510 @@
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl002.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl002.f0
+Num. frames:	134 = 83 unvoiced + 51 voiced
+Unvoiced frames as voiced:	5/83 (6.02 %)
+Voiced frames as unvoiced:	6/51 (11.76 %)
+Gross voiced errors (+20.00 %):	2/45 (4.44 %)
+MSE of fine errors:	2.15 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl002.f0:	88.45 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl004.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl004.f0
+Num. frames:	107 = 46 unvoiced + 61 voiced
+Unvoiced frames as voiced:	6/46 (13.04 %)
+Voiced frames as unvoiced:	9/61 (14.75 %)
+Gross voiced errors (+20.00 %):	2/52 (3.85 %)
+MSE of fine errors:	2.81 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl004.f0:	82.49 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl006.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl006.f0
+Num. frames:	134 = 65 unvoiced + 69 voiced
+Unvoiced frames as voiced:	7/65 (10.77 %)
+Voiced frames as unvoiced:	4/69 (5.80 %)
+Gross voiced errors (+20.00 %):	0/65 (0.00 %)
+MSE of fine errors:	2.36 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl006.f0:	89.60 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl008.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl008.f0
+Num. frames:	134 = 87 unvoiced + 47 voiced
+Unvoiced frames as voiced:	10/87 (11.49 %)
+Voiced frames as unvoiced:	6/47 (12.77 %)
+Gross voiced errors (+20.00 %):	1/41 (2.44 %)
+MSE of fine errors:	2.92 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl008.f0:	84.10 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl010.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl010.f0
+Num. frames:	167 = 66 unvoiced + 101 voiced
+Unvoiced frames as voiced:	4/66 (6.06 %)
+Voiced frames as unvoiced:	24/101 (23.76 %)
+Gross voiced errors (+20.00 %):	3/77 (3.90 %)
+MSE of fine errors:	2.49 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl010.f0:	80.16 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl012.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl012.f0
+Num. frames:	114 = 70 unvoiced + 44 voiced
+Unvoiced frames as voiced:	11/70 (15.71 %)
+Voiced frames as unvoiced:	3/44 (6.82 %)
+Gross voiced errors (+20.00 %):	1/41 (2.44 %)
+MSE of fine errors:	2.46 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl012.f0:	84.77 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl014.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl014.f0
+Num. frames:	100 = 40 unvoiced + 60 voiced
+Unvoiced frames as voiced:	6/40 (15.00 %)
+Voiced frames as unvoiced:	1/60 (1.67 %)
+Gross voiced errors (+20.00 %):	0/59 (0.00 %)
+MSE of fine errors:	1.60 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl014.f0:	91.04 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl016.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl016.f0
+Num. frames:	140 = 45 unvoiced + 95 voiced
+Unvoiced frames as voiced:	5/45 (11.11 %)
+Voiced frames as unvoiced:	23/95 (24.21 %)
+Gross voiced errors (+20.00 %):	3/72 (4.17 %)
+MSE of fine errors:	3.51 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl016.f0:	75.00 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl018.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl018.f0
+Num. frames:	80 = 21 unvoiced + 59 voiced
+Unvoiced frames as voiced:	2/21 (9.52 %)
+Voiced frames as unvoiced:	2/59 (3.39 %)
+Gross voiced errors (+20.00 %):	0/57 (0.00 %)
+MSE of fine errors:	2.24 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl018.f0:	91.40 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl020.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl020.f0
+Num. frames:	80 = 55 unvoiced + 25 voiced
+Unvoiced frames as voiced:	14/55 (25.45 %)
+Voiced frames as unvoiced:	4/25 (16.00 %)
+Gross voiced errors (+20.00 %):	1/21 (4.76 %)
+MSE of fine errors:	3.78 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl020.f0:	72.15 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl022.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl022.f0
+Num. frames:	200 = 148 unvoiced + 52 voiced
+Unvoiced frames as voiced:	11/148 (7.43 %)
+Voiced frames as unvoiced:	4/52 (7.69 %)
+Gross voiced errors (+20.00 %):	4/48 (8.33 %)
+MSE of fine errors:	2.40 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl022.f0:	87.01 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl024.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl024.f0
+Num. frames:	200 = 144 unvoiced + 56 voiced
+Unvoiced frames as voiced:	13/144 (9.03 %)
+Voiced frames as unvoiced:	2/56 (3.57 %)
+Gross voiced errors (+20.00 %):	1/54 (1.85 %)
+MSE of fine errors:	1.64 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl024.f0:	89.32 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl026.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl026.f0
+Num. frames:	200 = 128 unvoiced + 72 voiced
+Unvoiced frames as voiced:	22/128 (17.19 %)
+Voiced frames as unvoiced:	7/72 (9.72 %)
+Gross voiced errors (+20.00 %):	1/65 (1.54 %)
+MSE of fine errors:	2.70 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl026.f0:	82.24 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl028.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl028.f0
+Num. frames:	334 = 210 unvoiced + 124 voiced
+Unvoiced frames as voiced:	23/210 (10.95 %)
+Voiced frames as unvoiced:	7/124 (5.65 %)
+Gross voiced errors (+20.00 %):	1/117 (0.85 %)
+MSE of fine errors:	2.01 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl028.f0:	88.60 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl030.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl030.f0
+Num. frames:	267 = 161 unvoiced + 106 voiced
+Unvoiced frames as voiced:	15/161 (9.32 %)
+Voiced frames as unvoiced:	7/106 (6.60 %)
+Gross voiced errors (+20.00 %):	2/99 (2.02 %)
+MSE of fine errors:	2.08 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl030.f0:	89.19 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl032.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl032.f0
+Num. frames:	267 = 196 unvoiced + 71 voiced
+Unvoiced frames as voiced:	24/196 (12.24 %)
+Voiced frames as unvoiced:	8/71 (11.27 %)
+Gross voiced errors (+20.00 %):	4/63 (6.35 %)
+MSE of fine errors:	2.09 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl032.f0:	82.60 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl034.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl034.f0
+Num. frames:	267 = 211 unvoiced + 56 voiced
+Unvoiced frames as voiced:	17/211 (8.06 %)
+Voiced frames as unvoiced:	6/56 (10.71 %)
+Gross voiced errors (+20.00 %):	0/50 (0.00 %)
+MSE of fine errors:	3.89 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl034.f0:	84.20 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl036.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl036.f0
+Num. frames:	267 = 167 unvoiced + 100 voiced
+Unvoiced frames as voiced:	24/167 (14.37 %)
+Voiced frames as unvoiced:	5/100 (5.00 %)
+Gross voiced errors (+20.00 %):	2/95 (2.11 %)
+MSE of fine errors:	1.81 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl036.f0:	86.75 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl038.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl038.f0
+Num. frames:	267 = 211 unvoiced + 56 voiced
+Unvoiced frames as voiced:	9/211 (4.27 %)
+Voiced frames as unvoiced:	7/56 (12.50 %)
+Gross voiced errors (+20.00 %):	1/49 (2.04 %)
+MSE of fine errors:	1.69 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl038.f0:	89.08 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl040.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl040.f0
+Num. frames:	267 = 152 unvoiced + 115 voiced
+Unvoiced frames as voiced:	17/152 (11.18 %)
+Voiced frames as unvoiced:	10/115 (8.70 %)
+Gross voiced errors (+20.00 %):	1/105 (0.95 %)
+MSE of fine errors:	2.35 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl040.f0:	87.45 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl042.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl042.f0
+Num. frames:	267 = 167 unvoiced + 100 voiced
+Unvoiced frames as voiced:	12/167 (7.19 %)
+Voiced frames as unvoiced:	8/100 (8.00 %)
+Gross voiced errors (+20.00 %):	1/92 (1.09 %)
+MSE of fine errors:	3.51 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl042.f0:	88.62 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl044.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl044.f0
+Num. frames:	267 = 131 unvoiced + 136 voiced
+Unvoiced frames as voiced:	14/131 (10.69 %)
+Voiced frames as unvoiced:	13/136 (9.56 %)
+Gross voiced errors (+20.00 %):	4/123 (3.25 %)
+MSE of fine errors:	2.63 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl044.f0:	86.79 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl046.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl046.f0
+Num. frames:	267 = 191 unvoiced + 76 voiced
+Unvoiced frames as voiced:	18/191 (9.42 %)
+Voiced frames as unvoiced:	6/76 (7.89 %)
+Gross voiced errors (+20.00 %):	3/70 (4.29 %)
+MSE of fine errors:	1.35 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl046.f0:	87.42 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl048.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl048.f0
+Num. frames:	267 = 162 unvoiced + 105 voiced
+Unvoiced frames as voiced:	12/162 (7.41 %)
+Voiced frames as unvoiced:	12/105 (11.43 %)
+Gross voiced errors (+20.00 %):	3/93 (3.23 %)
+MSE of fine errors:	2.64 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl048.f0:	87.57 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl050.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl050.f0
+Num. frames:	267 = 143 unvoiced + 124 voiced
+Unvoiced frames as voiced:	13/143 (9.09 %)
+Voiced frames as unvoiced:	4/124 (3.23 %)
+Gross voiced errors (+20.00 %):	0/120 (0.00 %)
+MSE of fine errors:	1.47 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/rl050.f0:	92.25 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb002.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb002.f0
+Num. frames:	200 = 130 unvoiced + 70 voiced
+Unvoiced frames as voiced:	9/130 (6.92 %)
+Voiced frames as unvoiced:	1/70 (1.43 %)
+Gross voiced errors (+20.00 %):	2/69 (2.90 %)
+MSE of fine errors:	3.22 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb002.f0:	91.04 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb004.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb004.f0
+Num. frames:	200 = 126 unvoiced + 74 voiced
+Unvoiced frames as voiced:	12/126 (9.52 %)
+Voiced frames as unvoiced:	6/74 (8.11 %)
+Gross voiced errors (+20.00 %):	1/68 (1.47 %)
+MSE of fine errors:	3.21 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb004.f0:	87.30 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb006.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb006.f0
+Num. frames:	200 = 121 unvoiced + 79 voiced
+Unvoiced frames as voiced:	14/121 (11.57 %)
+Voiced frames as unvoiced:	6/79 (7.59 %)
+Gross voiced errors (+20.00 %):	0/73 (0.00 %)
+MSE of fine errors:	1.99 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb006.f0:	87.90 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb008.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb008.f0
+Num. frames:	200 = 132 unvoiced + 68 voiced
+Unvoiced frames as voiced:	11/132 (8.33 %)
+Voiced frames as unvoiced:	2/68 (2.94 %)
+Gross voiced errors (+20.00 %):	1/66 (1.52 %)
+MSE of fine errors:	1.69 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb008.f0:	91.10 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb010.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb010.f0
+Num. frames:	200 = 116 unvoiced + 84 voiced
+Unvoiced frames as voiced:	14/116 (12.07 %)
+Voiced frames as unvoiced:	2/84 (2.38 %)
+Gross voiced errors (+20.00 %):	1/82 (1.22 %)
+MSE of fine errors:	2.67 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb010.f0:	89.21 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb012.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb012.f0
+Num. frames:	200 = 143 unvoiced + 57 voiced
+Unvoiced frames as voiced:	17/143 (11.89 %)
+Voiced frames as unvoiced:	3/57 (5.26 %)
+Gross voiced errors (+20.00 %):	0/54 (0.00 %)
+MSE of fine errors:	2.06 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb012.f0:	86.59 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb014.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb014.f0
+Num. frames:	200 = 138 unvoiced + 62 voiced
+Unvoiced frames as voiced:	10/138 (7.25 %)
+Voiced frames as unvoiced:	0/62 (0.00 %)
+Gross voiced errors (+20.00 %):	1/62 (1.61 %)
+MSE of fine errors:	2.43 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb014.f0:	91.79 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb016.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb016.f0
+Num. frames:	200 = 124 unvoiced + 76 voiced
+Unvoiced frames as voiced:	15/124 (12.10 %)
+Voiced frames as unvoiced:	4/76 (5.26 %)
+Gross voiced errors (+20.00 %):	1/72 (1.39 %)
+MSE of fine errors:	3.27 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb016.f0:	86.93 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb018.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb018.f0
+Num. frames:	200 = 142 unvoiced + 58 voiced
+Unvoiced frames as voiced:	9/142 (6.34 %)
+Voiced frames as unvoiced:	1/58 (1.72 %)
+Gross voiced errors (+20.00 %):	1/57 (1.75 %)
+MSE of fine errors:	3.62 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb018.f0:	90.43 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb020.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb020.f0
+Num. frames:	200 = 164 unvoiced + 36 voiced
+Unvoiced frames as voiced:	9/164 (5.49 %)
+Voiced frames as unvoiced:	1/36 (2.78 %)
+Gross voiced errors (+20.00 %):	0/35 (0.00 %)
+MSE of fine errors:	3.70 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb020.f0:	88.66 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb022.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb022.f0
+Num. frames:	200 = 132 unvoiced + 68 voiced
+Unvoiced frames as voiced:	11/132 (8.33 %)
+Voiced frames as unvoiced:	3/68 (4.41 %)
+Gross voiced errors (+20.00 %):	1/65 (1.54 %)
+MSE of fine errors:	3.09 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb022.f0:	89.25 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb024.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb024.f0
+Num. frames:	200 = 141 unvoiced + 59 voiced
+Unvoiced frames as voiced:	15/141 (10.64 %)
+Voiced frames as unvoiced:	1/59 (1.69 %)
+Gross voiced errors (+20.00 %):	2/58 (3.45 %)
+MSE of fine errors:	2.86 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb024.f0:	87.71 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb026.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb026.f0
+Num. frames:	267 = 186 unvoiced + 81 voiced
+Unvoiced frames as voiced:	18/186 (9.68 %)
+Voiced frames as unvoiced:	5/81 (6.17 %)
+Gross voiced errors (+20.00 %):	0/76 (0.00 %)
+MSE of fine errors:	2.62 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb026.f0:	87.80 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb028.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb028.f0
+Num. frames:	334 = 204 unvoiced + 130 voiced
+Unvoiced frames as voiced:	25/204 (12.25 %)
+Voiced frames as unvoiced:	4/130 (3.08 %)
+Gross voiced errors (+20.00 %):	1/126 (0.79 %)
+MSE of fine errors:	2.19 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb028.f0:	88.93 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb030.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb030.f0
+Num. frames:	267 = 154 unvoiced + 113 voiced
+Unvoiced frames as voiced:	17/154 (11.04 %)
+Voiced frames as unvoiced:	3/113 (2.65 %)
+Gross voiced errors (+20.00 %):	8/110 (7.27 %)
+MSE of fine errors:	3.02 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb030.f0:	88.14 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb032.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb032.f0
+Num. frames:	334 = 242 unvoiced + 92 voiced
+Unvoiced frames as voiced:	25/242 (10.33 %)
+Voiced frames as unvoiced:	1/92 (1.09 %)
+Gross voiced errors (+20.00 %):	3/91 (3.30 %)
+MSE of fine errors:	2.53 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb032.f0:	88.01 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb034.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb034.f0
+Num. frames:	267 = 190 unvoiced + 77 voiced
+Unvoiced frames as voiced:	17/190 (8.95 %)
+Voiced frames as unvoiced:	3/77 (3.90 %)
+Gross voiced errors (+20.00 %):	3/74 (4.05 %)
+MSE of fine errors:	1.85 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb034.f0:	88.87 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb036.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb036.f0
+Num. frames:	334 = 198 unvoiced + 136 voiced
+Unvoiced frames as voiced:	24/198 (12.12 %)
+Voiced frames as unvoiced:	2/136 (1.47 %)
+Gross voiced errors (+20.00 %):	3/134 (2.24 %)
+MSE of fine errors:	3.22 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb036.f0:	88.68 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb038.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb038.f0
+Num. frames:	267 = 193 unvoiced + 74 voiced
+Unvoiced frames as voiced:	24/193 (12.44 %)
+Voiced frames as unvoiced:	0/74 (0.00 %)
+Gross voiced errors (+20.00 %):	3/74 (4.05 %)
+MSE of fine errors:	3.27 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb038.f0:	86.02 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb040.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb040.f0
+Num. frames:	267 = 152 unvoiced + 115 voiced
+Unvoiced frames as voiced:	21/152 (13.82 %)
+Voiced frames as unvoiced:	1/115 (0.87 %)
+Gross voiced errors (+20.00 %):	1/114 (0.88 %)
+MSE of fine errors:	2.54 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb040.f0:	89.21 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb042.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb042.f0
+Num. frames:	267 = 152 unvoiced + 115 voiced
+Unvoiced frames as voiced:	15/152 (9.87 %)
+Voiced frames as unvoiced:	4/115 (3.48 %)
+Gross voiced errors (+20.00 %):	2/111 (1.80 %)
+MSE of fine errors:	3.21 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb042.f0:	89.46 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb044.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb044.f0
+Num. frames:	334 = 195 unvoiced + 139 voiced
+Unvoiced frames as voiced:	23/195 (11.79 %)
+Voiced frames as unvoiced:	4/139 (2.88 %)
+Gross voiced errors (+20.00 %):	2/135 (1.48 %)
+MSE of fine errors:	3.19 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb044.f0:	88.59 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb046.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb046.f0
+Num. frames:	267 = 184 unvoiced + 83 voiced
+Unvoiced frames as voiced:	26/184 (14.13 %)
+Voiced frames as unvoiced:	5/83 (6.02 %)
+Gross voiced errors (+20.00 %):	1/78 (1.28 %)
+MSE of fine errors:	2.51 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb046.f0:	84.76 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb048.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb048.f0
+Num. frames:	267 = 152 unvoiced + 115 voiced
+Unvoiced frames as voiced:	13/152 (8.55 %)
+Voiced frames as unvoiced:	3/115 (2.61 %)
+Gross voiced errors (+20.00 %):	1/112 (0.89 %)
+MSE of fine errors:	2.32 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb048.f0:	91.58 %
+--------------------------
+
+### Compare /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb050.f0ref and /home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb050.f0
+Num. frames:	267 = 134 unvoiced + 133 voiced
+Unvoiced frames as voiced:	24/134 (17.91 %)
+Voiced frames as unvoiced:	2/133 (1.50 %)
+Gross voiced errors (+20.00 %):	4/131 (3.05 %)
+MSE of fine errors:	1.76 %
+
+===>	/home/dejesus/PAV/evaluacion_umbral_4ILyXm/0.35/sb050.f0:	87.88 %
+--------------------------
+
+### Summary
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	732/7045 (10.39 %)
+Voiced frames as unvoiced:	255/4155 (6.14 %)
+Gross voiced errors (+20.00 %):	84/3900 (2.15 %)
+MSE of fine errors:	2.57 %
+
+===>	TOTAL:	88.00 %
+--------------------------
+

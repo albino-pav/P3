@@ -1,0 +1,500 @@
+### Compare resultados_pitch/base/rl002.f0ref and resultados_pitch/base/rl002.f0
+Num. frames:	134 = 83 unvoiced + 51 voiced
+Unvoiced frames as voiced:	0/83 (0.00 %)
+Voiced frames as unvoiced:	9/51 (17.65 %)
+Gross voiced errors (+20.00 %):	1/42 (2.38 %)
+MSE of fine errors:	1.80 %
+
+===>	resultados_pitch/base/rl002.f0:	90.46 %
+--------------------------
+
+### Compare resultados_pitch/base/rl004.f0ref and resultados_pitch/base/rl004.f0
+Num. frames:	107 = 46 unvoiced + 61 voiced
+Unvoiced frames as voiced:	5/46 (10.87 %)
+Voiced frames as unvoiced:	24/61 (39.34 %)
+Gross voiced errors (+20.00 %):	0/37 (0.00 %)
+MSE of fine errors:	2.09 %
+
+===>	resultados_pitch/base/rl004.f0:	71.33 %
+--------------------------
+
+### Compare resultados_pitch/base/rl006.f0ref and resultados_pitch/base/rl006.f0
+Num. frames:	134 = 65 unvoiced + 69 voiced
+Unvoiced frames as voiced:	2/65 (3.08 %)
+Voiced frames as unvoiced:	11/69 (15.94 %)
+Gross voiced errors (+20.00 %):	0/58 (0.00 %)
+MSE of fine errors:	2.47 %
+
+===>	resultados_pitch/base/rl006.f0:	88.06 %
+--------------------------
+
+### Compare resultados_pitch/base/rl008.f0ref and resultados_pitch/base/rl008.f0
+Num. frames:	134 = 87 unvoiced + 47 voiced
+Unvoiced frames as voiced:	2/87 (2.30 %)
+Voiced frames as unvoiced:	10/47 (21.28 %)
+Gross voiced errors (+20.00 %):	0/37 (0.00 %)
+MSE of fine errors:	1.90 %
+
+===>	resultados_pitch/base/rl008.f0:	87.95 %
+--------------------------
+
+### Compare resultados_pitch/base/rl010.f0ref and resultados_pitch/base/rl010.f0
+Num. frames:	167 = 66 unvoiced + 101 voiced
+Unvoiced frames as voiced:	2/66 (3.03 %)
+Voiced frames as unvoiced:	32/101 (31.68 %)
+Gross voiced errors (+20.00 %):	2/69 (2.90 %)
+MSE of fine errors:	1.71 %
+
+===>	resultados_pitch/base/rl010.f0:	77.68 %
+--------------------------
+
+### Compare resultados_pitch/base/rl012.f0ref and resultados_pitch/base/rl012.f0
+Num. frames:	114 = 70 unvoiced + 44 voiced
+Unvoiced frames as voiced:	4/70 (5.71 %)
+Voiced frames as unvoiced:	7/44 (15.91 %)
+Gross voiced errors (+20.00 %):	0/37 (0.00 %)
+MSE of fine errors:	1.35 %
+
+===>	resultados_pitch/base/rl012.f0:	88.44 %
+--------------------------
+
+### Compare resultados_pitch/base/rl014.f0ref and resultados_pitch/base/rl014.f0
+Num. frames:	100 = 40 unvoiced + 60 voiced
+Unvoiced frames as voiced:	1/40 (2.50 %)
+Voiced frames as unvoiced:	6/60 (10.00 %)
+Gross voiced errors (+20.00 %):	0/54 (0.00 %)
+MSE of fine errors:	1.30 %
+
+===>	resultados_pitch/base/rl014.f0:	91.63 %
+--------------------------
+
+### Compare resultados_pitch/base/rl016.f0ref and resultados_pitch/base/rl016.f0
+Num. frames:	140 = 45 unvoiced + 95 voiced
+Unvoiced frames as voiced:	1/45 (2.22 %)
+Voiced frames as unvoiced:	33/95 (34.74 %)
+Gross voiced errors (+20.00 %):	0/62 (0.00 %)
+MSE of fine errors:	2.10 %
+
+===>	resultados_pitch/base/rl016.f0:	73.66 %
+--------------------------
+
+### Compare resultados_pitch/base/rl018.f0ref and resultados_pitch/base/rl018.f0
+Num. frames:	80 = 21 unvoiced + 59 voiced
+Unvoiced frames as voiced:	0/21 (0.00 %)
+Voiced frames as unvoiced:	4/59 (6.78 %)
+Gross voiced errors (+20.00 %):	0/55 (0.00 %)
+MSE of fine errors:	1.55 %
+
+===>	resultados_pitch/base/rl018.f0:	92.41 %
+--------------------------
+
+### Compare resultados_pitch/base/rl020.f0ref and resultados_pitch/base/rl020.f0
+Num. frames:	80 = 55 unvoiced + 25 voiced
+Unvoiced frames as voiced:	9/55 (16.36 %)
+Voiced frames as unvoiced:	6/25 (24.00 %)
+Gross voiced errors (+20.00 %):	0/19 (0.00 %)
+MSE of fine errors:	3.84 %
+
+===>	resultados_pitch/base/rl020.f0:	75.50 %
+--------------------------
+
+### Compare resultados_pitch/base/rl022.f0ref and resultados_pitch/base/rl022.f0
+Num. frames:	200 = 148 unvoiced + 52 voiced
+Unvoiced frames as voiced:	3/148 (2.03 %)
+Voiced frames as unvoiced:	10/52 (19.23 %)
+Gross voiced errors (+20.00 %):	3/42 (7.14 %)
+MSE of fine errors:	2.50 %
+
+===>	resultados_pitch/base/rl022.f0:	87.63 %
+--------------------------
+
+### Compare resultados_pitch/base/rl024.f0ref and resultados_pitch/base/rl024.f0
+Num. frames:	200 = 144 unvoiced + 56 voiced
+Unvoiced frames as voiced:	7/144 (4.86 %)
+Voiced frames as unvoiced:	7/56 (12.50 %)
+Gross voiced errors (+20.00 %):	0/49 (0.00 %)
+MSE of fine errors:	1.12 %
+
+===>	resultados_pitch/base/rl024.f0:	90.22 %
+--------------------------
+
+### Compare resultados_pitch/base/rl026.f0ref and resultados_pitch/base/rl026.f0
+Num. frames:	200 = 128 unvoiced + 72 voiced
+Unvoiced frames as voiced:	8/128 (6.25 %)
+Voiced frames as unvoiced:	15/72 (20.83 %)
+Gross voiced errors (+20.00 %):	0/57 (0.00 %)
+MSE of fine errors:	2.37 %
+
+===>	resultados_pitch/base/rl026.f0:	85.07 %
+--------------------------
+
+### Compare resultados_pitch/base/rl028.f0ref and resultados_pitch/base/rl028.f0
+Num. frames:	334 = 210 unvoiced + 124 voiced
+Unvoiced frames as voiced:	7/210 (3.33 %)
+Voiced frames as unvoiced:	21/124 (16.94 %)
+Gross voiced errors (+20.00 %):	0/103 (0.00 %)
+MSE of fine errors:	1.55 %
+
+===>	resultados_pitch/base/rl028.f0:	89.34 %
+--------------------------
+
+### Compare resultados_pitch/base/rl030.f0ref and resultados_pitch/base/rl030.f0
+Num. frames:	267 = 161 unvoiced + 106 voiced
+Unvoiced frames as voiced:	6/161 (3.73 %)
+Voiced frames as unvoiced:	18/106 (16.98 %)
+Gross voiced errors (+20.00 %):	1/88 (1.14 %)
+MSE of fine errors:	1.31 %
+
+===>	resultados_pitch/base/rl030.f0:	88.98 %
+--------------------------
+
+### Compare resultados_pitch/base/rl032.f0ref and resultados_pitch/base/rl032.f0
+Num. frames:	267 = 196 unvoiced + 71 voiced
+Unvoiced frames as voiced:	15/196 (7.65 %)
+Voiced frames as unvoiced:	21/71 (29.58 %)
+Gross voiced errors (+20.00 %):	3/50 (6.00 %)
+MSE of fine errors:	1.39 %
+
+===>	resultados_pitch/base/rl032.f0:	79.72 %
+--------------------------
+
+### Compare resultados_pitch/base/rl034.f0ref and resultados_pitch/base/rl034.f0
+Num. frames:	267 = 211 unvoiced + 56 voiced
+Unvoiced frames as voiced:	10/211 (4.74 %)
+Voiced frames as unvoiced:	14/56 (25.00 %)
+Gross voiced errors (+20.00 %):	0/42 (0.00 %)
+MSE of fine errors:	2.72 %
+
+===>	resultados_pitch/base/rl034.f0:	83.34 %
+--------------------------
+
+### Compare resultados_pitch/base/rl036.f0ref and resultados_pitch/base/rl036.f0
+Num. frames:	267 = 167 unvoiced + 100 voiced
+Unvoiced frames as voiced:	13/167 (7.78 %)
+Voiced frames as unvoiced:	20/100 (20.00 %)
+Gross voiced errors (+20.00 %):	0/80 (0.00 %)
+MSE of fine errors:	1.74 %
+
+===>	resultados_pitch/base/rl036.f0:	85.03 %
+--------------------------
+
+### Compare resultados_pitch/base/rl038.f0ref and resultados_pitch/base/rl038.f0
+Num. frames:	267 = 211 unvoiced + 56 voiced
+Unvoiced frames as voiced:	5/211 (2.37 %)
+Voiced frames as unvoiced:	11/56 (19.64 %)
+Gross voiced errors (+20.00 %):	0/45 (0.00 %)
+MSE of fine errors:	1.68 %
+
+===>	resultados_pitch/base/rl038.f0:	88.88 %
+--------------------------
+
+### Compare resultados_pitch/base/rl040.f0ref and resultados_pitch/base/rl040.f0
+Num. frames:	267 = 152 unvoiced + 115 voiced
+Unvoiced frames as voiced:	8/152 (5.26 %)
+Voiced frames as unvoiced:	18/115 (15.65 %)
+Gross voiced errors (+20.00 %):	0/97 (0.00 %)
+MSE of fine errors:	1.63 %
+
+===>	resultados_pitch/base/rl040.f0:	88.47 %
+--------------------------
+
+### Compare resultados_pitch/base/rl042.f0ref and resultados_pitch/base/rl042.f0
+Num. frames:	267 = 167 unvoiced + 100 voiced
+Unvoiced frames as voiced:	6/167 (3.59 %)
+Voiced frames as unvoiced:	23/100 (23.00 %)
+Gross voiced errors (+20.00 %):	0/77 (0.00 %)
+MSE of fine errors:	1.63 %
+
+===>	resultados_pitch/base/rl042.f0:	86.43 %
+--------------------------
+
+### Compare resultados_pitch/base/rl044.f0ref and resultados_pitch/base/rl044.f0
+Num. frames:	267 = 131 unvoiced + 136 voiced
+Unvoiced frames as voiced:	2/131 (1.53 %)
+Voiced frames as unvoiced:	28/136 (20.59 %)
+Gross voiced errors (+20.00 %):	1/108 (0.93 %)
+MSE of fine errors:	1.55 %
+
+===>	resultados_pitch/base/rl044.f0:	87.12 %
+--------------------------
+
+### Compare resultados_pitch/base/rl046.f0ref and resultados_pitch/base/rl046.f0
+Num. frames:	267 = 191 unvoiced + 76 voiced
+Unvoiced frames as voiced:	6/191 (3.14 %)
+Voiced frames as unvoiced:	14/76 (18.42 %)
+Gross voiced errors (+20.00 %):	2/62 (3.23 %)
+MSE of fine errors:	1.29 %
+
+===>	resultados_pitch/base/rl046.f0:	88.70 %
+--------------------------
+
+### Compare resultados_pitch/base/rl048.f0ref and resultados_pitch/base/rl048.f0
+Num. frames:	267 = 162 unvoiced + 105 voiced
+Unvoiced frames as voiced:	7/162 (4.32 %)
+Voiced frames as unvoiced:	25/105 (23.81 %)
+Gross voiced errors (+20.00 %):	1/80 (1.25 %)
+MSE of fine errors:	1.52 %
+
+===>	resultados_pitch/base/rl048.f0:	85.37 %
+--------------------------
+
+### Compare resultados_pitch/base/rl050.f0ref and resultados_pitch/base/rl050.f0
+Num. frames:	267 = 143 unvoiced + 124 voiced
+Unvoiced frames as voiced:	3/143 (2.10 %)
+Voiced frames as unvoiced:	5/124 (4.03 %)
+Gross voiced errors (+20.00 %):	0/119 (0.00 %)
+MSE of fine errors:	1.20 %
+
+===>	resultados_pitch/base/rl050.f0:	95.82 %
+--------------------------
+
+### Compare resultados_pitch/base/sb002.f0ref and resultados_pitch/base/sb002.f0
+Num. frames:	200 = 130 unvoiced + 70 voiced
+Unvoiced frames as voiced:	7/130 (5.38 %)
+Voiced frames as unvoiced:	3/70 (4.29 %)
+Gross voiced errors (+20.00 %):	2/67 (2.99 %)
+MSE of fine errors:	2.87 %
+
+===>	resultados_pitch/base/sb002.f0:	91.30 %
+--------------------------
+
+### Compare resultados_pitch/base/sb004.f0ref and resultados_pitch/base/sb004.f0
+Num. frames:	200 = 126 unvoiced + 74 voiced
+Unvoiced frames as voiced:	9/126 (7.14 %)
+Voiced frames as unvoiced:	10/74 (13.51 %)
+Gross voiced errors (+20.00 %):	0/64 (0.00 %)
+MSE of fine errors:	3.05 %
+
+===>	resultados_pitch/base/sb004.f0:	87.01 %
+--------------------------
+
+### Compare resultados_pitch/base/sb006.f0ref and resultados_pitch/base/sb006.f0
+Num. frames:	200 = 121 unvoiced + 79 voiced
+Unvoiced frames as voiced:	11/121 (9.09 %)
+Voiced frames as unvoiced:	8/79 (10.13 %)
+Gross voiced errors (+20.00 %):	0/71 (0.00 %)
+MSE of fine errors:	2.05 %
+
+===>	resultados_pitch/base/sb006.f0:	88.26 %
+--------------------------
+
+### Compare resultados_pitch/base/sb008.f0ref and resultados_pitch/base/sb008.f0
+Num. frames:	200 = 132 unvoiced + 68 voiced
+Unvoiced frames as voiced:	11/132 (8.33 %)
+Voiced frames as unvoiced:	3/68 (4.41 %)
+Gross voiced errors (+20.00 %):	0/65 (0.00 %)
+MSE of fine errors:	1.72 %
+
+===>	resultados_pitch/base/sb008.f0:	90.79 %
+--------------------------
+
+### Compare resultados_pitch/base/sb010.f0ref and resultados_pitch/base/sb010.f0
+Num. frames:	200 = 116 unvoiced + 84 voiced
+Unvoiced frames as voiced:	9/116 (7.76 %)
+Voiced frames as unvoiced:	4/84 (4.76 %)
+Gross voiced errors (+20.00 %):	0/80 (0.00 %)
+MSE of fine errors:	2.23 %
+
+===>	resultados_pitch/base/sb010.f0:	91.29 %
+--------------------------
+
+### Compare resultados_pitch/base/sb012.f0ref and resultados_pitch/base/sb012.f0
+Num. frames:	200 = 143 unvoiced + 57 voiced
+Unvoiced frames as voiced:	10/143 (6.99 %)
+Voiced frames as unvoiced:	4/57 (7.02 %)
+Gross voiced errors (+20.00 %):	0/53 (0.00 %)
+MSE of fine errors:	2.04 %
+
+===>	resultados_pitch/base/sb012.f0:	89.74 %
+--------------------------
+
+### Compare resultados_pitch/base/sb014.f0ref and resultados_pitch/base/sb014.f0
+Num. frames:	200 = 138 unvoiced + 62 voiced
+Unvoiced frames as voiced:	5/138 (3.62 %)
+Voiced frames as unvoiced:	0/62 (0.00 %)
+Gross voiced errors (+20.00 %):	1/62 (1.61 %)
+MSE of fine errors:	2.50 %
+
+===>	resultados_pitch/base/sb014.f0:	94.42 %
+--------------------------
+
+### Compare resultados_pitch/base/sb016.f0ref and resultados_pitch/base/sb016.f0
+Num. frames:	200 = 124 unvoiced + 76 voiced
+Unvoiced frames as voiced:	14/124 (11.29 %)
+Voiced frames as unvoiced:	6/76 (7.89 %)
+Gross voiced errors (+20.00 %):	0/70 (0.00 %)
+MSE of fine errors:	3.08 %
+
+===>	resultados_pitch/base/sb016.f0:	86.80 %
+--------------------------
+
+### Compare resultados_pitch/base/sb018.f0ref and resultados_pitch/base/sb018.f0
+Num. frames:	200 = 142 unvoiced + 58 voiced
+Unvoiced frames as voiced:	7/142 (4.93 %)
+Voiced frames as unvoiced:	2/58 (3.45 %)
+Gross voiced errors (+20.00 %):	1/56 (1.79 %)
+MSE of fine errors:	3.20 %
+
+===>	resultados_pitch/base/sb018.f0:	91.31 %
+--------------------------
+
+### Compare resultados_pitch/base/sb020.f0ref and resultados_pitch/base/sb020.f0
+Num. frames:	200 = 164 unvoiced + 36 voiced
+Unvoiced frames as voiced:	4/164 (2.44 %)
+Voiced frames as unvoiced:	1/36 (2.78 %)
+Gross voiced errors (+20.00 %):	0/35 (0.00 %)
+MSE of fine errors:	3.76 %
+
+===>	resultados_pitch/base/sb020.f0:	92.26 %
+--------------------------
+
+### Compare resultados_pitch/base/sb022.f0ref and resultados_pitch/base/sb022.f0
+Num. frames:	200 = 132 unvoiced + 68 voiced
+Unvoiced frames as voiced:	6/132 (4.55 %)
+Voiced frames as unvoiced:	5/68 (7.35 %)
+Gross voiced errors (+20.00 %):	1/63 (1.59 %)
+MSE of fine errors:	2.10 %
+
+===>	resultados_pitch/base/sb022.f0:	91.62 %
+--------------------------
+
+### Compare resultados_pitch/base/sb024.f0ref and resultados_pitch/base/sb024.f0
+Num. frames:	200 = 141 unvoiced + 59 voiced
+Unvoiced frames as voiced:	8/141 (5.67 %)
+Voiced frames as unvoiced:	5/59 (8.47 %)
+Gross voiced errors (+20.00 %):	0/54 (0.00 %)
+MSE of fine errors:	2.77 %
+
+===>	resultados_pitch/base/sb024.f0:	89.69 %
+--------------------------
+
+### Compare resultados_pitch/base/sb026.f0ref and resultados_pitch/base/sb026.f0
+Num. frames:	267 = 186 unvoiced + 81 voiced
+Unvoiced frames as voiced:	14/186 (7.53 %)
+Voiced frames as unvoiced:	6/81 (7.41 %)
+Gross voiced errors (+20.00 %):	0/75 (0.00 %)
+MSE of fine errors:	2.66 %
+
+===>	resultados_pitch/base/sb026.f0:	88.89 %
+--------------------------
+
+### Compare resultados_pitch/base/sb028.f0ref and resultados_pitch/base/sb028.f0
+Num. frames:	334 = 204 unvoiced + 130 voiced
+Unvoiced frames as voiced:	16/204 (7.84 %)
+Voiced frames as unvoiced:	8/130 (6.15 %)
+Gross voiced errors (+20.00 %):	0/122 (0.00 %)
+MSE of fine errors:	2.09 %
+
+===>	resultados_pitch/base/sb028.f0:	90.58 %
+--------------------------
+
+### Compare resultados_pitch/base/sb030.f0ref and resultados_pitch/base/sb030.f0
+Num. frames:	267 = 154 unvoiced + 113 voiced
+Unvoiced frames as voiced:	9/154 (5.84 %)
+Voiced frames as unvoiced:	5/113 (4.42 %)
+Gross voiced errors (+20.00 %):	8/108 (7.41 %)
+MSE of fine errors:	3.04 %
+
+===>	resultados_pitch/base/sb030.f0:	90.26 %
+--------------------------
+
+### Compare resultados_pitch/base/sb032.f0ref and resultados_pitch/base/sb032.f0
+Num. frames:	334 = 242 unvoiced + 92 voiced
+Unvoiced frames as voiced:	16/242 (6.61 %)
+Voiced frames as unvoiced:	2/92 (2.17 %)
+Gross voiced errors (+20.00 %):	3/90 (3.33 %)
+MSE of fine errors:	2.56 %
+
+===>	resultados_pitch/base/sb032.f0:	90.55 %
+--------------------------
+
+### Compare resultados_pitch/base/sb034.f0ref and resultados_pitch/base/sb034.f0
+Num. frames:	267 = 190 unvoiced + 77 voiced
+Unvoiced frames as voiced:	10/190 (5.26 %)
+Voiced frames as unvoiced:	8/77 (10.39 %)
+Gross voiced errors (+20.00 %):	0/69 (0.00 %)
+MSE of fine errors:	1.98 %
+
+===>	resultados_pitch/base/sb034.f0:	89.97 %
+--------------------------
+
+### Compare resultados_pitch/base/sb036.f0ref and resultados_pitch/base/sb036.f0
+Num. frames:	334 = 198 unvoiced + 136 voiced
+Unvoiced frames as voiced:	10/198 (5.05 %)
+Voiced frames as unvoiced:	3/136 (2.21 %)
+Gross voiced errors (+20.00 %):	3/133 (2.26 %)
+MSE of fine errors:	3.19 %
+
+===>	resultados_pitch/base/sb036.f0:	92.48 %
+--------------------------
+
+### Compare resultados_pitch/base/sb038.f0ref and resultados_pitch/base/sb038.f0
+Num. frames:	267 = 193 unvoiced + 74 voiced
+Unvoiced frames as voiced:	19/193 (9.84 %)
+Voiced frames as unvoiced:	4/74 (5.41 %)
+Gross voiced errors (+20.00 %):	1/70 (1.43 %)
+MSE of fine errors:	3.33 %
+
+===>	resultados_pitch/base/sb038.f0:	86.53 %
+--------------------------
+
+### Compare resultados_pitch/base/sb040.f0ref and resultados_pitch/base/sb040.f0
+Num. frames:	267 = 152 unvoiced + 115 voiced
+Unvoiced frames as voiced:	11/152 (7.24 %)
+Voiced frames as unvoiced:	3/115 (2.61 %)
+Gross voiced errors (+20.00 %):	1/112 (0.89 %)
+MSE of fine errors:	2.56 %
+
+===>	resultados_pitch/base/sb040.f0:	92.08 %
+--------------------------
+
+### Compare resultados_pitch/base/sb042.f0ref and resultados_pitch/base/sb042.f0
+Num. frames:	267 = 152 unvoiced + 115 voiced
+Unvoiced frames as voiced:	6/152 (3.95 %)
+Voiced frames as unvoiced:	9/115 (7.83 %)
+Gross voiced errors (+20.00 %):	1/106 (0.94 %)
+MSE of fine errors:	3.25 %
+
+===>	resultados_pitch/base/sb042.f0:	91.00 %
+--------------------------
+
+### Compare resultados_pitch/base/sb044.f0ref and resultados_pitch/base/sb044.f0
+Num. frames:	334 = 195 unvoiced + 139 voiced
+Unvoiced frames as voiced:	17/195 (8.72 %)
+Voiced frames as unvoiced:	7/139 (5.04 %)
+Gross voiced errors (+20.00 %):	1/132 (0.76 %)
+MSE of fine errors:	3.13 %
+
+===>	resultados_pitch/base/sb044.f0:	89.62 %
+--------------------------
+
+### Compare resultados_pitch/base/sb046.f0ref and resultados_pitch/base/sb046.f0
+Num. frames:	267 = 184 unvoiced + 83 voiced
+Unvoiced frames as voiced:	17/184 (9.24 %)
+Voiced frames as unvoiced:	6/83 (7.23 %)
+Gross voiced errors (+20.00 %):	0/77 (0.00 %)
+MSE of fine errors:	2.51 %
+
+===>	resultados_pitch/base/sb046.f0:	87.96 %
+--------------------------
+
+### Compare resultados_pitch/base/sb048.f0ref and resultados_pitch/base/sb048.f0
+Num. frames:	267 = 152 unvoiced + 115 voiced
+Unvoiced frames as voiced:	8/152 (5.26 %)
+Voiced frames as unvoiced:	6/115 (5.22 %)
+Gross voiced errors (+20.00 %):	0/109 (0.00 %)
+MSE of fine errors:	2.25 %
+
+===>	resultados_pitch/base/sb048.f0:	92.53 %
+--------------------------
+
+### Compare resultados_pitch/base/sb050.f0ref and resultados_pitch/base/sb050.f0
+Num. frames:	267 = 134 unvoiced + 133 voiced
+Unvoiced frames as voiced:	14/134 (10.45 %)
+Voiced frames as unvoiced:	3/133 (2.26 %)
+Gross voiced errors (+20.00 %):	3/130 (2.31 %)
+MSE of fine errors:	1.83 %
+
+===>	resultados_pitch/base/sb050.f0:	91.36 %
+--------------------------
+

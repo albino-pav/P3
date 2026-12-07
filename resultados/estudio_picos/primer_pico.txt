@@ -1,0 +1,510 @@
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl002.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl002.f0
+Num. frames:	134 = 83 unvoiced + 51 voiced
+Unvoiced frames as voiced:	1/83 (1.20 %)
+Voiced frames as unvoiced:	43/51 (84.31 %)
+Gross voiced errors (+20.00 %):	7/8 (87.50 %)
+MSE of fine errors:	0.43 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl002.f0:	34.99 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl004.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl004.f0
+Num. frames:	107 = 46 unvoiced + 61 voiced
+Unvoiced frames as voiced:	3/46 (6.52 %)
+Voiced frames as unvoiced:	54/61 (88.52 %)
+Gross voiced errors (+20.00 %):	3/7 (42.86 %)
+MSE of fine errors:	2.11 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl004.f0:	30.04 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl006.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl006.f0
+Num. frames:	134 = 65 unvoiced + 69 voiced
+Unvoiced frames as voiced:	2/65 (3.08 %)
+Voiced frames as unvoiced:	59/69 (85.51 %)
+Gross voiced errors (+20.00 %):	0/10 (0.00 %)
+MSE of fine errors:	4.04 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl006.f0:	39.14 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl008.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl008.f0
+Num. frames:	134 = 87 unvoiced + 47 voiced
+Unvoiced frames as voiced:	4/87 (4.60 %)
+Voiced frames as unvoiced:	31/47 (65.96 %)
+Gross voiced errors (+20.00 %):	1/16 (6.25 %)
+MSE of fine errors:	2.87 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl008.f0:	60.19 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl010.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl010.f0
+Num. frames:	167 = 66 unvoiced + 101 voiced
+Unvoiced frames as voiced:	0/66 (0.00 %)
+Voiced frames as unvoiced:	89/101 (88.12 %)
+Gross voiced errors (+20.00 %):	6/12 (50.00 %)
+MSE of fine errors:	2.54 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl010.f0:	30.26 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl012.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl012.f0
+Num. frames:	114 = 70 unvoiced + 44 voiced
+Unvoiced frames as voiced:	4/70 (5.71 %)
+Voiced frames as unvoiced:	36/44 (81.82 %)
+Gross voiced errors (+20.00 %):	2/8 (25.00 %)
+MSE of fine errors:	1.79 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl012.f0:	43.28 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl014.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl014.f0
+Num. frames:	100 = 40 unvoiced + 60 voiced
+Unvoiced frames as voiced:	0/40 (0.00 %)
+Voiced frames as unvoiced:	49/60 (81.67 %)
+Gross voiced errors (+20.00 %):	3/11 (27.27 %)
+MSE of fine errors:	1.62 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl014.f0:	40.28 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl016.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl016.f0
+Num. frames:	140 = 45 unvoiced + 95 voiced
+Unvoiced frames as voiced:	0/45 (0.00 %)
+Voiced frames as unvoiced:	84/95 (88.42 %)
+Gross voiced errors (+20.00 %):	2/11 (18.18 %)
+MSE of fine errors:	3.91 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl016.f0:	30.07 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl018.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl018.f0
+Num. frames:	80 = 21 unvoiced + 59 voiced
+Unvoiced frames as voiced:	0/21 (0.00 %)
+Voiced frames as unvoiced:	43/59 (72.88 %)
+Gross voiced errors (+20.00 %):	3/16 (18.75 %)
+MSE of fine errors:	1.96 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl018.f0:	42.91 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl020.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl020.f0
+Num. frames:	80 = 55 unvoiced + 25 voiced
+Unvoiced frames as voiced:	8/55 (14.55 %)
+Voiced frames as unvoiced:	19/25 (76.00 %)
+Gross voiced errors (+20.00 %):	1/6 (16.67 %)
+MSE of fine errors:	3.90 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl020.f0:	45.18 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl022.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl022.f0
+Num. frames:	200 = 148 unvoiced + 52 voiced
+Unvoiced frames as voiced:	4/148 (2.70 %)
+Voiced frames as unvoiced:	46/52 (88.46 %)
+Gross voiced errors (+20.00 %):	6/6 (100.00 %)
+MSE of fine errors:	0.00 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl022.f0:	29.31 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl024.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl024.f0
+Num. frames:	200 = 144 unvoiced + 56 voiced
+Unvoiced frames as voiced:	2/144 (1.39 %)
+Voiced frames as unvoiced:	50/56 (89.29 %)
+Gross voiced errors (+20.00 %):	5/6 (83.33 %)
+MSE of fine errors:	0.98 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl024.f0:	30.60 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl026.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl026.f0
+Num. frames:	200 = 128 unvoiced + 72 voiced
+Unvoiced frames as voiced:	6/128 (4.69 %)
+Voiced frames as unvoiced:	65/72 (90.28 %)
+Gross voiced errors (+20.00 %):	1/7 (14.29 %)
+MSE of fine errors:	2.23 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl026.f0:	33.73 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl028.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl028.f0
+Num. frames:	334 = 210 unvoiced + 124 voiced
+Unvoiced frames as voiced:	4/210 (1.90 %)
+Voiced frames as unvoiced:	117/124 (94.35 %)
+Gross voiced errors (+20.00 %):	2/7 (28.57 %)
+MSE of fine errors:	3.11 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl028.f0:	25.47 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl030.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl030.f0
+Num. frames:	267 = 161 unvoiced + 106 voiced
+Unvoiced frames as voiced:	5/161 (3.11 %)
+Voiced frames as unvoiced:	96/106 (90.57 %)
+Gross voiced errors (+20.00 %):	3/10 (30.00 %)
+MSE of fine errors:	2.06 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl030.f0:	32.05 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl032.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl032.f0
+Num. frames:	267 = 196 unvoiced + 71 voiced
+Unvoiced frames as voiced:	9/196 (4.59 %)
+Voiced frames as unvoiced:	65/71 (91.55 %)
+Gross voiced errors (+20.00 %):	6/6 (100.00 %)
+MSE of fine errors:	0.00 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl032.f0:	24.48 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl034.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl034.f0
+Num. frames:	267 = 211 unvoiced + 56 voiced
+Unvoiced frames as voiced:	7/211 (3.32 %)
+Voiced frames as unvoiced:	52/56 (92.86 %)
+Gross voiced errors (+20.00 %):	0/4 (0.00 %)
+MSE of fine errors:	6.66 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl034.f0:	30.15 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl036.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl036.f0
+Num. frames:	267 = 167 unvoiced + 100 voiced
+Unvoiced frames as voiced:	10/167 (5.99 %)
+Voiced frames as unvoiced:	79/100 (79.00 %)
+Gross voiced errors (+20.00 %):	4/21 (19.05 %)
+MSE of fine errors:	3.03 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl036.f0:	46.34 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl038.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl038.f0
+Num. frames:	267 = 211 unvoiced + 56 voiced
+Unvoiced frames as voiced:	2/211 (0.95 %)
+Voiced frames as unvoiced:	47/56 (83.93 %)
+Gross voiced errors (+20.00 %):	6/9 (66.67 %)
+MSE of fine errors:	3.87 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl038.f0:	39.25 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl040.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl040.f0
+Num. frames:	267 = 152 unvoiced + 115 voiced
+Unvoiced frames as voiced:	6/152 (3.95 %)
+Voiced frames as unvoiced:	102/115 (88.70 %)
+Gross voiced errors (+20.00 %):	9/13 (69.23 %)
+MSE of fine errors:	8.01 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl040.f0:	28.32 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl042.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl042.f0
+Num. frames:	267 = 167 unvoiced + 100 voiced
+Unvoiced frames as voiced:	2/167 (1.20 %)
+Voiced frames as unvoiced:	82/100 (82.00 %)
+Gross voiced errors (+20.00 %):	5/18 (27.78 %)
+MSE of fine errors:	3.29 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl042.f0:	44.22 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl044.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl044.f0
+Num. frames:	267 = 131 unvoiced + 136 voiced
+Unvoiced frames as voiced:	0/131 (0.00 %)
+Voiced frames as unvoiced:	110/136 (80.88 %)
+Gross voiced errors (+20.00 %):	21/26 (80.77 %)
+MSE of fine errors:	3.12 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl044.f0:	36.27 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl046.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl046.f0
+Num. frames:	267 = 191 unvoiced + 76 voiced
+Unvoiced frames as voiced:	5/191 (2.62 %)
+Voiced frames as unvoiced:	65/76 (85.53 %)
+Gross voiced errors (+20.00 %):	11/11 (100.00 %)
+MSE of fine errors:	0.00 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl046.f0:	32.51 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl048.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl048.f0
+Num. frames:	267 = 162 unvoiced + 105 voiced
+Unvoiced frames as voiced:	5/162 (3.09 %)
+Voiced frames as unvoiced:	68/105 (64.76 %)
+Gross voiced errors (+20.00 %):	10/37 (27.03 %)
+MSE of fine errors:	1.56 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl048.f0:	59.15 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl050.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl050.f0
+Num. frames:	267 = 143 unvoiced + 124 voiced
+Unvoiced frames as voiced:	1/143 (0.70 %)
+Voiced frames as unvoiced:	100/124 (80.65 %)
+Gross voiced errors (+20.00 %):	14/24 (58.33 %)
+MSE of fine errors:	1.61 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/rl050.f0:	40.98 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb002.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb002.f0
+Num. frames:	200 = 130 unvoiced + 70 voiced
+Unvoiced frames as voiced:	5/130 (3.85 %)
+Voiced frames as unvoiced:	25/70 (35.71 %)
+Gross voiced errors (+20.00 %):	9/45 (20.00 %)
+MSE of fine errors:	5.61 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb002.f0:	74.10 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb004.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb004.f0
+Num. frames:	200 = 126 unvoiced + 74 voiced
+Unvoiced frames as voiced:	5/126 (3.97 %)
+Voiced frames as unvoiced:	39/74 (52.70 %)
+Gross voiced errors (+20.00 %):	0/35 (0.00 %)
+MSE of fine errors:	2.21 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb004.f0:	70.49 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb006.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb006.f0
+Num. frames:	200 = 121 unvoiced + 79 voiced
+Unvoiced frames as voiced:	5/121 (4.13 %)
+Voiced frames as unvoiced:	20/79 (25.32 %)
+Gross voiced errors (+20.00 %):	2/59 (3.39 %)
+MSE of fine errors:	2.25 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb006.f0:	83.77 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb008.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb008.f0
+Num. frames:	200 = 132 unvoiced + 68 voiced
+Unvoiced frames as voiced:	6/132 (4.55 %)
+Voiced frames as unvoiced:	23/68 (33.82 %)
+Gross voiced errors (+20.00 %):	3/45 (6.67 %)
+MSE of fine errors:	1.78 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb008.f0:	79.82 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb010.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb010.f0
+Num. frames:	200 = 116 unvoiced + 84 voiced
+Unvoiced frames as voiced:	4/116 (3.45 %)
+Voiced frames as unvoiced:	24/84 (28.57 %)
+Gross voiced errors (+20.00 %):	8/60 (13.33 %)
+MSE of fine errors:	2.78 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb010.f0:	80.20 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb012.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb012.f0
+Num. frames:	200 = 143 unvoiced + 57 voiced
+Unvoiced frames as voiced:	7/143 (4.90 %)
+Voiced frames as unvoiced:	20/57 (35.09 %)
+Gross voiced errors (+20.00 %):	2/37 (5.41 %)
+MSE of fine errors:	3.97 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb012.f0:	77.59 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb014.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb014.f0
+Num. frames:	200 = 138 unvoiced + 62 voiced
+Unvoiced frames as voiced:	1/138 (0.72 %)
+Voiced frames as unvoiced:	23/62 (37.10 %)
+Gross voiced errors (+20.00 %):	12/39 (30.77 %)
+MSE of fine errors:	3.94 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb014.f0:	75.61 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb016.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb016.f0
+Num. frames:	200 = 124 unvoiced + 76 voiced
+Unvoiced frames as voiced:	7/124 (5.65 %)
+Voiced frames as unvoiced:	27/76 (35.53 %)
+Gross voiced errors (+20.00 %):	7/49 (14.29 %)
+MSE of fine errors:	4.26 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb016.f0:	74.79 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb018.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb018.f0
+Num. frames:	200 = 142 unvoiced + 58 voiced
+Unvoiced frames as voiced:	4/142 (2.82 %)
+Voiced frames as unvoiced:	8/58 (13.79 %)
+Gross voiced errors (+20.00 %):	10/50 (20.00 %)
+MSE of fine errors:	3.31 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb018.f0:	86.07 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb020.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb020.f0
+Num. frames:	200 = 164 unvoiced + 36 voiced
+Unvoiced frames as voiced:	4/164 (2.44 %)
+Voiced frames as unvoiced:	7/36 (19.44 %)
+Gross voiced errors (+20.00 %):	0/29 (0.00 %)
+MSE of fine errors:	4.30 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb020.f0:	86.27 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb022.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb022.f0
+Num. frames:	200 = 132 unvoiced + 68 voiced
+Unvoiced frames as voiced:	3/132 (2.27 %)
+Voiced frames as unvoiced:	35/68 (51.47 %)
+Gross voiced errors (+20.00 %):	1/33 (3.03 %)
+MSE of fine errors:	2.95 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb022.f0:	71.74 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb024.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb024.f0
+Num. frames:	200 = 141 unvoiced + 59 voiced
+Unvoiced frames as voiced:	6/141 (4.26 %)
+Voiced frames as unvoiced:	21/59 (35.59 %)
+Gross voiced errors (+20.00 %):	15/38 (39.47 %)
+MSE of fine errors:	3.56 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb024.f0:	72.58 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb026.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb026.f0
+Num. frames:	267 = 186 unvoiced + 81 voiced
+Unvoiced frames as voiced:	11/186 (5.91 %)
+Voiced frames as unvoiced:	29/81 (35.80 %)
+Gross voiced errors (+20.00 %):	4/52 (7.69 %)
+MSE of fine errors:	3.04 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb026.f0:	76.88 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb028.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb028.f0
+Num. frames:	334 = 204 unvoiced + 130 voiced
+Unvoiced frames as voiced:	5/204 (2.45 %)
+Voiced frames as unvoiced:	43/130 (33.08 %)
+Gross voiced errors (+20.00 %):	6/87 (6.90 %)
+MSE of fine errors:	2.78 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb028.f0:	80.17 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb030.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb030.f0
+Num. frames:	267 = 154 unvoiced + 113 voiced
+Unvoiced frames as voiced:	7/154 (4.55 %)
+Voiced frames as unvoiced:	26/113 (23.01 %)
+Gross voiced errors (+20.00 %):	20/87 (22.99 %)
+MSE of fine errors:	3.19 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb030.f0:	79.95 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb032.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb032.f0
+Num. frames:	334 = 242 unvoiced + 92 voiced
+Unvoiced frames as voiced:	13/242 (5.37 %)
+Voiced frames as unvoiced:	29/92 (31.52 %)
+Gross voiced errors (+20.00 %):	12/63 (19.05 %)
+MSE of fine errors:	3.35 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb032.f0:	77.14 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb034.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb034.f0
+Num. frames:	267 = 190 unvoiced + 77 voiced
+Unvoiced frames as voiced:	5/190 (2.63 %)
+Voiced frames as unvoiced:	25/77 (32.47 %)
+Gross voiced errors (+20.00 %):	17/52 (32.69 %)
+MSE of fine errors:	2.01 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb034.f0:	77.64 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb036.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb036.f0
+Num. frames:	334 = 198 unvoiced + 136 voiced
+Unvoiced frames as voiced:	8/198 (4.04 %)
+Voiced frames as unvoiced:	47/136 (34.56 %)
+Gross voiced errors (+20.00 %):	11/89 (12.36 %)
+MSE of fine errors:	3.38 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb036.f0:	76.88 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb038.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb038.f0
+Num. frames:	267 = 193 unvoiced + 74 voiced
+Unvoiced frames as voiced:	13/193 (6.74 %)
+Voiced frames as unvoiced:	22/74 (29.73 %)
+Gross voiced errors (+20.00 %):	9/52 (17.31 %)
+MSE of fine errors:	4.31 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb038.f0:	76.34 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb040.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb040.f0
+Num. frames:	267 = 152 unvoiced + 115 voiced
+Unvoiced frames as voiced:	6/152 (3.95 %)
+Voiced frames as unvoiced:	48/115 (41.74 %)
+Gross voiced errors (+20.00 %):	6/67 (8.96 %)
+MSE of fine errors:	2.42 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb040.f0:	74.24 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb042.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb042.f0
+Num. frames:	267 = 152 unvoiced + 115 voiced
+Unvoiced frames as voiced:	5/152 (3.29 %)
+Voiced frames as unvoiced:	42/115 (36.52 %)
+Gross voiced errors (+20.00 %):	15/73 (20.55 %)
+MSE of fine errors:	4.41 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb042.f0:	73.78 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb044.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb044.f0
+Num. frames:	334 = 195 unvoiced + 139 voiced
+Unvoiced frames as voiced:	9/195 (4.62 %)
+Voiced frames as unvoiced:	49/139 (35.25 %)
+Gross voiced errors (+20.00 %):	15/90 (16.67 %)
+MSE of fine errors:	3.45 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb044.f0:	75.32 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb046.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb046.f0
+Num. frames:	267 = 184 unvoiced + 83 voiced
+Unvoiced frames as voiced:	16/184 (8.70 %)
+Voiced frames as unvoiced:	27/83 (32.53 %)
+Gross voiced errors (+20.00 %):	9/56 (16.07 %)
+MSE of fine errors:	3.25 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb046.f0:	74.92 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb048.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb048.f0
+Num. frames:	267 = 152 unvoiced + 115 voiced
+Unvoiced frames as voiced:	6/152 (3.95 %)
+Voiced frames as unvoiced:	37/115 (32.17 %)
+Gross voiced errors (+20.00 %):	12/78 (15.38 %)
+MSE of fine errors:	4.30 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb048.f0:	76.49 %
+--------------------------
+
+### Compare /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb050.f0ref and /home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb050.f0
+Num. frames:	267 = 134 unvoiced + 133 voiced
+Unvoiced frames as voiced:	13/134 (9.70 %)
+Voiced frames as unvoiced:	30/133 (22.56 %)
+Gross voiced errors (+20.00 %):	8/103 (7.77 %)
+MSE of fine errors:	2.04 %
+
+===>	/home/dejesus/PAV/comparacion_picos_z8shug/primer_pico/sb050.f0:	80.59 %
+--------------------------
+
+### Summary
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	264/7045 (3.75 %)
+Voiced frames as unvoiced:	2377/4155 (57.21 %)
+Gross voiced errors (+20.00 %):	344/1778 (19.35 %)
+MSE of fine errors:	2.95 %
+
+===>	TOTAL:	64.49 %
+--------------------------
+
