@@ -7,6 +7,15 @@ misma y distribuir copias locales (*clones*) del mismo a los distintos integrant
 
 Recuerde realizar el *pull request* al repositorio original una vez completada la práctica.
 
+## Estat del lliurament (07/12/2026)
+
+**Versió efectiva del codi:** `src/get_pitch/get_pitch.cpp` i `src/get_pitch/pitch_analyzer.cpp`.
+El valor obtingut amb `pitch_evaluate` sobre `pitch_db/train` és **91,62 %**, amb 50 enregistraments i 11.200 trames. Les taules i fragments més antics que apareixen a continuació documenten la **versió inicial (90,80 %)** i la seva evolució experimental, no la configuració que s'executa actualment.
+
+**Configuració final:** F0 entre 50 i 350 Hz, `--rmaxnorm 0.46`, llindar energètic −19 dB, eliminació de DC i normalització RMS global a 0,027, correcció de salts d'octava i tractament de pics/microtalls d'una trama. **Sense filtre de mediana final.**
+
+Per reproduir les mesures, cal compilar els fitxers de `src/get_pitch/` i executar el programa sobre els WAV de `pitch_db/train`. Els fitxers `.f0ref` només es fan servir per avaluar, mai com a entrada de l'estimador. L'avaluació amb dades no vistes correspon al test cec del professorat; el 91,62 % no és una garantia per a aquests audios.
+
 Ejercicios básicos
 ------------------
 
@@ -30,7 +39,7 @@ Ejercicios básicos
     >     r[0] = 1e-10;
     > }
     > ```
-    > Hemos usado la función (r[l] = sum_{n=0}^{N-1-l} x[n]·x[n+l]) porque garantiza que la función de autocorrelación sea definida positiva y evita inestabilidades numéricas en los retardos altos, donde el número de muestras solapadas es menor. Además, hemos incluido la protección `if (r[0] == 0.0F) r[0] = 1e-10;` para evitar divisiones por cero al normalizar (`r[l]/r[0]`) o errores al calcular la potencia logarítmica en tramas de silencio. 
+    > Hemos usado la función (r[l] = sum_{n=0}^{N-1-l} x[n]·x[n+l]) perquè preserva les propietats de l’autocorrelació no esbiaixada per solapament (sense dividir cada retard pel nombre de parelles); el nombre de productes decreix per a retards grans i això també influeix en l’amplitud dels pics. Además, hemos incluido la protección `if (r[0] == 0.0F) r[0] = 1e-10;` para evitar divisiones por cero al normalizar (`r[l]/r[0]`) o errores al calcular la potencia logarítmica en tramas de silencio. 
   
    * Inserte una gŕafica donde, en un *subplot*, se vea con claridad la señal temporal de un segmento de
      unos 30 ms de un fonema sonoro y su periodo de pitch; y, en otro *subplot*, se vea con claridad la
@@ -41,13 +50,13 @@ Ejercicios básicos
 
     > En la siguiente gráfica, generada en Python mediante `matplotlib`, analizamos un segmento de 30 ms extraído de un fonema sonoro del fichero `rl012.wav` (fs = 20 kHz):
     > * **Subplot superior (dominio temporal):**  Vemos claramente la estructura periódica propia de la vibración de las cuerdas vocales, con un periodo fundamental T0 = 7.20 ms (f0 ≈ 138.9 Hz).
-    > * **Subplot inferior (autocorrelación normalizada):** Hemos representado r[l]/r[0] en función del retardo, destacando claramente el primer máximo secundario en el retardo lag = 144 muestras (7.20 ms), que coincide con el periodo de pitch de la señal.
+    > * **Subplot inferior (autocorrelación normalizada):** Hemos representado r[l]/r[0] en función del retardo, destacando un máximo secundario en el retardo lag = 144 muestras (7.20 ms), que coincide con el periodo de pitch de la señal.
     >
     > ![Señal temporal y autocorrelación de un segmento sonoro](grafica_pitch_30ms.png)
 
    * Determine el mejor candidato para el periodo de pitch localizando el primer máximo secundario de la
      autocorrelación. Inserte a continuación el código correspondiente.
-    > En el método `PitchAnalyzer::compute_pitch` (`src/get_pitch/pitch_analyzer.cpp`), se ha implementado mediante el algoritmo estándar `std::max_element`, la búsqueda del primer máximo secundario:
+    > En el método `PitchAnalyzer::compute_pitch` (`src/get_pitch/pitch_analyzer.cpp`), se ha implementado mediante el algoritmo estándar `std::max_element`, la búsqueda del máximo secundario más alto dentro del intervalo permitido (no necesariamente el primer máximo local):
     >
     > ```cpp
     > iRMax = max_element(iR + npitch_min, iR + npitch_max);
@@ -79,7 +88,7 @@ Ejercicios básicos
       > ```cpp
       > bool PitchAnalyzer::unvoiced(float pot, float r1norm, float rmaxnorm) const {
       >   // 1. Silencio o ruido de fondo de baja potencia
-      >   if (pot < -34.0F)
+      >   if (pot < -19.0F) // versió final
       >     return true;
       >
       >   // 2. Pic d'autocorrelació clarament periòdic
@@ -94,7 +103,7 @@ Ejercicios básicos
       > }
       > ```
       >
-      > Con un único umbral sobre `rmaxnorm` (versión inicial, que daba un 84.09 % global), los silencios con ruido espurio generaban falsos positivos y las transiciones vocales débiles se perdían. Con esta regla de tres pasos descartamos directamente cualquier trama por debajo de -34 dB, aceptamos las tramas claramente periódicas (`rmaxnorm > 0.49`) y rescatamos las tramas sonoras de transición que, aun estando ligeramente por debajo del umbral principal, mantienen una energía elevada (>-24 dB) y una fuerte correlación entre muestras consecutivas (`r1norm > 0.88`).
+      > Con un único umbral sobre `rmaxnorm` (una versió inicial, que daba un 84.09 % global), los silencios con ruido espurio generaban falsos positivos y las transiciones vocales débiles se perdían. Con esta regla de tres pasos descartamos directamente cualquier trama por debajo de -19 dB (després de normalització RMS), aceptamos las tramas claramente periódicas (`rmaxnorm > 0.46`) y rescatamos las tramas sonoras de transición que, aun estando ligeramente por debajo del umbral principal, mantienen una energía elevada (>-24 dB) y una fuerte correlación entre muestras consecutivas (`r1norm > 0.88`).
 
   * Puede serle útil seguir las instrucciones contenidas en el documento adjunto `código.pdf`.
 
@@ -130,9 +139,9 @@ Ejercicios básicos
 		Aunque puede usar el propio Wavesurfer para obtener la representación, se valorará
 	 	el uso de alternativas de mayor calidad (particularmente Python).
 
-    > En la siguiente gráfica comparamos el contorno de pitch estimado por nuestro programa `get_pitch` (con `--rmaxnorm 0.49` y postprocesado) frente al contorno extraído por el estimador de `wavesurfer` (configurado igualmente con desplazamiento de trama de 15 ms) y la referencia *ground truth* (`.f0ref`):
-    > * Ambos estimadores siguen con gran precisión la evolución melódica de los segmentos sonoros y coinciden en la segmentación sonoro/sordo.
-    > * Gracias a la interpolación parabólica y al filtro de mediana adaptativo, el contorno de `get_pitch` evita saltos de octava puntuales y mantiene una trayectoria suave muy próxima a la referencia.
+    > En la siguiente gráfica comparamos el contorno de pitch estimado por nuestro programa `get_pitch` (amb el procediment inicial (`--rmaxnorm 0.49`), abans de la versió final) frente al contorno extraído por el estimador de `wavesurfer` (configurado igualmente con desplazamiento de trama de 15 ms) y la referencia *ground truth* (`.f0ref`):
+    > * La comparació visual permet apreciar acords i discrepàncies entre ambdós estimadors; no implica una coincidència exacta de totes les trames sonores i sordes.
+    > * Aquesta figura il·lustra una versió anterior del programa. La configuració de lliurament (91,62 %) manté la interpolació parabòlica i la correcció d’octaves, però prescindeix del filtre final de mediana.
     >
     > ![Comparación entre el estimador de WaveSurfer y get_pitch](comparacion_wavesurfer.png)
   
@@ -140,9 +149,9 @@ Ejercicios básicos
     y el *score* TOTAL proporcionados por `pitch_evaluate` en la evaluación de la base de datos 
 	`pitch_db/train`..
 
-    > Tras optimizar las reglas de sonoridad, el preprocesado y el postprocesado, se realizó un barrido del umbral principal `--rmaxnorm` sobre los 50 ficheros de `pitch_db/train` (11.200 tramas: 7.045 sordas y 4.155 sonoras). El mejor compromiso global se alcanzó con **`--rmaxnorm 0.49`**, obteniendo un **90.80 %** de puntuación total (frente al 84.09 % inicial):
+    > Tras optimizar las reglas de sonoridad, el preprocesado y el postprocesado, se realizó un barrido del umbral principal `--rmaxnorm` sobre los 50 ficheros de `pitch_db/train` (11.200 tramas: 7.045 sordas y 4.155 sonoras). El mejor compromiso global se alcanzó con **`--rmaxnorm 0.49`** (versió inicial), obteniendo un **90.80 %** de puntuación total (frente al 84.09 % inicial):
     >
-    > | Métrica de evaluación (`pitch_evaluate`) | Versión inicial (`th=0.40`) | Versión final optimizada (`th=0.49`) |
+    > | Métrica de evaluación (`pitch_evaluate`) | Versión inicial (`th=0.40`) | Versió anterior (`th=0.49`) |
     > | :--- | :---: | :---: |
     > | **Unvoiced frames as voiced** | ~10.8 % | `288 / 7045` (**4.09 %**) |
     > | **Voiced frames as unvoiced** | ~15.4 % | `386 / 4155` (**9.29 %**) |
@@ -160,18 +169,18 @@ Ejercicios de ampliación
   una parte importante de la evaluación recaerá en el resultado obtenido en la estimación de pitch en la
   base de datos.
 
-  > Se ha modificado la cadena `USAGE` y la lectura de argumentos en `src/get_pitch/get_pitch.cpp` para incorporar la opción `-m, --rmaxnorm FLOAT` con valor por defecto `0.49`:
+  > Se ha modificado la cadena `USAGE` y la lectura de argumentos en `src/get_pitch/get_pitch.cpp` para incorporar la opción `-m, --rmaxnorm FLOAT` amb valor per defecte `0.46` a la versió final:
     >
     > ```cpp
     > Options:
-    >     -m, --rmaxnorm FLOAT   Llindar per a decisió/sord [default: 0.49]
+    >     -m, --rmaxnorm FLOAT   Llindar per a decisió/sord [default: 0.46]
     >     -h, --help  Show this screen
     >     --version   Show the version of the project
     > ```
     >
     > ```cpp
     > float rmaxnorm_threshold = stof(args["--rmaxnorm"].asString());
-    > PitchAnalyzer analyzer(n_len, rate, PitchAnalyzer::RECT, 50, 500, rmaxnorm_threshold);
+    > PitchAnalyzer analyzer(n_len, rate, PitchAnalyzer::RECT, 50, 350, rmaxnorm_threshold);
     > ```
 
   * Inserte un *pantallazo* en el que se vea el mensaje de ayuda del programa y un ejemplo de utilización
@@ -198,8 +207,8 @@ Ejercicios de ampliación
     >
     > Además de la **interpolación parabólica** y la **regla combinada sonoro/sordo** explicadas en los ejercicios básicos, se han implementado mejoras tanto en el preprocesado como en el postprocesado de `src/get_pitch/get_pitch.cpp`:
     >
-    > #### A. Preprocesado: Eliminación de componente continua (DC)
-    > Antes de segmentar el audio en tramas, se calcula y resta el valor medio global de la señal para eliminar cualquier *offset* de continua que pudiera sesgar la energía r[0] y la autocorrelación:
+    > #### A. Preprocesado: Eliminación de componente continua (DC) i normalització RMS
+    > Abans de segmentar l’àudio, s’elimina el valor mitjà (DC) i, a la versió final, també es normalitza l’RMS global a 0,027, com es detalla més avall:
     >
     > ```cpp
     > float mean = 0.0F;
@@ -212,68 +221,17 @@ Ejercicios de ampliación
     > }
     > ```
     >
-    > *(También se evaluaron un recortado central —center clipping— al 15 % del máximo global y un filtro paso bajo IIR de primer orden. El center clipping global se descartó porque en ficheros con algún pico impulsivo fuerte atenuaba demasiado las vocales débiles —subiendo los errores de sonoro a sordo al 36.99 % y bajando el TOTAL al 80.13 %—; por su parte, el filtro paso bajo IIR suavizaba demasiado las fricativas sordas, disparando los falsos positivos al 9–12 %). Por ello se conservó únicamente la eliminación de DC.*
+    > *(També es van provar el center clipping i un filtre pas baix IIR, descartats perquè empitjoraven els resultats. La versió final conserva l’eliminació de DC i hi afegeix la normalització RMS global descrita en l’apartat següent.)*
     >
-    > #### B. Postprocesado en 3 etapas (limpieza de impulsos, corrección de octava y mediana adaptativa)
-    > Un filtro de mediana estándar aplicado directamente sobre todo el vector f0 (incluyendo los ceros) tiende a recortar el inicio y el final de cada tramo sonoro. Para evitarlo, hemos diseñado un postprocesado en tres fases que respeta exactamente las fronteras sonoro/sordo:
+    > #### B. Postprocessament: pics aïllats, microtalls i salts d’octava
     >
-    > 1. **Eliminación de picos aislados y relleno de micro-cortes de 1 trama:** Se eliminan las tramas sonoras aisladas entre dos silencios (`0, f0, 0 -> 0`) y se interpolan los huecos de una sola trama sorda en medio de un tramo sonoro (`f0_1, 0, f0_2 -> (f0_1 + f0_2)/2`).
-    > 2. **Corrección de errores de octava (2f0 o f0/2):** Si una trama activa salta por encima de 1.75x o cae por debajo de 0.60\times respecto a sus tramas vecinas activas, se corrige multiplicando por 0.5 o 2.0 respectivamente, reduciendo los errores gruesos al **1.83 %**.
-    > 3. **Filtro de mediana adaptativo (longitud 5 en interior, 3 en bordes):** Se aplica mediana de 5 muestras cuando las 5 tramas consecutivas son sonoras, y de 3 muestras en los extremos de segmento sonoro, suavizando el contorno sin erosionar las transiciones:
+    > El codi definitiu aplica **dues fases**: (1) supressió de trames sonores aïllades i interpolació de microtalls d'una trama; (2) correcció local de salts d'octava multiplicant o dividint per 2 quan la freqüència discrepant és incompatible amb les trames sonores veïnes.
     >
-    > ```cpp
-    > if (f0.size() >= 5) {
-    >   // 1. Eliminar picos sonoros aislados de 1 trama y micro-cortes de 1 trama
-    >   vector<float> f0_clean = f0;
-    >   for (size_t i = 1; i + 1 < f0.size(); ++i) {
-    >     if (f0[i] > 0.0F && f0[i - 1] == 0.0F && f0[i + 1] == 0.0F) {
-    >       f0_clean[i] = 0.0F;
-    >     } else if (f0[i] == 0.0F && f0[i - 1] > 0.0F && f0[i + 1] > 0.0F) {
-    >       f0_clean[i] = 0.5F * (f0[i - 1] + f0[i + 1]);
-    >     }
-    >   }
-    >   f0 = f0_clean;
-    >
-    >   // 2. Corrección de saltos de octava (2*f0 o f0/2) al inicio, centro y final de segmentos sonoros
-    >   for (size_t i = 1; i + 1 < f0.size(); ++i) {
-    >     if (f0[i] > 0.0F) {
-    >       float ref = 0.0F;
-    >       if (f0[i - 1] > 0.0F && f0[i + 1] > 0.0F)
-    >         ref = 0.5F * (f0[i - 1] + f0[i + 1]);
-    >       else if (f0[i - 1] > 0.0F)
-    >         ref = f0[i - 1];
-    >       else if (f0[i + 1] > 0.0F)
-    >         ref = f0[i + 1];
-    >
-    >       if (ref > 0.0F) {
-    >         if (f0[i] > 1.75F * ref)
-    >           f0[i] *= 0.5F;
-    >         else if (f0[i] < 0.60F * ref)
-    >           f0[i] *= 2.0F;
-    >       }
-    >     }
-    >   }
-    >
-    >   // 3. Filtro de mediana adaptativo (5 muestras en el centro, 3 en los bordes de segmento sonor)
-    >   vector<float> f0_filt = f0;
-    >   for (size_t i = 2; i + 2 < f0.size(); ++i) {
-    >     if (f0[i] > 0.0F && f0[i - 2] > 0.0F && f0[i - 1] > 0.0F && f0[i + 1] > 0.0F && f0[i + 2] > 0.0F) {
-    >       float w[5] = {f0[i - 2], f0[i - 1], f0[i], f0[i + 1], f0[i + 2]};
-    >       std::sort(w, w + 5);
-    >       f0_filt[i] = w[2];
-    >     } else if (f0[i] > 0.0F && f0[i - 1] > 0.0F && f0[i + 1] > 0.0F) {
-    >       float w[3] = {f0[i - 1], f0[i], f0[i + 1]};
-    >       std::sort(w, w + 3);
-    >       f0_filt[i] = w[1];
-    >     }
-    >   }
-    >   f0 = f0_filt;
-    > }
-    > ```
+    > **No s'aplica el filtre de mediana** de 3/5 trames que es va estudiar inicialment. En les proves de `pitch_db/train`, eliminar-lo va reduir l'error fi i va incrementar la puntuació del 91,49 % al 91,62 %. El codi que s'utilitza per a la compilació és `src/get_pitch/get_pitch.cpp`.
     >
     > ---
     >
-    > ### 2. Estudio experimental de parámetros
+    > ### 2. Estudio experimental de parámetros (resultats històrics de la configuració amb mediana)
     >
     > Para justificar la elección final de los parámetros del estimador, se evaluó sistemáticamente sobre toda la base de datos `pitch_db/train` (11.200 tramas) el impacto de distintas configuraciones y valores del umbral `--rmaxnorm`:
     >
@@ -282,9 +240,9 @@ Ejercicios de ampliación
     > | Preprocesado con *center clipping* (`0.42`) | 1.63 % | 36.99 % | 0.80 % | 2.62 % | **80.13 %** |
     > | Preprocesado con filtro paso bajo IIR (`0.50`) | 7.95 % | 5.15 % | 2.59 % | 2.61 % | **89.79 %** |
     > | Autocorrelación no sesgada N/(N-l) (`0.55`) | 5.37 % | 6.33 % | 5.16 % | 2.74 % | **90.35 %** |
-    > | **Sistema final (`RECT` + DC + Mediana 5/3) con `th = 0.45`** | 5.31 % | 7.05 % | 2.30 % | 2.72 % | **90.66 %** |
-    > | **Sistema final (`RECT` + DC + Mediana 5/3) con `th = 0.47`** | 4.68 % | 8.13 % | 2.07 % | 2.63 % | **90.74 %** |
-    > | **Sistema final (`RECT` + DC + Mediana 5/3) con `th = 0.49`** | **4.09 %** | **9.29 %** | **1.83 %** | **2.54 %** | **90.80 %** |
+    > | **Sistema anterior (`RECT` + DC + Mediana 5/3) con `th = 0.45`** | 5.31 % | 7.05 % | 2.30 % | 2.72 % | **90.66 %** |
+    > | **Sistema anterior (`RECT` + DC + Mediana 5/3) con `th = 0.47`** | 4.68 % | 8.13 % | 2.07 % | 2.63 % | **90.74 %** |
+    > | **Sistema anterior (`RECT` + DC + Mediana 5/3) con `th = 0.49`** | **4.09 %** | **9.29 %** | **1.83 %** | **2.54 %** | **90.80 %** |
     >
     > Como se aprecia en la tabla, a medida que subimos `--rmaxnorm` de `0.45` a `0.49` se reducen los falsos positivos (`Unvoiced as voiced` baja del 5.31 % al 4.09 %) y los errores gruesos (del 2.30 % al 1.83 %), alcanzando el máximo global del **90.80 %** en `--rmaxnorm 0.49`.
 
@@ -323,9 +281,9 @@ La configuració proposada manté l'algorisme original i modifica només tres va
 | Original | 4,09 % | 9,29 % | 1,83 % | 2,54 % | **90,80 %** |
 | Rang 50–350 Hz; llindar 0.46; potència −27 dB | 4,26 % | 7,89 % | 1,25 % | 2,68 % | **91,22 %** |
 | Rang 50–350 Hz; llindar 0.46; potència −18 dB | 3,48 % | 8,57 % | 1,24 % | 2,61 % | **91,52 %** |
-| **Seleccionada:** rang 50–350 Hz; llindar 0.46; potència −19 dB | **vegeu informe de validació** | | | | **91,53 %** |
+| **Millor sense normalització:** rang 50–350 Hz; llindar 0.46; potència −19 dB | **vegeu informe de validació** | | | | **91,53 %** |
 
-La configuració seleccionada ha incrementat el score en **0,73 punts percentuals** respecte de la versió original al conjunt de 50 arxius coneguts. La millora és modesta i no s'ha de confondre amb una garantia sobre el test cec.
+Aquesta configuració intermèdia va incrementar el score en **0,73 punts percentuals** respecte de la versió original al conjunt de 50 arxius coneguts. La millora és modesta i no s'ha de confondre amb una garantia sobre el test cec.
 
 ### Revisió de robustesa de volum (important per al test cec)
 
