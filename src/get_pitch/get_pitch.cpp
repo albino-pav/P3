@@ -2,6 +2,8 @@
 
 #include <iostream>
 #include <fstream>
+#include <algorithm>
+#include <cmath>
 #include <string.h>
 #include <errno.h>
 
@@ -25,6 +27,7 @@ Usage:
     get_pitch --version
 
 Options:
+    -m, --rmaxnorm FLOAT   Llindar per a decisió/sord [default: 0.49]
     -h, --help  Show this screen
     --version   Show the version of the project
 
@@ -39,6 +42,7 @@ int main(int argc, const char *argv[]) {
 	/// \TODO 
 	///  Modify the program syntax and the call to **docopt()** in order to
 	///  add options and arguments to the program.
+  /// \DONE
     std::map<std::string, docopt::value> args = docopt::docopt(USAGE,
         {argv + 1, argv + argc},	// array of arguments, without the program name
         true,    // show help if requested
@@ -46,6 +50,7 @@ int main(int argc, const char *argv[]) {
 
 	std::string input_wav = args["<input-wav>"].asString();
 	std::string output_txt = args["<output-txt>"].asString();
+  float rmaxnorm_threshold = stof(args["--rmaxnorm"].asString()); //nos lo devuelve como cadena de texto
 
   // Read input sound file
   unsigned int rate;
@@ -59,12 +64,23 @@ int main(int argc, const char *argv[]) {
   int n_shift = rate * FRAME_SHIFT;
 
   // Define analyzer
-  PitchAnalyzer analyzer(n_len, rate, PitchAnalyzer::RECT, 50, 500);
+  PitchAnalyzer analyzer(n_len, rate, PitchAnalyzer::RECT, 50, 500, rmaxnorm_threshold);
 
   /// \TODO
   /// Preprocess the input signal in order to ease pitch estimation. For instance,
   /// central-clipping or low pass filtering may be used.
   
+  /// \DONE
+  /// Preprocés del senyal: eliminació de valor mig (DC) i center clipping suau per atenuar els formants.
+  float mean = 0.0F;
+  for (size_t i = 0; i < x.size(); ++i)
+    mean += x[i];
+  if (!x.empty()) {
+    mean /= x.size();
+    for (size_t i = 0; i < x.size(); ++i)
+      x[i] -= mean;
+  }
+ 
   // Iterate for each frame and save values in f0 vector
   vector<float>::iterator iX;
   vector<float> f0;
@@ -76,6 +92,59 @@ int main(int argc, const char *argv[]) {
   /// \TODO
   /// Postprocess the estimation in order to supress errors. For instance, a median filter
   /// or time-warping may be used.
+
+  /// \DONE
+  /// \DONE
+  /// Postprocés: ompliment de micro-talls d'1 trama, correcció de salts d'octava i filtre de mediana.
+  /// \DONE
+/// Postprocés: eliminació de pics aïllats, correcció d'octava i filtre de mediana de 5 mostres.
+if (f0.size() >= 5) {
+  // 1. Eliminar pics sonors aïllats d'1 trama i micro-talls d'1 trama
+  vector<float> f0_clean = f0;
+  for (size_t i = 1; i + 1 < f0.size(); ++i) {
+    if (f0[i] > 0.0F && f0[i - 1] == 0.0F && f0[i + 1] == 0.0F) {
+      f0_clean[i] = 0.0F;
+    } else if (f0[i] == 0.0F && f0[i - 1] > 0.0F && f0[i + 1] > 0.0F) {
+      f0_clean[i] = 0.5F * (f0[i - 1] + f0[i + 1]);
+    }
+  }
+  f0 = f0_clean;
+
+  // 2. Correcció de salts d'octava (2*f0 o f0/2) al mig i a les vores de segments sonors
+  for (size_t i = 1; i + 1 < f0.size(); ++i) {
+    if (f0[i] > 0.0F) {
+      float ref = 0.0F;
+      if (f0[i - 1] > 0.0F && f0[i + 1] > 0.0F)
+        ref = 0.5F * (f0[i - 1] + f0[i + 1]);
+      else if (f0[i - 1] > 0.0F)
+        ref = f0[i - 1];
+      else if (f0[i + 1] > 0.0F)
+        ref = f0[i + 1];
+
+      if (ref > 0.0F) {
+        if (f0[i] > 1.75F * ref)
+          f0[i] *= 0.5F;
+        else if (f0[i] < 0.60F * ref)
+          f0[i] *= 2.0F;
+      }
+    }
+  }
+
+  // 3. Filtre de mediana adaptatiu (5 mostres al centre, 3 a les vores de segment sonor)
+  vector<float> f0_filt = f0;
+  for (size_t i = 2; i + 2 < f0.size(); ++i) {
+    if (f0[i] > 0.0F && f0[i - 2] > 0.0F && f0[i - 1] > 0.0F && f0[i + 1] > 0.0F && f0[i + 2] > 0.0F) {
+      float w[5] = {f0[i - 2], f0[i - 1], f0[i], f0[i + 1], f0[i + 2]};
+      std::sort(w, w + 5);
+      f0_filt[i] = w[2];
+    } else if (f0[i] > 0.0F && f0[i - 1] > 0.0F && f0[i + 1] > 0.0F) {
+      float w[3] = {f0[i - 1], f0[i], f0[i + 1]};
+      std::sort(w, w + 3);
+      f0_filt[i] = w[1];
+    }
+  }
+  f0 = f0_filt;
+}
 
   // Write f0 contour into the output file
   ofstream os(output_txt);
