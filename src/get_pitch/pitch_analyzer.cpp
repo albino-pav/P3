@@ -15,10 +15,8 @@ namespace upc {
       ///Autocorrelació calculada amb aquest algoritme
       /// - Inicialitzem autocorrelacio a o
       /// - Acumulem el producte creuat
-      /// - dividim el nombre de mostres 
-      /// \f[
-      /// \frac{1}{N}\sum_{i=0}^{N}x[l]x^*[l-m]]
-      /// \f]
+      /// - No dividim pel nombre de mostres solapades.
+      /// r[l] = suma(n=0..N-1-l) x[n]*x[n+l].
 
       /// \DONE Autocorrelació calculada. 
       r[l]=0.0F;
@@ -70,7 +68,7 @@ namespace upc {
     ///   or compute and use other ones.
 
     /// \DONE
-    if (pot < -34.0F)
+    if (pot < -19.0F) // Optimizado: evita falsos positivos en tramas de energia muy baja
       return true;
     if (rmaxnorm > this->rmaxnorm_threshold)
       return false;
