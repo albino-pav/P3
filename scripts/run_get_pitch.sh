@@ -5,7 +5,7 @@
 set -o pipefail
 
 # Put here the program (maybe with path)
-GETF0="get_pitch --rmaxnorm 0.49"
+GETF0="get_pitch --rmaxnorm 0.46"
 
 for fwav in pitch_db/train/*.wav; do
     ff0=${fwav/.wav/.f0}
