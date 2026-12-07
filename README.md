@@ -770,17 +770,3 @@ similares en segmentos estables y discrepancias
 en algunas transiciones y candidatos de período.
 Por ello es necesario evaluar sobre toda la base
 y no elegir parámetros solo a partir de un audio.
-
----
-
-## Evaluación *ciega* del estimador
-
-Antes de realizar el *pull request* debe asegurarse de que su
-repositorio contiene los ficheros necesarios para compilar
-los programas correctamente ejecutando `make release`.
-
-Con los ejecutables construidos de esta manera, los profesores
-de la asignatura procederán a evaluar el estimador con la parte
-de test de la base de datos, desconocida para los alumnos.
-Una parte importante de la nota de la práctica recaerá en el
-resultado de esta evaluación.
