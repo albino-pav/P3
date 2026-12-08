@@ -5,13 +5,13 @@ from scipy.io import wavfile
 from scipy.signal import find_peaks
 
 # Leer el audio
-fs, x = wavfile.read("pitch_db/train/rl002.wav")
+fs, x = wavfile.read("prueba.wav")
 
 x = x.astype(float)
 x /= np.max(np.abs(x))
 
 # Seleccionar un segmento sonoro de 30 ms
-inicio = 0.50
+inicio = 0.750
 duracion = 0.030
 
 n0 = int(inicio * fs)
@@ -57,7 +57,7 @@ fig, ax = plt.subplots(2, 1, figsize=(12, 7))
 ax[0].plot(t, segmento, color="blue")
 ax[0].axvline(0, color="red", linestyle="--")
 ax[0].axvline(periodo, color="red", linestyle="--")
-ax[0].set_title(f"Señal temporal - T0 = {periodo:.2f} ms")
+ax[0].set_title(f"Periodo = Señal temporal - T0 = {periodo:.2f} ms")
 ax[0].set_xlabel("Tiempo (ms)")
 ax[0].set_ylabel("Amplitud")
 ax[0].grid(True)
@@ -66,7 +66,7 @@ ax[0].grid(True)
 ax[1].plot(retardos, r, color="blue")
 ax[1].scatter(periodo, r[lag], color="red")
 ax[1].axvline(periodo, color="red", linestyle="--")
-ax[1].set_title(f"Autocorrelación - F0 = {f0:.2f} Hz")
+ax[1].set_title(f"Freq fundamental = Autocorrelación - F0 = {f0:.2f} Hz")
 ax[1].set_xlabel("Retardo (ms)")
 ax[1].set_ylabel("Autocorrelación normalizada")
 ax[1].grid(True)
