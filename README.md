@@ -5,9 +5,6 @@ Esta práctica se distribuye a través del repositorio GitHub [Práctica 3](http
 Siga las instrucciones de la [Práctica 2](https://github.com/albino-pav/P2) para realizar un `fork` de la
 misma y distribuir copias locales (*clones*) del mismo a los distintos integrantes del grupo de prácticas.
 
-Recuerde realizar el *pull request* al repositorio original una vez completada la práctica.
-
-## Estat del lliurament (07/12/2026)
 
 **Versió efectiva del codi:** `src/get_pitch/get_pitch.cpp` i `src/get_pitch/pitch_analyzer.cpp`.
 El valor obtingut amb `pitch_evaluate` sobre `pitch_db/train` és **91,62 %**, amb 50 enregistraments i 11.200 trames. Les taules i fragments més antics que apareixen a continuació documenten la **versió inicial (90,80 %)** i la seva evolució experimental, no la configuració que s'executa actualment.
