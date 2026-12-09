@@ -1,0 +1,510 @@
+### Compare pitch_db/train/rl002.f0ref and pitch_db/train/rl002.f0
+Num. frames:	134 = 83 unvoiced + 51 voiced
+Unvoiced frames as voiced:	1/83 (1.20 %)
+Voiced frames as unvoiced:	8/51 (15.69 %)
+Gross voiced errors (+20.00 %):	0/43 (0.00 %)
+MSE of fine errors:	2.35 %
+
+===>	pitch_db/train/rl002.f0:	90.46 %
+--------------------------
+
+### Compare pitch_db/train/rl004.f0ref and pitch_db/train/rl004.f0
+Num. frames:	107 = 46 unvoiced + 61 voiced
+Unvoiced frames as voiced:	2/46 (4.35 %)
+Voiced frames as unvoiced:	12/61 (19.67 %)
+Gross voiced errors (+20.00 %):	0/49 (0.00 %)
+MSE of fine errors:	3.36 %
+
+===>	pitch_db/train/rl004.f0:	83.96 %
+--------------------------
+
+### Compare pitch_db/train/rl006.f0ref and pitch_db/train/rl006.f0
+Num. frames:	134 = 65 unvoiced + 69 voiced
+Unvoiced frames as voiced:	3/65 (4.62 %)
+Voiced frames as unvoiced:	6/69 (8.70 %)
+Gross voiced errors (+20.00 %):	0/63 (0.00 %)
+MSE of fine errors:	1.52 %
+
+===>	pitch_db/train/rl006.f0:	91.86 %
+--------------------------
+
+### Compare pitch_db/train/rl008.f0ref and pitch_db/train/rl008.f0
+Num. frames:	134 = 87 unvoiced + 47 voiced
+Unvoiced frames as voiced:	2/87 (2.30 %)
+Voiced frames as unvoiced:	10/47 (21.28 %)
+Gross voiced errors (+20.00 %):	0/37 (0.00 %)
+MSE of fine errors:	2.08 %
+
+===>	pitch_db/train/rl008.f0:	87.79 %
+--------------------------
+
+### Compare pitch_db/train/rl010.f0ref and pitch_db/train/rl010.f0
+Num. frames:	167 = 66 unvoiced + 101 voiced
+Unvoiced frames as voiced:	3/66 (4.55 %)
+Voiced frames as unvoiced:	26/101 (25.74 %)
+Gross voiced errors (+20.00 %):	3/75 (4.00 %)
+MSE of fine errors:	2.65 %
+
+===>	pitch_db/train/rl010.f0:	79.50 %
+--------------------------
+
+### Compare pitch_db/train/rl012.f0ref and pitch_db/train/rl012.f0
+Num. frames:	114 = 70 unvoiced + 44 voiced
+Unvoiced frames as voiced:	5/70 (7.14 %)
+Voiced frames as unvoiced:	7/44 (15.91 %)
+Gross voiced errors (+20.00 %):	1/37 (2.70 %)
+MSE of fine errors:	1.73 %
+
+===>	pitch_db/train/rl012.f0:	86.73 %
+--------------------------
+
+### Compare pitch_db/train/rl014.f0ref and pitch_db/train/rl014.f0
+Num. frames:	100 = 40 unvoiced + 60 voiced
+Unvoiced frames as voiced:	0/40 (0.00 %)
+Voiced frames as unvoiced:	3/60 (5.00 %)
+Gross voiced errors (+20.00 %):	0/57 (0.00 %)
+MSE of fine errors:	1.34 %
+
+===>	pitch_db/train/rl014.f0:	95.62 %
+--------------------------
+
+### Compare pitch_db/train/rl016.f0ref and pitch_db/train/rl016.f0
+Num. frames:	140 = 45 unvoiced + 95 voiced
+Unvoiced frames as voiced:	1/45 (2.22 %)
+Voiced frames as unvoiced:	32/95 (33.68 %)
+Gross voiced errors (+20.00 %):	1/63 (1.59 %)
+MSE of fine errors:	1.96 %
+
+===>	pitch_db/train/rl016.f0:	74.10 %
+--------------------------
+
+### Compare pitch_db/train/rl018.f0ref and pitch_db/train/rl018.f0
+Num. frames:	80 = 21 unvoiced + 59 voiced
+Unvoiced frames as voiced:	0/21 (0.00 %)
+Voiced frames as unvoiced:	3/59 (5.08 %)
+Gross voiced errors (+20.00 %):	1/56 (1.79 %)
+MSE of fine errors:	1.84 %
+
+===>	pitch_db/train/rl018.f0:	92.85 %
+--------------------------
+
+### Compare pitch_db/train/rl020.f0ref and pitch_db/train/rl020.f0
+Num. frames:	80 = 55 unvoiced + 25 voiced
+Unvoiced frames as voiced:	2/55 (3.64 %)
+Voiced frames as unvoiced:	7/25 (28.00 %)
+Gross voiced errors (+20.00 %):	0/18 (0.00 %)
+MSE of fine errors:	3.64 %
+
+===>	pitch_db/train/rl020.f0:	82.74 %
+--------------------------
+
+### Compare pitch_db/train/rl022.f0ref and pitch_db/train/rl022.f0
+Num. frames:	200 = 148 unvoiced + 52 voiced
+Unvoiced frames as voiced:	1/148 (0.68 %)
+Voiced frames as unvoiced:	9/52 (17.31 %)
+Gross voiced errors (+20.00 %):	3/43 (6.98 %)
+MSE of fine errors:	3.00 %
+
+===>	pitch_db/train/rl022.f0:	89.18 %
+--------------------------
+
+### Compare pitch_db/train/rl024.f0ref and pitch_db/train/rl024.f0
+Num. frames:	200 = 144 unvoiced + 56 voiced
+Unvoiced frames as voiced:	5/144 (3.47 %)
+Voiced frames as unvoiced:	3/56 (5.36 %)
+Gross voiced errors (+20.00 %):	1/53 (1.89 %)
+MSE of fine errors:	1.56 %
+
+===>	pitch_db/train/rl024.f0:	93.27 %
+--------------------------
+
+### Compare pitch_db/train/rl026.f0ref and pitch_db/train/rl026.f0
+Num. frames:	200 = 128 unvoiced + 72 voiced
+Unvoiced frames as voiced:	3/128 (2.34 %)
+Voiced frames as unvoiced:	10/72 (13.89 %)
+Gross voiced errors (+20.00 %):	0/62 (0.00 %)
+MSE of fine errors:	2.49 %
+
+===>	pitch_db/train/rl026.f0:	90.44 %
+--------------------------
+
+### Compare pitch_db/train/rl028.f0ref and pitch_db/train/rl028.f0
+Num. frames:	334 = 210 unvoiced + 124 voiced
+Unvoiced frames as voiced:	1/210 (0.48 %)
+Voiced frames as unvoiced:	8/124 (6.45 %)
+Gross voiced errors (+20.00 %):	1/116 (0.86 %)
+MSE of fine errors:	2.21 %
+
+===>	pitch_db/train/rl028.f0:	94.77 %
+--------------------------
+
+### Compare pitch_db/train/rl030.f0ref and pitch_db/train/rl030.f0
+Num. frames:	267 = 161 unvoiced + 106 voiced
+Unvoiced frames as voiced:	2/161 (1.24 %)
+Voiced frames as unvoiced:	14/106 (13.21 %)
+Gross voiced errors (+20.00 %):	0/92 (0.00 %)
+MSE of fine errors:	1.47 %
+
+===>	pitch_db/train/rl030.f0:	92.21 %
+--------------------------
+
+### Compare pitch_db/train/rl032.f0ref and pitch_db/train/rl032.f0
+Num. frames:	267 = 196 unvoiced + 71 voiced
+Unvoiced frames as voiced:	8/196 (4.08 %)
+Voiced frames as unvoiced:	7/71 (9.86 %)
+Gross voiced errors (+20.00 %):	2/64 (3.12 %)
+MSE of fine errors:	2.97 %
+
+===>	pitch_db/train/rl032.f0:	89.51 %
+--------------------------
+
+### Compare pitch_db/train/rl034.f0ref and pitch_db/train/rl034.f0
+Num. frames:	267 = 211 unvoiced + 56 voiced
+Unvoiced frames as voiced:	4/211 (1.90 %)
+Voiced frames as unvoiced:	9/56 (16.07 %)
+Gross voiced errors (+20.00 %):	0/47 (0.00 %)
+MSE of fine errors:	3.32 %
+
+===>	pitch_db/train/rl034.f0:	89.23 %
+--------------------------
+
+### Compare pitch_db/train/rl036.f0ref and pitch_db/train/rl036.f0
+Num. frames:	267 = 167 unvoiced + 100 voiced
+Unvoiced frames as voiced:	6/167 (3.59 %)
+Voiced frames as unvoiced:	10/100 (10.00 %)
+Gross voiced errors (+20.00 %):	1/90 (1.11 %)
+MSE of fine errors:	2.22 %
+
+===>	pitch_db/train/rl036.f0:	91.26 %
+--------------------------
+
+### Compare pitch_db/train/rl038.f0ref and pitch_db/train/rl038.f0
+Num. frames:	267 = 211 unvoiced + 56 voiced
+Unvoiced frames as voiced:	2/211 (0.95 %)
+Voiced frames as unvoiced:	11/56 (19.64 %)
+Gross voiced errors (+20.00 %):	0/45 (0.00 %)
+MSE of fine errors:	1.78 %
+
+===>	pitch_db/train/rl038.f0:	90.42 %
+--------------------------
+
+### Compare pitch_db/train/rl040.f0ref and pitch_db/train/rl040.f0
+Num. frames:	267 = 152 unvoiced + 115 voiced
+Unvoiced frames as voiced:	0/152 (0.00 %)
+Voiced frames as unvoiced:	11/115 (9.57 %)
+Gross voiced errors (+20.00 %):	0/104 (0.00 %)
+MSE of fine errors:	2.32 %
+
+===>	pitch_db/train/rl040.f0:	93.51 %
+--------------------------
+
+### Compare pitch_db/train/rl042.f0ref and pitch_db/train/rl042.f0
+Num. frames:	267 = 167 unvoiced + 100 voiced
+Unvoiced frames as voiced:	4/167 (2.40 %)
+Voiced frames as unvoiced:	15/100 (15.00 %)
+Gross voiced errors (+20.00 %):	1/85 (1.18 %)
+MSE of fine errors:	3.11 %
+
+===>	pitch_db/train/rl042.f0:	89.11 %
+--------------------------
+
+### Compare pitch_db/train/rl044.f0ref and pitch_db/train/rl044.f0
+Num. frames:	267 = 131 unvoiced + 136 voiced
+Unvoiced frames as voiced:	1/131 (0.76 %)
+Voiced frames as unvoiced:	17/136 (12.50 %)
+Gross voiced errors (+20.00 %):	1/119 (0.84 %)
+MSE of fine errors:	3.71 %
+
+===>	pitch_db/train/rl044.f0:	89.61 %
+--------------------------
+
+### Compare pitch_db/train/rl046.f0ref and pitch_db/train/rl046.f0
+Num. frames:	267 = 191 unvoiced + 76 voiced
+Unvoiced frames as voiced:	5/191 (2.62 %)
+Voiced frames as unvoiced:	2/76 (2.63 %)
+Gross voiced errors (+20.00 %):	2/74 (2.70 %)
+MSE of fine errors:	1.46 %
+
+===>	pitch_db/train/rl046.f0:	94.93 %
+--------------------------
+
+### Compare pitch_db/train/rl048.f0ref and pitch_db/train/rl048.f0
+Num. frames:	267 = 162 unvoiced + 105 voiced
+Unvoiced frames as voiced:	2/162 (1.23 %)
+Voiced frames as unvoiced:	16/105 (15.24 %)
+Gross voiced errors (+20.00 %):	1/89 (1.12 %)
+MSE of fine errors:	2.59 %
+
+===>	pitch_db/train/rl048.f0:	90.12 %
+--------------------------
+
+### Compare pitch_db/train/rl050.f0ref and pitch_db/train/rl050.f0
+Num. frames:	267 = 143 unvoiced + 124 voiced
+Unvoiced frames as voiced:	1/143 (0.70 %)
+Voiced frames as unvoiced:	4/124 (3.23 %)
+Gross voiced errors (+20.00 %):	0/120 (0.00 %)
+MSE of fine errors:	1.84 %
+
+===>	pitch_db/train/rl050.f0:	96.31 %
+--------------------------
+
+### Compare pitch_db/train/sb002.f0ref and pitch_db/train/sb002.f0
+Num. frames:	200 = 130 unvoiced + 70 voiced
+Unvoiced frames as voiced:	2/130 (1.54 %)
+Voiced frames as unvoiced:	1/70 (1.43 %)
+Gross voiced errors (+20.00 %):	2/69 (2.90 %)
+MSE of fine errors:	3.24 %
+
+===>	pitch_db/train/sb002.f0:	94.63 %
+--------------------------
+
+### Compare pitch_db/train/sb004.f0ref and pitch_db/train/sb004.f0
+Num. frames:	200 = 126 unvoiced + 74 voiced
+Unvoiced frames as voiced:	6/126 (4.76 %)
+Voiced frames as unvoiced:	6/74 (8.11 %)
+Gross voiced errors (+20.00 %):	0/68 (0.00 %)
+MSE of fine errors:	3.37 %
+
+===>	pitch_db/train/sb004.f0:	90.40 %
+--------------------------
+
+### Compare pitch_db/train/sb006.f0ref and pitch_db/train/sb006.f0
+Num. frames:	200 = 121 unvoiced + 79 voiced
+Unvoiced frames as voiced:	4/121 (3.31 %)
+Voiced frames as unvoiced:	6/79 (7.59 %)
+Gross voiced errors (+20.00 %):	0/73 (0.00 %)
+MSE of fine errors:	2.20 %
+
+===>	pitch_db/train/sb006.f0:	92.65 %
+--------------------------
+
+### Compare pitch_db/train/sb008.f0ref and pitch_db/train/sb008.f0
+Num. frames:	200 = 132 unvoiced + 68 voiced
+Unvoiced frames as voiced:	5/132 (3.79 %)
+Voiced frames as unvoiced:	2/68 (2.94 %)
+Gross voiced errors (+20.00 %):	1/66 (1.52 %)
+MSE of fine errors:	1.99 %
+
+===>	pitch_db/train/sb008.f0:	93.94 %
+--------------------------
+
+### Compare pitch_db/train/sb010.f0ref and pitch_db/train/sb010.f0
+Num. frames:	200 = 116 unvoiced + 84 voiced
+Unvoiced frames as voiced:	3/116 (2.59 %)
+Voiced frames as unvoiced:	2/84 (2.38 %)
+Gross voiced errors (+20.00 %):	1/82 (1.22 %)
+MSE of fine errors:	2.91 %
+
+===>	pitch_db/train/sb010.f0:	94.35 %
+--------------------------
+
+### Compare pitch_db/train/sb012.f0ref and pitch_db/train/sb012.f0
+Num. frames:	200 = 143 unvoiced + 57 voiced
+Unvoiced frames as voiced:	7/143 (4.90 %)
+Voiced frames as unvoiced:	3/57 (5.26 %)
+Gross voiced errors (+20.00 %):	0/54 (0.00 %)
+MSE of fine errors:	2.37 %
+
+===>	pitch_db/train/sb012.f0:	91.73 %
+--------------------------
+
+### Compare pitch_db/train/sb014.f0ref and pitch_db/train/sb014.f0
+Num. frames:	200 = 138 unvoiced + 62 voiced
+Unvoiced frames as voiced:	4/138 (2.90 %)
+Voiced frames as unvoiced:	0/62 (0.00 %)
+Gross voiced errors (+20.00 %):	1/62 (1.61 %)
+MSE of fine errors:	2.69 %
+
+===>	pitch_db/train/sb014.f0:	94.78 %
+--------------------------
+
+### Compare pitch_db/train/sb016.f0ref and pitch_db/train/sb016.f0
+Num. frames:	200 = 124 unvoiced + 76 voiced
+Unvoiced frames as voiced:	11/124 (8.87 %)
+Voiced frames as unvoiced:	7/76 (9.21 %)
+Gross voiced errors (+20.00 %):	0/69 (0.00 %)
+MSE of fine errors:	2.83 %
+
+===>	pitch_db/train/sb016.f0:	87.95 %
+--------------------------
+
+### Compare pitch_db/train/sb018.f0ref and pitch_db/train/sb018.f0
+Num. frames:	200 = 142 unvoiced + 58 voiced
+Unvoiced frames as voiced:	3/142 (2.11 %)
+Voiced frames as unvoiced:	2/58 (3.45 %)
+Gross voiced errors (+20.00 %):	1/56 (1.79 %)
+MSE of fine errors:	3.34 %
+
+===>	pitch_db/train/sb018.f0:	93.43 %
+--------------------------
+
+### Compare pitch_db/train/sb020.f0ref and pitch_db/train/sb020.f0
+Num. frames:	200 = 164 unvoiced + 36 voiced
+Unvoiced frames as voiced:	3/164 (1.83 %)
+Voiced frames as unvoiced:	1/36 (2.78 %)
+Gross voiced errors (+20.00 %):	0/35 (0.00 %)
+MSE of fine errors:	3.84 %
+
+===>	pitch_db/train/sb020.f0:	92.95 %
+--------------------------
+
+### Compare pitch_db/train/sb022.f0ref and pitch_db/train/sb022.f0
+Num. frames:	200 = 132 unvoiced + 68 voiced
+Unvoiced frames as voiced:	1/132 (0.76 %)
+Voiced frames as unvoiced:	4/68 (5.88 %)
+Gross voiced errors (+20.00 %):	1/64 (1.56 %)
+MSE of fine errors:	3.07 %
+
+===>	pitch_db/train/sb022.f0:	93.92 %
+--------------------------
+
+### Compare pitch_db/train/sb024.f0ref and pitch_db/train/sb024.f0
+Num. frames:	200 = 141 unvoiced + 59 voiced
+Unvoiced frames as voiced:	4/141 (2.84 %)
+Voiced frames as unvoiced:	4/59 (6.78 %)
+Gross voiced errors (+20.00 %):	1/55 (1.82 %)
+MSE of fine errors:	3.87 %
+
+===>	pitch_db/train/sb024.f0:	91.19 %
+--------------------------
+
+### Compare pitch_db/train/sb026.f0ref and pitch_db/train/sb026.f0
+Num. frames:	267 = 186 unvoiced + 81 voiced
+Unvoiced frames as voiced:	10/186 (5.38 %)
+Voiced frames as unvoiced:	5/81 (6.17 %)
+Gross voiced errors (+20.00 %):	0/76 (0.00 %)
+MSE of fine errors:	2.74 %
+
+===>	pitch_db/train/sb026.f0:	90.87 %
+--------------------------
+
+### Compare pitch_db/train/sb028.f0ref and pitch_db/train/sb028.f0
+Num. frames:	334 = 204 unvoiced + 130 voiced
+Unvoiced frames as voiced:	10/204 (4.90 %)
+Voiced frames as unvoiced:	3/130 (2.31 %)
+Gross voiced errors (+20.00 %):	1/127 (0.79 %)
+MSE of fine errors:	2.55 %
+
+===>	pitch_db/train/sb028.f0:	93.34 %
+--------------------------
+
+### Compare pitch_db/train/sb030.f0ref and pitch_db/train/sb030.f0
+Num. frames:	267 = 154 unvoiced + 113 voiced
+Unvoiced frames as voiced:	7/154 (4.55 %)
+Voiced frames as unvoiced:	9/113 (7.96 %)
+Gross voiced errors (+20.00 %):	7/104 (6.73 %)
+MSE of fine errors:	3.27 %
+
+===>	pitch_db/train/sb030.f0:	89.44 %
+--------------------------
+
+### Compare pitch_db/train/sb032.f0ref and pitch_db/train/sb032.f0
+Num. frames:	334 = 242 unvoiced + 92 voiced
+Unvoiced frames as voiced:	10/242 (4.13 %)
+Voiced frames as unvoiced:	3/92 (3.26 %)
+Gross voiced errors (+20.00 %):	1/89 (1.12 %)
+MSE of fine errors:	3.10 %
+
+===>	pitch_db/train/sb032.f0:	92.07 %
+--------------------------
+
+### Compare pitch_db/train/sb034.f0ref and pitch_db/train/sb034.f0
+Num. frames:	267 = 190 unvoiced + 77 voiced
+Unvoiced frames as voiced:	6/190 (3.16 %)
+Voiced frames as unvoiced:	5/77 (6.49 %)
+Gross voiced errors (+20.00 %):	2/72 (2.78 %)
+MSE of fine errors:	1.99 %
+
+===>	pitch_db/train/sb034.f0:	92.62 %
+--------------------------
+
+### Compare pitch_db/train/sb036.f0ref and pitch_db/train/sb036.f0
+Num. frames:	334 = 198 unvoiced + 136 voiced
+Unvoiced frames as voiced:	6/198 (3.03 %)
+Voiced frames as unvoiced:	5/136 (3.68 %)
+Gross voiced errors (+20.00 %):	3/131 (2.29 %)
+MSE of fine errors:	2.98 %
+
+===>	pitch_db/train/sb036.f0:	93.25 %
+--------------------------
+
+### Compare pitch_db/train/sb038.f0ref and pitch_db/train/sb038.f0
+Num. frames:	267 = 193 unvoiced + 74 voiced
+Unvoiced frames as voiced:	8/193 (4.15 %)
+Voiced frames as unvoiced:	2/74 (2.70 %)
+Gross voiced errors (+20.00 %):	2/72 (2.78 %)
+MSE of fine errors:	2.84 %
+
+===>	pitch_db/train/sb038.f0:	92.24 %
+--------------------------
+
+### Compare pitch_db/train/sb040.f0ref and pitch_db/train/sb040.f0
+Num. frames:	267 = 152 unvoiced + 115 voiced
+Unvoiced frames as voiced:	7/152 (4.61 %)
+Voiced frames as unvoiced:	3/115 (2.61 %)
+Gross voiced errors (+20.00 %):	1/112 (0.89 %)
+MSE of fine errors:	2.58 %
+
+===>	pitch_db/train/sb040.f0:	93.52 %
+--------------------------
+
+### Compare pitch_db/train/sb042.f0ref and pitch_db/train/sb042.f0
+Num. frames:	267 = 152 unvoiced + 115 voiced
+Unvoiced frames as voiced:	5/152 (3.29 %)
+Voiced frames as unvoiced:	4/115 (3.48 %)
+Gross voiced errors (+20.00 %):	0/111 (0.00 %)
+MSE of fine errors:	3.65 %
+
+===>	pitch_db/train/sb042.f0:	93.04 %
+--------------------------
+
+### Compare pitch_db/train/sb044.f0ref and pitch_db/train/sb044.f0
+Num. frames:	334 = 195 unvoiced + 139 voiced
+Unvoiced frames as voiced:	13/195 (6.67 %)
+Voiced frames as unvoiced:	4/139 (2.88 %)
+Gross voiced errors (+20.00 %):	2/135 (1.48 %)
+MSE of fine errors:	3.23 %
+
+===>	pitch_db/train/sb044.f0:	91.44 %
+--------------------------
+
+### Compare pitch_db/train/sb046.f0ref and pitch_db/train/sb046.f0
+Num. frames:	267 = 184 unvoiced + 83 voiced
+Unvoiced frames as voiced:	9/184 (4.89 %)
+Voiced frames as unvoiced:	6/83 (7.23 %)
+Gross voiced errors (+20.00 %):	0/77 (0.00 %)
+MSE of fine errors:	2.87 %
+
+===>	pitch_db/train/sb046.f0:	90.79 %
+--------------------------
+
+### Compare pitch_db/train/sb048.f0ref and pitch_db/train/sb048.f0
+Num. frames:	267 = 152 unvoiced + 115 voiced
+Unvoiced frames as voiced:	5/152 (3.29 %)
+Voiced frames as unvoiced:	3/115 (2.61 %)
+Gross voiced errors (+20.00 %):	1/112 (0.89 %)
+MSE of fine errors:	2.60 %
+
+===>	pitch_db/train/sb048.f0:	94.24 %
+--------------------------
+
+### Compare pitch_db/train/sb050.f0ref and pitch_db/train/sb050.f0
+Num. frames:	267 = 134 unvoiced + 133 voiced
+Unvoiced frames as voiced:	12/134 (8.96 %)
+Voiced frames as unvoiced:	1/133 (0.75 %)
+Gross voiced errors (+20.00 %):	4/132 (3.03 %)
+MSE of fine errors:	1.72 %
+
+===>	pitch_db/train/sb050.f0:	92.75 %
+--------------------------
+
+### Summary
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	225/7045 (3.19 %)
+Voiced frames as unvoiced:	351/4155 (8.45 %)
+Gross voiced errors (+20.00 %):	51/3804 (1.34 %)
+MSE of fine errors:	2.61 %
+
+===>	TOTAL:	91.73 %
+--------------------------
+

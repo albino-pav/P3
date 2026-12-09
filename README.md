@@ -15,17 +15,107 @@ Ejercicios básicos
 
    * Complete el cálculo de la autocorrelación e inserte a continuación el código correspondiente.
 
+    ```cpp
+      void PitchAnalyzer::autocorrelation(const vector<float> &x, vector<float> &r) const {
+        if (x.empty() || r.empty())
+          return;
+        for (unsigned int l = 0; l < r.size(); ++l) {
+          r[l] = 0.0F;
+          for (unsigned int n = l; n < x.size(); n++) {
+            r[l] += x[n] * x[n - l];
+          }
+          r[l] /= x.size();
+        }
+        // To avoid log() and division by zero
+        if (r[0] == 0.0F)
+          r[0] = 1e-10F;
+      }
+    ```
+
+    ```cpp
+  void PitchAnalyzer::set_window(Window win_type) {
+
+    if (frameLen == 0)
+      return;
+    window.resize(frameLen);
+
+    switch (win_type) {
+      case HAMMING:
+        // \DONE Implement the Hamming window
+        if (frameLen == 1) {
+          window[0] = 1.0F;
+          break;
+        }
+        for (unsigned int i = 0; i < frameLen; i++) {
+          window[i] = 0.53836F - 0.46164F * cos(2.0F * M_PI * i / (frameLen - 1));
+        }
+        break;
+      case RECT:
+      default:
+        window.assign(frameLen, 1);
+    }
+  }
+    ```
+
    * Inserte una gŕafica donde, en un *subplot*, se vea con claridad la señal temporal de un segmento de
      unos 30 ms de un fonema sonoro y su periodo de pitch; y, en otro *subplot*, se vea con claridad la
 	 autocorrelación de la señal y la posición del primer máximo secundario.
 
-	 NOTA: es más que probable que tenga que usar Python, Octave/MATLAB u otro programa semejante para
-	 hacerlo. Se valorará la utilización de la biblioteca matplotlib de Python.
+NOTA: es más que probable que tenga que usar Python, Octave/MATLAB u otro programa semejante para hacerlo. Se valorará la utilización de la biblioteca matplotlib de Python.
+
+Usando wavesurfer, hemos accedido al archivo *prueba.wav* y hemos encontrado un fragmento con señal periódica, en t=0,75 s.
+En el archivo de pyhton *grafica_autocorrelacion.py* hemos puesto el código necesario para crear una gráfica que muestre tanto la señal temporal como la autocorrelación de un segmento de 30 ms.
+
+```cpp
+>> python3 grafica_autocorrelacion.py
+Periodo de pitch: 3.40 ms
+Frecuencia fundamental: 294.12 Hz
+```
+
+![Segment sonor de 30 ms i autocorrelació](graficas/autocorrelacion.png)
+
 
    * Determine el mejor candidato para el periodo de pitch localizando el primer máximo secundario de la
-     autocorrelación. Inserte a continuación el código correspondiente.
+     autocorrelación. Inserte a continuación el código correspondiente.  
+
+El primer máximo secundario se encuentra en t = 3.40 ms. Para determinarlo, en *grafica_autocorrelacio.py* hemos añadido:
+```cpp
+# Buscar maximos secundarios
+picos, _ = find_peaks(r)
+
+lag_min = int(fs / 500)
+lag_max = min(int(fs / 50), len(r) - 1)
+
+candidatos = picos[
+    (picos >= lag_min) &
+    (picos <= lag_max) &
+    (r[picos] > 0)
+]
+
+if len(candidatos) == 0:
+    raise ValueError("Selecciona otro segmento sonoro")
+
+lag = candidatos[0]
+
+periodo = lag / fs * 1000
+f0 = fs / lag
+```
 
    * Implemente la regla de decisión sonoro o sordo e inserte el código correspondiente.
+
+```cpp
+bool PitchAnalyzer::unvoiced(
+      float pot,
+      float r1norm,
+      float rmaxnorm) const {
+    if (pot < llindar_pot ||
+        r1norm < llindar_r1norm ||
+        rmaxnorm < llindar_rmaxnorm)
+      return true;
+    else
+      return false;
+  }
+```
 
    * Puede serle útil seguir las instrucciones contenidas en el documento adjunto `código.pdf`.
 
@@ -42,8 +132,11 @@ Ejercicios básicos
 
 		Puede considerar, también, la conveniencia de usar la tasa de cruces por cero.
 
-	    Recuerde configurar los paneles de datos para que el desplazamiento de ventana sea el adecuado, que
-		en esta práctica es de 15 ms.
+	    Recuerde configurar los paneles de datos para que el desplazamiento de ventana sea el adecuado, que en esta práctica es de 15 ms.
+
+        En los tramos sonoros la potencia ($10\log_{10}(r[0])$) se mantiene por encima del ruido de fondo. Enn silencios o consonantes sordas, la potencia cae porque la periodicidad cae por debajo del umbral, mientras que la ZCR aumenta en sonidos fricativos sordos.
+
+        ![Segment sonor de 30 ms i autocorrelació](graficas/grafica_completa_sonoritat.png)
 
       - Use el estimador de pitch implementado en el programa `wavesurfer` en una señal de prueba y compare
 	    su resultado con el obtenido por la mejor versión de su propio sistema. Inserte una gráfica
@@ -54,10 +147,27 @@ Ejercicios básicos
      
 		Aunque puede usar el propio Wavesurfer para obtener la representación, se valorará
 	 	el uso de alternativas de mayor calidad (particularmente Python).
+
+        ![Segment sonor de 30 ms i autocorrelació](graficas/grafica_comparativa_pitch.png)
   
   * Optimice los parámetros de su sistema de estimación de pitch e inserte una tabla con las tasas de error
     y el *score* TOTAL proporcionados por `pitch_evaluate` en la evaluación de la base de datos 
 	`pitch_db/train`..
+
+
+    ### Summary
+    Num. frames:    11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:      225/7045 (3.19 %)
+Voiced frames as unvoiced:      351/4155 (8.45 %)
+Gross voiced errors (+20.00 %): 51/3804 (1.34 %)
+MSE of fine errors:     2.61 %
+===>    TOTAL:  91.73 %
+
+| Unvoiced as voiced | Voiced as unvoiced | Gross errors (+20%) | MSE errors fins | **TOTAL SCORE** |
+  | :---: | :---: | :---: | :---: | :---: |
+  | 3.19 % | 8.45 % | 1.34 % | 2.61 % | **91.73%** |
+
+
 
 Ejercicios de ampliación
 ------------------------
