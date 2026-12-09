@@ -107,15 +107,17 @@ namespace upc {
     /// \DONE Implement a rule to decide whether
     /// the sound is voiced or not.
 
-    if (pot < llindar_pot ||
-        r1norm < llindar_r1norm ||
-        rmaxnorm < llindar_rmaxnorm)
-
+    if (pot < llindar_pot || rmaxnorm < 0.25F)
       return true;
 
-    else
-
+    // Sonoro si hay periodicidad muy clara o se supera el umbral
+    if (rmaxnorm >= llindar_rmaxnorm + 0.15F)
       return false;
+
+    if (r1norm >= llindar_r1norm && rmaxnorm >= llindar_rmaxnorm)
+      return false;
+
+    return true;
   }
 
 

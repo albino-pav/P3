@@ -132,10 +132,11 @@ bool PitchAnalyzer::unvoiced(
 
 		Puede considerar, también, la conveniencia de usar la tasa de cruces por cero.
 
-	    Recuerde configurar los paneles de datos para que el desplazamiento de ventana sea el adecuado, que
-		en esta práctica es de 15 ms.
+	    Recuerde configurar los paneles de datos para que el desplazamiento de ventana sea el adecuado, que en esta práctica es de 15 ms.
 
-    ![Segment sonor de 30 ms i autocorrelació](graficas/grafica_completa_sonoritat.png)
+        En los tramos sonoros la potencia ($10\log_{10}(r[0])$) se mantiene por encima del ruido de fondo. Enn silencios o consonantes sordas, la potencia cae porque la periodicidad cae por debajo del umbral, mientras que la ZCR aumenta en sonidos fricativos sordos.
+
+        ![Segment sonor de 30 ms i autocorrelació](graficas/grafica_completa_sonoritat.png)
 
       - Use el estimador de pitch implementado en el programa `wavesurfer` en una señal de prueba y compare
 	    su resultado con el obtenido por la mejor versión de su propio sistema. Inserte una gráfica
@@ -147,20 +148,26 @@ bool PitchAnalyzer::unvoiced(
 		Aunque puede usar el propio Wavesurfer para obtener la representación, se valorará
 	 	el uso de alternativas de mayor calidad (particularmente Python).
 
-    ![Segment sonor de 30 ms i autocorrelació](graficas/grafica_comparativa_pitch.png)
+        ![Segment sonor de 30 ms i autocorrelació](graficas/grafica_comparativa_pitch.png)
   
   * Optimice los parámetros de su sistema de estimación de pitch e inserte una tabla con las tasas de error
     y el *score* TOTAL proporcionados por `pitch_evaluate` en la evaluación de la base de datos 
 	`pitch_db/train`..
 
-   | Configuració | Unvoiced as voiced | Voiced as unvoiced | Gross errors (+20%) | MSE errors fins | **TOTAL SCORE** |
-  | :--- | :---: | :---: | :---: | :---: | :---: |
-  | Base + ZCR (`autocorr`, `--zcr 0.20`) | 4.40 % | 9.94 % | 2.24 % | 2.08 % | **90.68 %** |
-  | `autocorr` + `--lpf 3` / `5` / `7` / `9` | 5.58 / 6.02 / 5.92 / 5.83 % | 7.68 / 6.74 / 6.50 / 6.23 % | 2.48 / 2.58 / 2.70 / 2.62 % | 2.15 / 2.20 / 2.20 / 2.22 % | 90.73 / 90.76 / 90.89 / **91.05 %** |
-  | `autocorr` + `--median 3` / `5` / `7` | 4.12 / 3.92 / 4.33 % | 9.15 / 9.58 / 10.59 % | 1.85 / 1.60 / 1.45 % | 2.60 / 2.96 / 3.59 % | **90.77** / 90.43 / 89.21 % |
-  | `autocorr` + `--lpf 9 --clip 0.3` (normalitzat) | 4.32 % | 8.33 % | 0.92 % | 2.36 % | **91.37 %** |
-  | `cepstrum` (`-m cepstrum`) | 2.56 % | 15.28 % | 0.97 % | 2.42 % | **89.58 %** |
-  | **Final (`-m amdf -p -50 -1 0.25 -M 0.33 -z 0.12 --clip 0.3 --lpf 9 --median 3`)** | **231/7045 (3.28 %)** | **300/4155 (7.22 %)** | **81/3855 (2.10 %)** | **2.82 %** | **91.83 %** |
+
+    ### Summary
+    Num. frames:    11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:      225/7045 (3.19 %)
+Voiced frames as unvoiced:      351/4155 (8.45 %)
+Gross voiced errors (+20.00 %): 51/3804 (1.34 %)
+MSE of fine errors:     2.61 %
+===>    TOTAL:  91.73 %
+
+| Unvoiced as voiced | Voiced as unvoiced | Gross errors (+20%) | MSE errors fins | **TOTAL SCORE** |
+  | :---: | :---: | :---: | :---: | :---: |
+  | 3.19 % | 8.45 % | 1.34 % | 2.61 % | **91.73%** |
+
+
 
 Ejercicios de ampliación
 ------------------------
