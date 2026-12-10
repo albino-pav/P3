@@ -12,6 +12,7 @@ Ejercicios básicos
 
    * Complete el cálculo de la autocorrelación e inserte a continuación el código correspondiente.
 
+
     > Para calcular la autocorrelación de cada trama $x[n]$ de longitud $N$, se ha implementado el siguiente bucle en el método `PitchAnalyzer::autocorrelation` (`src/get_pitch/pitch_analyzer.cpp`):
     >
     > ```cpp
@@ -28,7 +29,7 @@ Ejercicios básicos
     > }
     > ```
     >
-    > Se utiliza la expresión $r[l]=\sum_{n=0}^{N-1-l} x[n]\cdot x[n+l]$ porque preserva el decaimiento natural de los picos a retardos grandes (sin dividir cada retardo por el número de muestras solapadas), lo que evita falsos máximos secundarios en los extremos de la ventana. Además, se incluye la protección `if (r[0] == 0.0F) r[0] = 1e-10;` para evitar divisiones por cero al normalizar (`r[l]/r[0]`) o indeterminaciones al calcular la potencia logarítmica en tramas de silencio absoluto. 
+    > Se utiliza la expresión $r[l]=\sum_{n=0}^{N-1-l} x[n]\cdot x[n+l]$ porque preserva el decaimiento natural de los picos a retardos grandes (sin dividir cada retardo por el número de muestras solapadas), lo que evita falsos máximos secundarios en los extremos de la ventana. Además, se incluye la protección if (r[0] == 0.0F) r[0] = 1e-10; para evitar divisiones por cero al normalizar (r[l]/r[0]) o indeterminaciones al calcular la potencia logarítmica en tramas de silencio absoluto. 
   
    * Inserte una gŕafica donde, en un *subplot*, se vea con claridad la señal temporal de un segmento de
      unos 30 ms de un fonema sonoro y su periodo de pitch; y, en otro *subplot*, se vea con claridad la
@@ -37,15 +38,17 @@ Ejercicios básicos
 	 NOTA: es más que probable que tenga que usar Python, Octave/MATLAB u otro programa semejante para
 	 hacerlo. Se valorará la utilización de la biblioteca matplotlib de Python.
 
-    > En la siguiente gráfica, generada en Python mediante `matplotlib`, se analiza un segmento de 30 ms extraído de un fonema sonoro del fichero `rl012.wav` ($f_s = 20\text{ kHz}$):
+    > En la siguiente gráfica, generada en Python mediante matplotlib, se analiza un segmento de 30 ms extraído de un fonema sonoro del fichero `rl012.wav` ($f_s = 20\text{ kHz}$):
     > * **Subplot superior (dominio temporal):** Se observa claramente la estructura periódica propia de la vibración de las cuerdas vocales, con un periodo fundamental $T_0 = 7.20\text{ ms}$ ($f_0 \approx 138.9\text{ Hz}$).
     > * **Subplot inferior (autocorrelación normalizada):** Se representa $r[l]/r[0]$ en función del retardo, destacando el máximo secundario en el retardo $\text{lag} = 144\text{ muestras}$ ($7.20\text{ ms}$), coincidente con el periodo de pitch de la señal.
+    >
     >
     > ![Señal temporal y autocorrelación de un segmento sonoro](img/grafica_pitch_30ms.png)
 
    * Determine el mejor candidato para el periodo de pitch localizando el primer máximo secundario de la autocorrelación. Inserte a continuación el código correspondiente.
 
-    > En el método `PitchAnalyzer::compute_pitch` (`src/get_pitch/pitch_analyzer.cpp`), se ha implementado mediante `std::max_element` la búsqueda del máximo secundario dentro del intervalo de frecuencias permitido (50–350 Hz, acotado por `[npitch_min, npitch_max]`):
+
+    > En el método PitchAnalyzer::compute_pitch (src/get_pitch/pitch_analyzer.cpp), se ha implementado mediante std::max_element la búsqueda del máximo secundario dentro del intervalo de frecuencias permitido (50–350 Hz, acotado por [npitch_min, npitch_max]):
     >
     > ```cpp
     > iRMax = max_element(iR + npitch_min, iR + npitch_max);
@@ -68,11 +71,11 @@ Ejercicios básicos
     > return (float) samplingFreq / exact_lag;
     > ```
     >
-    > Dado que la autocorrelación alcanza siempre su máximo absoluto en el origen ($l = 0$), acotamos la búsqueda al intervalo `[npitch_min, npitch_max]` correspondiente al rango $50\text{--}350\text{ Hz}$. Asimismo, al trabajar con tiempo discreto, un error de $\pm 1$ muestra en voces agudas introduce desviaciones significativas en frecuencia; mediante la interpolación parabólica con $r[\text{lag}-1]$, $r[\text{lag}]$ y $r[\text{lag}+1]$ se estima la posición continua del pico y se reduce directamente el error fino (`MSE of fine errors`).
+    > Dado que la autocorrelación alcanza siempre su máximo absoluto en el origen ($l = 0$), acotamos la búsqueda al intervalo [npitch_min, npitch_max] correspondiente al rango $50\text{--}350\text{ Hz}$. Asimismo, al trabajar con tiempo discreto, un error de $\pm 1$ muestra en voces agudas introduce desviaciones significativas en frecuencia; mediante la interpolación parabólica con $r[\text{lag}-1]$, $r[\text{lag}]$ y $r[\text{lag}+1]$ se estima la posición continua del pico y se reduce directamente el error fino (MSE of fine errors).
 
   * Implemente la regla de decisión sonoro o sordo e inserte el código correspondiente.
 
-    > En el método `PitchAnalyzer::unvoiced` (`src/get_pitch/pitch_analyzer.cpp`), se ha implementado una regla combinada que evalúa conjuntamente la potencia de la trama (`pot`), la autocorrelación normalizada a retardo 1 (`r1norm`) y el máximo secundario normalizado (`rmaxnorm`):
+    > En el método PitchAnalyzer::unvoiced (src/get_pitch/pitch_analyzer.cpp), se ha implementado una regla combinada que evalúa conjuntamente la potencia de la trama (pot), la autocorrelación normalizada a retardo 1 (r1norm) y el máximo secundario normalizado (rmaxnorn):
     >
       > ```cpp
       > bool PitchAnalyzer::unvoiced(float pot, float r1norm, float rmaxnorm) const {
@@ -92,7 +95,7 @@ Ejercicios básicos
       > }
       > ```
       >
-      > Con un único umbral sobre `rmaxnorm` (que alcanzaba un 84.09 % global), los silencios con ruido espurio generaban falsos positivos y las transiciones vocales débiles se perdían. Con esta regla de tres pasos descartamos directamente cualquier trama con potencia inferior a $-19\text{ dB}$, aceptamos las tramas claramente periódicas (`rmaxnorm > 0.46`) y rescatamos las tramas sonoras de transición que, aun estando ligeramente por debajo del umbral principal, mantienen una energía elevada ($>-24\text{ dB}$) y una fuerte correlación entre muestras consecutivas (`r1norm > 0.88`).
+      > Con un único umbral sobre rmaxnorm (que alcanzaba un 84.09 % global), los silencios con ruido espurio generaban falsos positivos y las transiciones vocales débiles se perdían. Con esta regla de tres pasos descartamos directamente cualquier trama con potencia inferior a $-19\text{ dB}$, aceptamos las tramas claramente periódicas (rmaxnorm > 0.46) y rescatamos las tramas sonoras de transición que, aun estando ligeramente por debajo del umbral principal, mantienen una energía elevada ($>-24\text{ dB}$) y una fuerte correlación entre muestras consecutivas (r1norm > 0.88).
 
   * Puede serle útil seguir las instrucciones contenidas en el documento adjunto `código.pdf`.
 
@@ -112,8 +115,8 @@ Ejercicios básicos
 	    Recuerde configurar los paneles de datos para que el desplazamiento de ventana sea el adecuado, que en esta práctica es de 15 ms.
 
       > Al visualizar en `wavesurfer` (con desplazamiento de ventana ajustado a 15 ms) las distintas características acústicas junto al contorno de pitch de referencia, se observa claramente cómo se comportan en cada tipo de segmento:
-      > * **Tramos sonoros (vocales y consonantes sonoras):** La potencia (`pot`) se mantiene alta, `r1norm` toma valores elevados (cercanos a $0.85\text{--}0.98$, reflejando el predominio de baja frecuencia) y `rmaxnorm` presenta picos estables por encima de $0.45\text{--}0.50$.
-      > * **Tramos sordos (fricativas como /s/, /f/) y silencios:** En los silencios `pot` cae por debajo de $-35\text{ dB}$. En las fricativas sordas la potencia puede ser moderada, pero tanto `r1norm` como `rmaxnorm` caen bruscamente por la ausencia de periodicidad (y la tasa de cruces por cero es muy alta, aunque combinar `pot`, `r1norm` y `rmaxnorm` resulta suficiente para discriminarlas sin necesidad de añadir ZCR).
+      > * **Tramos sonoros (vocales y consonantes sonoras):** La potencia (pot) se mantiene alta, r1norm toma valores elevados (cercanos a $0.85\text{--}0.98$, reflejando el predominio de baja frecuencia) y rmaxnorm presenta picos estables por encima de $0.45\text{--}0.50$.
+      > * **Tramos sordos (fricativas como /s/, /f/) y silencios:** En los silencios pot cae por debajo de $-35\text{ dB}$. En las fricativas sordas la potencia puede ser moderada, pero tanto r1norm como rmaxnorm caen bruscamente por la ausencia de periodicidad (y la tasa de cruces por cero es muy alta, aunque combinar pot, r1norm y rmaxnorm resulta suficiente para discriminarlas sin necesidad de añadir ZCR).
       >
       > ![Análisis en WaveSurfer de potencia, r1norm y rmaxnorm](img/wavesurfer_features.png)
 
@@ -127,7 +130,7 @@ Ejercicios básicos
 		Aunque puede usar el propio Wavesurfer para obtener la representación, se valorará
 	 	el uso de alternativas de mayor calidad (particularmente Python).
 
-      > En la siguiente gráfica se compara el contorno de pitch estimado por la versión final de nuestro programa `get_pitch` (`--rmaxnorm 0.46`, rango $50\text{--}350\text{ Hz}$, normalización RMS y corrección de octava sin filtro de mediana) frente al contorno extraído por el estimador de `wavesurfer` (configurado igualmente con desplazamiento de trama de 15 ms) y la referencia *ground truth* (`.f0ref`):
+      > En la siguiente gráfica se compara el contorno de pitch estimado por la versión final de nuestro programa get_pitch (`--rmaxnorm 0.46`, rango $50\text{--}350\text{ Hz}$, normalización RMS y corrección de octava sin filtro de mediana) frente al contorno extraído por el estimador de `wavesurfer` (configurado igualmente con desplazamiento de trama de 15 ms) y la referencia *ground truth* (`.f0ref`):
       >
       > ![Comparación entre el estimador de WaveSurfer y get_pitch](img/comparacion_wavesurfer.png)
   
@@ -155,7 +158,7 @@ Ejercicios de ampliación
   una parte importante de la evaluación recaerá en el resultado obtenido en la estimación de pitch en la
   base de datos.
 
-    > Se ha modificado la cadena `USAGE` y la lectura de argumentos en `src/get_pitch/get_pitch.cpp` para incorporar la opción `-m, --rmaxnorm FLOAT` con valor por defecto `0.46`:
+    > Se ha modificado la cadena `USAGE` y la lectura de argumentos en src/get_pitch/get_pitch.cpp para incorporar la opción `-m, --rmaxnorm FLOAT` con valor por defecto 0.46:
       >
       > ```cpp
       > Options:
@@ -191,10 +194,10 @@ Ejercicios de ampliación
 
   > ### 1. Técnicas incorporadas en el estimador final
     >
-    > Además de la **interpolación parabólica**, el ajuste del **rango de búsqueda a $50\text{--}350\text{ Hz}$** (que evita candidatos subarmónicos en voces graves) y la **regla combinada sonoro/sordo** (`pot < -19 dB`, `rmaxnorm > 0.46` y rescate con `r1norm > 0.88`), se han incorporado mejoras específicas en el preprocesado y el postprocesado de `src/get_pitch/get_pitch.cpp`:
+    > Además de la **interpolación parabólica**, el ajuste del **rango de búsqueda a $50\text{--}350\text{ Hz}$** (que evita candidatos subarmónicos en voces graves) y la **regla combinada sonoro/sordo** (pot < -19 dB, rmaxnorm > 0.46 y rescate con r1norm > 0.88), se han incorporado mejoras específicas en el preprocesado y el postprocesado de src/get_pitch/get_pitch.cpp:
     >
     > #### A. Preprocesado: Eliminación de componente continua (DC) y normalización RMS global
-    > Antes de segmentar la señal en tramas, se sustrae el valor medio (DC) y se normaliza el nivel RMS global del fichero a `0.027` ($\approx -31.4\text{ dBFS}$). De este modo, el umbral energético por trama (`pot < -19 dB`) es invariante frente a variaciones de ganancia o volumen de grabación, evitando amplificar silencios puros (`rms <= 0.0001`) y acotando la ganancia máxima a `20.0`:
+    > Antes de segmentar la señal en tramas, se sustrae el valor medio (DC) y se normaliza el nivel RMS global del fichero a 0.027 ($\approx -31.4\text{ dBFS}$). De este modo, el umbral energético por trama (pot < -19 dB) es invariante frente a variaciones de ganancia o volumen de grabación, evitando amplificar silencios puros (rms <= 0.0001) y acotando la ganancia máxima a 20.0:
     >
     > ```cpp
     > float mean = 0.0F;
@@ -223,7 +226,7 @@ Ejercicios de ampliación
     > 1. **Limpieza de transiciones espurias de 1 trama:** Se suprimen tramas sonoras aisladas rodeadas de silencio y se interpolan linealmente los micro-cortes sordos de una sola trama entre dos tramas sonoras continuas.
     > 2. **Corrección local de saltos de octava:** Si una trama sonora presenta una frecuencia aproximadamente doble ($>1.75\times$) o mitad ($<0.58\times$) respecto a sus tramas vecinas estables, se corrige multiplicando o dividiendo por $2$.
     >
-    > Tras realizar ensayos comparativos, se optó por **no aplicar un filtro de mediana final** (de 3 o 5 tramas), ya que suavizaba variaciones rápidas reales de entonación e incrementaba el error fino (`MSE of fine errors` pasaba de `2.47 %` a `2.62 %`).
+    > Tras realizar ensayos comparativos, se optó por **no aplicar un filtro de mediana final** (de 3 o 5 tramas), ya que suavizaba variaciones rápidas reales de entonación e incrementaba el error fino (MSE of fine errors pasaba de `2.47 %` a `2.62 %`).
     >
     > ---
     >
@@ -263,7 +266,7 @@ Ejercicios de ampliación
   por implementar el filtro de mediana, se valorará el análisis de los resultados obtenidos en función de
   la longitud del filtro.
    
-   
+
 Evaluación *ciega* del estimador
 -------------------------------
 
