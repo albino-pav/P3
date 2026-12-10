@@ -119,7 +119,7 @@ Ejercicios básicos
 
         ![Estimació de pitch i criteris de sonoritat](img/grafica_completa_sonoritat.png)
 
-        Observem que en silencis la potència cau per sota de $-60\text{ dB}$ (descartada amb `pot < -50 dB`), en segments sonors `rmaxnorm` supera àmpliament el llindar de $0.33$, i en fricatives sordes la `ZCR` fa pics per sobre de $0.25$–$0.50$ que queden filtrats pel llindar `zcr > 0.12`.
+        Observem que en silencis la potència cau per sota de $-60\text{ dB}$ (descartada amb `pot < -50 dB`), en segments sonors `rmaxnorm` supera àmpliament el llindar de $0.33$, i en fricatives sordes la `ZCR` fa pics per sobre de $0.25\text{–}0.50$ que queden filtrats pel llindar `zcr > 0.12`.
 
       - Use el estimador de pitch implementado en el programa `wavesurfer` en una señal de prueba y compare
 	    su resultado con el obtenido por la mejor versión de su propio sistema. Inserte una gráfica
