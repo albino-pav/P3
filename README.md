@@ -29,7 +29,7 @@ Ejercicios básicos
     > }
     > ```
     >
-    > Se utiliza la expresión $r[l]=\sum_{n=0}^{N-1-l} x[n]\cdot x[n+l]$ porque preserva el decaimiento natural de los picos a retardos grandes (sin dividir cada retardo por el número de muestras solapadas), lo que evita falsos máximos secundarios en los extremos de la ventana. Además, se incluye la protección if (r[0] == 0.0F) r[0] = 1e-10; para evitar divisiones por cero al normalizar (r[l]/r[0]) o indeterminaciones al calcular la potencia logarítmica en tramas de silencio absoluto. 
+    > Se utiliza la expresión $r[l] = \sum_{n=0}^{N-1-l} x[n]\cdot x[n+l]$, sin dividir por el número de parejas de muestras solapadas. Por tanto, corresponde a una estimación sesgada de la autocorrelación en la que el número de productos disminuye a medida que aumenta el retardo, lo que preserva el decaimiento natural de la amplitud de los picos y evita falsos máximos secundarios en los extremos de la ventana. Además, se incluye la protección if (r[0] == 0.0F) r[0] = 1e-10; para evitar divisiones por cero al normalizar (r[l]/r[0]) o indeterminaciones al calcular la potencia logarítmica en tramas de silencio absoluto. 
   
    * Inserte una gŕafica donde, en un *subplot*, se vea con claridad la señal temporal de un segmento de
      unos 30 ms de un fonema sonoro y su periodo de pitch; y, en otro *subplot*, se vea con claridad la
