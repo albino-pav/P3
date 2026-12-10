@@ -77,25 +77,25 @@ Ejercicios básicos
 
     > En el método PitchAnalyzer::unvoiced (src/get_pitch/pitch_analyzer.cpp), se ha implementado una regla combinada que evalúa conjuntamente la potencia de la trama (pot), la autocorrelación normalizada a retardo 1 (r1norm) y el máximo secundario normalizado (rmaxnorn):
     >
-      > ```cpp
-      > bool PitchAnalyzer::unvoiced(float pot, float r1norm, float rmaxnorm) const {
-      >   // 1. Silencio o ruido de fondo de baja potencia (tras normalización RMS)
-      >   if (pot < -19.0F)
-      >     return true;
-      >
-      >   // 2. Pico de autocorrelación claramente periódico
-      >   if (rmaxnorm > this->rmaxnorm_threshold)
-      >     return false;
-      >
-      >   // 3. Recuperación de tramas sonoras de voz grave con alta correlación y energía significativa
-      >   if (rmaxnorm > (this->rmaxnorm_threshold - 0.08F) && r1norm > 0.88F && pot > -24.0F)
-      >     return false;
-      >
-      >   return true;
-      > }
-      > ```
-      >
-      > Con un único umbral sobre rmaxnorm (que alcanzaba un 84.09 % global), los silencios con ruido espurio generaban falsos positivos y las transiciones vocales débiles se perdían. Con esta regla de tres pasos descartamos directamente cualquier trama con potencia inferior a $-19\text{ dB}$, aceptamos las tramas claramente periódicas (rmaxnorm > 0.46) y rescatamos las tramas sonoras de transición que, aun estando ligeramente por debajo del umbral principal, mantienen una energía elevada ($>-24\text{ dB}$) y una fuerte correlación entre muestras consecutivas (r1norm > 0.88).
+    > ```cpp
+    > bool PitchAnalyzer::unvoiced(float pot, float r1norm, float rmaxnorm) const {
+    >   // 1. Silencio o ruido de fondo de baja potencia (tras normalización RMS)
+    >   if (pot < -19.0F)
+    >     return true;
+    >
+    >   // 2. Pico de autocorrelación claramente periódico
+    >   if (rmaxnorm > this->rmaxnorm_threshold)
+    >     return false;
+    >
+    >   // 3. Recuperación de tramas sonoras de voz grave con alta correlación y energía significativa
+    >   if (rmaxnorm > (this->rmaxnorm_threshold - 0.08F) && r1norm > 0.88F && pot > -24.0F)
+    >     return false;
+    >
+    >   return true;
+    > }
+    > ```
+    >
+    > Con un único umbral sobre rmaxnorm (que alcanzaba un 84.09 % global), los silencios con ruido espurio generaban falsos positivos y las transiciones vocales débiles se perdían. Con esta regla de tres pasos descartamos directamente cualquier trama con potencia inferior a $-19\text{ dB}$, aceptamos las tramas claramente periódicas (rmaxnorm > 0.46) y rescatamos las tramas sonoras de transición que, aun estando ligeramente por debajo del umbral principal, mantienen una energía elevada ($>-24\text{ dB}$) y una fuerte correlación entre muestras consecutivas (r1norm > 0.88).
 
   * Puede serle útil seguir las instrucciones contenidas en el documento adjunto `código.pdf`.
 
@@ -114,11 +114,11 @@ Ejercicios básicos
 
 	    Recuerde configurar los paneles de datos para que el desplazamiento de ventana sea el adecuado, que en esta práctica es de 15 ms.
 
-      > Al visualizar en `wavesurfer` (con desplazamiento de ventana ajustado a 15 ms) las distintas características acústicas junto al contorno de pitch de referencia, se observa claramente cómo se comportan en cada tipo de segmento:
-      > * **Tramos sonoros (vocales y consonantes sonoras):** La potencia (pot) se mantiene alta, r1norm toma valores elevados (cercanos a $0.85\text{--}0.98$, reflejando el predominio de baja frecuencia) y rmaxnorm presenta picos estables por encima de $0.45\text{--}0.50$.
-      > * **Tramos sordos (fricativas como /s/, /f/) y silencios:** En los silencios pot cae por debajo de $-35\text{ dB}$. En las fricativas sordas la potencia puede ser moderada, pero tanto r1norm como rmaxnorm caen bruscamente por la ausencia de periodicidad (y la tasa de cruces por cero es muy alta, aunque combinar pot, r1norm y rmaxnorm resulta suficiente para discriminarlas sin necesidad de añadir ZCR).
-      >
-      > ![Análisis en WaveSurfer de potencia, r1norm y rmaxnorm](img/wavesurfer_features.png)
+    > Al visualizar en `wavesurfer` (con desplazamiento de ventana ajustado a 15 ms) las distintas características acústicas junto al contorno de pitch de referencia, se observa claramente cómo se comportan en cada tipo de segmento:
+    > * **Tramos sonoros (vocales y consonantes sonoras):** La potencia (pot) se mantiene alta, r1norm toma valores elevados (cercanos a $0.85\text{--}0.98$, reflejando el predominio de baja frecuencia) y rmaxnorm presenta picos estables por encima de $0.45\text{--}0.50$.
+    > * **Tramos sordos (fricativas como /s/, /f/) y silencios:** En los silencios pot cae por debajo de $-35\text{ dB}$. En las fricativas sordas la potencia puede ser moderada, pero tanto r1norm como rmaxnorm caen bruscamente por la ausencia de periodicidad (y la tasa de cruces por cero es muy alta, aunque combinar pot, r1norm y rmaxnorm resulta suficiente para discriminarlas sin necesidad de añadir ZCR).
+    >
+    > ![Análisis en WaveSurfer de potencia, r1norm y rmaxnorm](img/wavesurfer_features.png)
 
       - Use el estimador de pitch implementado en el programa `wavesurfer` en una señal de prueba y compare
 	    su resultado con el obtenido por la mejor versión de su propio sistema. Inserte una gráfica
@@ -130,10 +130,13 @@ Ejercicios básicos
 		Aunque puede usar el propio Wavesurfer para obtener la representación, se valorará
 	 	el uso de alternativas de mayor calidad (particularmente Python).
 
-      > En la siguiente gráfica se compara el contorno de pitch estimado por la versión final de nuestro programa get_pitch (`--rmaxnorm 0.46`, rango $50\text{--}350\text{ Hz}$, normalización RMS y corrección de octava sin filtro de mediana) frente al contorno extraído por el estimador de `wavesurfer` (configurado igualmente con desplazamiento de trama de 15 ms) y la referencia *ground truth* (`.f0ref`):
-      >
-      > ![Comparación entre el estimador de WaveSurfer y get_pitch](img/comparacion_wavesurfer.png)
+    > En la siguiente gráfica se compara el contorno de pitch estimado por la versión final de nuestro programa get_pitch (`--rmaxnorm 0.46`, rango $50\text{--}350\text{ Hz}$, normalización RMS y corrección de octava sin filtro de mediana) frente al contorno extraído por el estimador de `wavesurfer` (configurado igualmente con desplazamiento de trama de 15 ms) y la referencia *ground truth* (`.f0ref`):
+    >
+    > ![Comparación entre el estimador de WaveSurfer y get_pitch](img/comparacion_wavesurfer.png)
+    >
+    > Se observa una gran precisión respecto a .f0ref en casi todos los segmentos sonoros, salvo un salto de octava puntual al final del tercer tramo ($t \approx 0.77\text{ s}$, ~240 Hz frente a 120 Hz), un error grueso poco frecuente (1.26 % global) al prescindir del filtro de mediana final.
   
+
   * Optimice los parámetros de su sistema de estimación de pitch e inserte una tabla con las tasas de error
     y el *score* TOTAL proporcionados por `pitch_evaluate` en la evaluación de la base de datos 
 	`pitch_db/train`..
@@ -158,26 +161,26 @@ Ejercicios de ampliación
   una parte importante de la evaluación recaerá en el resultado obtenido en la estimación de pitch en la
   base de datos.
 
-    > Se ha modificado la cadena `USAGE` y la lectura de argumentos en src/get_pitch/get_pitch.cpp para incorporar la opción `-m, --rmaxnorm FLOAT` con valor por defecto 0.46:
-      >
-      > ```cpp
-      > Options:
-      >     -m, --rmaxnorm FLOAT   Llindar per a decisió/sord [default: 0.46]
-      >     -h, --help  Show this screen
-      >     --version   Show the version of the project
-      > ```
-      >
-      > ```cpp
-      > float rmaxnorm_threshold = stof(args["--rmaxnorm"].asString());
-      > PitchAnalyzer analyzer(n_len, rate, PitchAnalyzer::RECT, 50, 350, rmaxnorm_threshold);
-      > ```
+    > Se ha modificado la cadena `USAGE` y la lectura de argumentos en `src/get_pitch/get_pitch.cpp` para incorporar la opción `-m, --rmaxnorm FLOAT` con valor por defecto `0.46`:
+    >
+    > ```cpp
+    > Options:
+    >     -m, --rmaxnorm FLOAT   Llindar per a decisió/sord [default: 0.46]
+    >     -h, --help  Show this screen
+    >     --version   Show the version of the project
+    > ```
+    >
+    > ```cpp
+    > float rmaxnorm_threshold = stof(args["--rmaxnorm"].asString());
+    > PitchAnalyzer analyzer(n_len, rate, PitchAnalyzer::RECT, 50, 350, rmaxnorm_threshold);
+    > ```
 
     * Inserte un *pantallazo* en el que se vea el mensaje de ayuda del programa y un ejemplo de utilización
       con los argumentos añadidos.
 
-      > En la siguiente captura se muestra la salida de `get_pitch --help` junto con una ejecución de ejemplo especificando el umbral mediante `-m` / `--rmaxnorm`:
-      >
-      > ![Ayuda y ejemplo de ejecución de get_pitch con docopt](img/pantallazo_docopt.png)
+    > En la siguiente captura se muestra la salida de `get_pitch --help` junto con una ejecución de ejemplo especificando el umbral mediante `-m` / `--rmaxnorm`:
+    >
+    > ![Ayuda y ejemplo de ejecución de get_pitch con docopt](img/pantallazo_docopt.png)
 
 - Implemente las técnicas que considere oportunas para optimizar las prestaciones del sistema de estimación
   de pitch.
@@ -192,7 +195,7 @@ Ejercicios de ampliación
     gobiernan la decisión sonoro/sordo.
   * Cualquier otra técnica que se le pueda ocurrir o encuentre en la literatura.
 
-  > ### 1. Técnicas incorporadas en el estimador final
+    > ### 1. Técnicas incorporadas en el estimador final
     >
     > Además de la **interpolación parabólica**, el ajuste del **rango de búsqueda a $50\text{--}350\text{ Hz}$** (que evita candidatos subarmónicos en voces graves) y la **regla combinada sonoro/sordo** (pot < -19 dB, rmaxnorm > 0.46 y rescate con r1norm > 0.88), se han incorporado mejoras específicas en el preprocesado y el postprocesado de src/get_pitch/get_pitch.cpp:
     >
