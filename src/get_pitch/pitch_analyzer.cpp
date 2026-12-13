@@ -12,6 +12,17 @@ namespace upc {
 
     for (unsigned int l = 0; l < r.size(); ++l) {
   		/// \TODO Compute the autocorrelation r[l]
+      ///Autocorrelació calculada amb aquest algoritme
+      /// - Inicialitzem autocorrelacio a o
+      /// - Acumulem el producte creuat
+      /// - No dividim pel nombre de mostres solapades.
+      /// r[l] = suma(n=0..N-1-l) x[n]*x[n+l].
+
+      /// \DONE Autocorrelació calculada. 
+      r[l]=0.0F;
+      for (unsigned int n=0; n <x.size()-l; ++n){
+        r[l] += x[n]*x[n+l];
+      }       
     }
 
     if (r[0] == 0.0F) //to avoid log() and divide zero 
@@ -27,6 +38,10 @@ namespace upc {
     switch (win_type) {
     case HAMMING:
       /// \TODO Implement the Hamming window
+      /// \DONE
+      for (unsigned int i = 0; i < frameLen; ++i) {
+        window[i] = 0.54F - 0.46F * cos((2.0F * M_PI * i) / (frameLen - 1));
+      }
       break;
     case RECT:
     default:
@@ -46,12 +61,21 @@ namespace upc {
       npitch_max = frameLen/2;
   }
 
+  ///3 criterios
   bool PitchAnalyzer::unvoiced(float pot, float r1norm, float rmaxnorm) const {
     /// \TODO Implement a rule to decide whether the sound is voiced or not.
     /// * You can use the standard features (pot, r1norm, rmaxnorm),
     ///   or compute and use other ones.
+
+    /// \DONE
+    if (pot < -19.0F) // Optimizado: evita falsos positivos en tramas de energia muy baja
+      return true;
+    if (rmaxnorm > this->rmaxnorm_threshold)
+      return false;
+    if (rmaxnorm > (this->rmaxnorm_threshold - 0.08F) && r1norm > 0.88F && pot > -24.0F)
+      return false;
     return true;
-  }
+      }
 
   float PitchAnalyzer::compute_pitch(vector<float> & x) const {
     if (x.size() != frameLen)
@@ -61,12 +85,12 @@ namespace upc {
     for (unsigned int i=0; i<x.size(); ++i)
       x[i] *= window[i];
 
-    vector<float> r(npitch_max);
+    vector<float> r(npitch_max +1);
 
     //Compute correlation
     autocorrelation(x, r);
 
-    vector<float>::const_iterator iR = r.begin(), iRMax = iR;
+    vector<float>::const_iterator iR = r.begin();
 
     /// \TODO 
 	/// Find the lag of the maximum value of the autocorrelation away from the origin.<br>
@@ -76,9 +100,11 @@ namespace upc {
     ///	   .
 	/// In either case, the lag should not exceed that of the minimum value of the pitch.
 
+    /// \DONE
+    vector<float>::const_iterator iRMax = max_element(iR + npitch_min, iR + npitch_max);
     unsigned int lag = iRMax - r.begin();
-
-    float pot = 10 * log10(r[0]);
+ 
+    float pot = 10.0F * log10(r[0]);
 
     //You can print these (and other) features, look at them using wavesurfer
     //Based on that, implement a rule for unvoiced
@@ -88,9 +114,22 @@ namespace upc {
       cout << pot << '\t' << r[1]/r[0] << '\t' << r[lag]/r[0] << endl;
 #endif
     
-    if (unvoiced(pot, r[1]/r[0], r[lag]/r[0]))
-      return 0;
-    else
-      return (float) samplingFreq/(float) lag;
+    if (unvoiced(pot, r[1] / r[0], r[lag] / r[0]))
+      return 0.0F;
+
+    float exact_lag = (float) lag;
+    if (lag > npitch_min && lag < npitch_max - 1) {
+      float y1 = r[lag - 1];
+      float y2 = r[lag];
+      float y3 = r[lag + 1];
+      float denom = 2.0F * (y1 - 2.0F * y2 + y3);
+      if (denom != 0.0F) {
+        float delta = (y1 - y3) / denom;
+        if (delta > -1.0F && delta < 1.0F)
+          exact_lag += delta;
+      }
+    }
+
+    return (float) samplingFreq / exact_lag;
   }
 }
