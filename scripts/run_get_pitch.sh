@@ -5,7 +5,7 @@
 set -o pipefail
 
 # Put here the program (maybe with path)
-GETF0="get_pitch"
+GETF0="../bin/get_pitch --window=rect --rmaxnorm=0.47 --median=0"
 
 for fwav in pitch_db/train/*.wav; do
     ff0=${fwav/.wav/.f0}
@@ -13,6 +13,6 @@ for fwav in pitch_db/train/*.wav; do
 	$GETF0 $fwav $ff0 > /dev/null || { echo -e "\nError in $GETF0 $fwav $ff0" && exit 1; }
 done
 
-pitch_evaluate pitch_db/train/*.f0ref
+../bin/pitch_evaluate pitch_db/train/*.f0ref
 
 exit 0
