@@ -34,14 +34,14 @@ namespace upc {
       size; ///buffer size; index goes from 0 ... size-1
   public:
   CircularIndex(int s=1): index(0), size(s) {} ///< default: size=1; not very useful (index can only be 0)
-  CircularIndex(CircularIndex &ci): index(ci.index), size(ci.size) {}///< constructor defining size based on other CircularIndex
+  CircularIndex(const CircularIndex &ci): index(ci.index), size(ci.size) {}///< constructor defining size based on other CircularIndex
     void resize(int s) {size=s; index=0;} ///<Set size of circular index
     CircularIndex & operator++() {if (++index == size) index = 0; return *this;}///<Increment
     CircularIndex & operator+=(int i) {index += i; while (index >= size) index -= size; return *this;}///<Increment 'i' positions
-    CircularIndex & operator+(int i) {return CircularIndex(*this) += i;}///<Increment 'i' positions
+    CircularIndex operator+(int i) {CircularIndex result(*this); result += i; return result;}///<Increment 'i' positions
     CircularIndex & operator--() {if (index == 0) index = size; --index; return *this;}///<Decrement
     CircularIndex & operator-=(int i) {index -= i; while (index < 0) index += size; return *this;}///<Decrement 'i' positions
-    CircularIndex & operator-(int i) {return CircularIndex(*this) -= i;}///<Decrement 'i' positions
+    CircularIndex operator-(int i) {CircularIndex result(*this); result -= i; return result;}///<Decrement 'i' positions
     operator int() {return index;}///!Casting from CircularIndex to int, returning int.
     CircularIndex & operator= (const CircularIndex &ci) {index = ci.index; size = ci.size; return *this;}///!Assignment operator.
   };

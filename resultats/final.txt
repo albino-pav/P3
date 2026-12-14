@@ -1,0 +1,12 @@
+Opcions: 
+
+### Summary
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	165/7045 (2.34 %)
+Voiced frames as unvoiced:	171/4155 (4.12 %)
+Gross voiced errors (+20.00 %):	32/3984 (0.80 %)
+MSE of fine errors:	2.29 %
+
+===>	TOTAL:	94.41 %
+--------------------------
+

@@ -1,0 +1,12 @@
+Opcions: --fft --parabola --dc --normalize --lowpass=400 --refine=10 --median=3 --power=-19.375 --r1=0.6 --rmaxnorm=0.49 --zcr=1.0
+
+### Summary
+Num. frames:	11200 = 7045 unvoiced + 4155 voiced
+Unvoiced frames as voiced:	256/7045 (3.63 %)
+Voiced frames as unvoiced:	277/4155 (6.67 %)
+Gross voiced errors (+20.00 %):	36/3878 (0.93 %)
+MSE of fine errors:	2.43 %
+
+===>	TOTAL:	92.41 %
+--------------------------
+

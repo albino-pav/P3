@@ -5,3 +5,6 @@ __MAC*
 *DS_Store
 *Zone.Identifier
 *bak
+
+/resultats/cache/
+__pycache__/

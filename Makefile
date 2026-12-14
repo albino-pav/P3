@@ -26,7 +26,7 @@ release: ${FILE_RELEASE}
 	ninja install -C ${BUILD_RELEASE}
 
 ${FILE_RELEASE}:
-	meson --buildtype=release --prefix=${PREFIX} --libdir=lib ${BUILD_RELEASE}
+	meson setup --buildtype=release --prefix=${PREFIX} --libdir=lib ${BUILD_RELEASE}
 
 clean_release:
 	\rm -rf ${BUILD_RELEASE}
@@ -35,7 +35,7 @@ debug: ${FILE_DEBUG}
 	ninja install -C ${BUILD_DEBUG}
 
 ${FILE_DEBUG}:
-	meson --buildtype=debug --prefix=${PREFIX} --libdir=lib ${BUILD_DEBUG}
+	meson setup --buildtype=debug --prefix=${PREFIX} --libdir=lib ${BUILD_DEBUG}
 
 clean_debug:
 	\rm -rf ${BUILD_DEBUG}

@@ -16,6 +16,8 @@ practica = meson.source_root().split('/')[-1]
 html = join_paths(get_option('prefix'), 'html')
 
 config_DG = configuration_data()
+dot = find_program('dot', required: false)
+config_DG.set('have_dot', dot.found() ? 'YES' : 'NO')
 config_DG.set('project_name', meson.project_name())
 config_DG.set('project_version', meson.project_version())
 config_DG.set('inputs', inputs)

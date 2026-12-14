@@ -12,7 +12,7 @@ int readwav_mono(const string &filename, unsigned int &sampling_freq, vector<flo
   Return: 0 => OK; < 0 => Error
   **/
   SNDFILE *sndfile_in;
-  SF_INFO sf_info;
+  SF_INFO sf_info = {};
   x.clear();
   sampling_freq = 0;
 
@@ -20,14 +20,17 @@ int readwav_mono(const string &filename, unsigned int &sampling_freq, vector<flo
   if (sndfile_in == 0) //Error opening input file
     return -1;
 
-  if (sf_info.channels  != 1) //Only mono files supported!
+  if (sf_info.channels != 1) {
+    sf_close(sndfile_in);
     return -2;
+  }
 
   x.resize(sf_info.frames);
 
   if(sf_read_float(sndfile_in, x.data(), x.size()) != (signed) x.size()) {
     //Error reading data
     x.clear();
+    sf_close(sndfile_in);
     return -3;
   }
 
@@ -44,7 +47,7 @@ int writewav_mono(const string &filename, unsigned int sampling_freq, const vect
   Return: 0 => OK; <0 => Error
   **/
   SNDFILE *sndfile_out;
-  SF_INFO sf_info;
+  SF_INFO sf_info = {};
 
  sf_info.frames = x.size();
  sf_info.samplerate = sampling_freq;
@@ -59,6 +62,7 @@ int writewav_mono(const string &filename, unsigned int sampling_freq, const vect
 
  if(sf_write_float(sndfile_out, x.data(), x.size()) != (signed) x.size()) {
    //Error writting data
+   sf_close(sndfile_out);
    return -3;
   }
 
